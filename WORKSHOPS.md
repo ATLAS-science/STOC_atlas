@@ -63,7 +63,7 @@ Their papers and talks are not counted as STOC works.
 | [Understanding LLMs via TCS](https://atlas-science.github.io/STOC_atlas/llmtcs/) | Workshop on Understanding Large Language Models via the Lens of Theoretical Computer Science | 2026 | folder `llmtcs/` here |
 | [Unique Games Conjecture](https://atlas-science.github.io/STOC_atlas/ugc/) | Workshop on the Unique Games Conjecture and Related Advances | 2012 | folder `ugc/` here |
 | [Unsupervised Machine Learning](https://atlas-science.github.io/STOC_atlas/unsup/) | Workshop on Overcoming the Intractability Bottleneck in Unsupervised Machine Learning | 2014 | folder `unsup/` here |
-| [WaGoML](https://atlas-science.github.io/WaGoML_atlas/) | Workshop on Geometry and Machine Learning | 2016 | [WaGoML_atlas](https://github.com/ATLAS-science/WaGoML_atlas): also met with other conferences |
+| [WaGoML](https://atlas-science.github.io/WaGoML_atlas/) | Workshop on Geometry and Machine Learning | 2016 | [WaGoML_atlas](https://github.com/ATLAS-science/WaGoML_atlas): also with SoCG 2017, SoCG 2018, SoCG 2019, SoCG 2021, SoCG 2022, SoCG 2023, SoCG 2024 |
 
 The four workshops of 2016 belonged to two conferences at once, STOC and
 [SoCG](https://www.computational-geometry.org/), the symposium on computational geometry.
