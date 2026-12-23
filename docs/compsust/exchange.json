@@ -2,12 +2,12 @@
  "format": "conference-atlas-exchange",
  "version": 1,
  "conference": {
-  "id": "sustain",
+  "id": "compsust",
   "short": "Computational Sustainability",
   "name": "Workshop on Computational Sustainability",
   "edition_word": "workshop",
   "repo": "https://github.com/ATLAS-science/STOC_atlas",
-  "site": "https://atlas-science.github.io/STOC_atlas/sustain/"
+  "site": "https://atlas-science.github.io/STOC_atlas/compsust/"
  },
  "editions": [
   {
@@ -60,7 +60,7 @@
  ],
  "items": [
   {
-   "id": "sustain2012:000",
+   "id": "compsust2012:000",
    "edition": 1,
    "year": 2012,
    "kind": "session",
@@ -69,7 +69,7 @@
    "people": []
   },
   {
-   "id": "sustain2012:001",
+   "id": "compsust2012:001",
    "edition": 1,
    "year": 2012,
    "kind": "talk",

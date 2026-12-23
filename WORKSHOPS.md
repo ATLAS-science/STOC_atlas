@@ -13,7 +13,7 @@ Their papers and talks are not counted as STOC works.
 | [Automated Mechanism Design](https://atlas-science.github.io/STOC_atlas/amd/) | Workshop on New Frontiers of Automated Mechanism Design for Pricing and Auctions | 2019 | folder `amd/` here |
 | [Can AI do Theory?](https://atlas-science.github.io/STOC_atlas/aitheory/) | Workshop Can AI do Theory? | 2026 | folder `aitheory/` here |
 | [Clustering](https://atlas-science.github.io/STOC_atlas/clustering/) | Workshop on the Recent Past and Near Future of Clustering | 2021 | folder `clustering/` here |
-| [Computational Sustainability](https://atlas-science.github.io/STOC_atlas/sustain/) | Workshop on Computational Sustainability | 2012 | folder `sustain/` here |
+| [Computational Sustainability](https://atlas-science.github.io/STOC_atlas/compsust/) | Workshop on Computational Sustainability | 2012 | folder `compsust/` here |
 | [Computational Thresholds](https://atlas-science.github.io/STOC_atlas/thresholds/) | Workshop on Computational Thresholds for Average-Case Problems | 2018 | folder `thresholds/` here |
 | [Constrained Graph Layouts](https://atlas-science.github.io/STOC_atlas/cgl/) | Workshop on Constrained Graph Layouts: Planarity Always Strikes Back | 2022 | folder `cgl/` here |
 | [Constructive Complexity Theory](https://atlas-science.github.io/STOC_atlas/cct/) | Workshop on Constructive Complexity Theory | 2025 | folder `cct/` here |
