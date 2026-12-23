@@ -1,0 +1,624 @@
+{
+ "year": 2006,
+ "source": "https://acm-stoc.org/stoc2006/stoc06program.pdf",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited talk, May 21",
+   "chairs": [
+    "Jon Kleinberg {Jon M. Kleinberg Dblpkxjonmkleinberg}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "The changing face of web search: algorithms, auctions and advertising",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Invited talk, May 22",
+   "chairs": [
+    "Allan Borodin {Allan Borodin Dblpacxfbge}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Can every randomized algorithm be derandomized?",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Best Paper",
+   "chairs": [
+    "Madhu Sudan {Madhu Sudan Dblpsxmadhusudan}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The PCP theorem by gap amplification",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Best Student Papers",
+   "chairs": [
+    "Dieter van Melkebeek {Dieter van Melkebeek Dblpmxdietervanmelkebeek}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Extractors for a constant number of polynomially small min-entropy independent sources",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Narrow proofs may be spacious: separating space and width in resolution",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 1A",
+   "chairs": [
+    "Madhu Sudan {Madhu Sudan Dblpsxmadhusudan}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Explicit capacity-achieving list-decodable codes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Gowers uniformity, influence of variables, and PCPs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sub-constant error low degree test of almost-linear size",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 1B",
+   "chairs": [
+    "Amin Saberi {Amin Saberi Dblpcixeabh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The Santa Claus problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On maximizing welfare when utility functions are subadditive",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A randomized polynomial-time simplex algorithm for linear programming",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2A",
+   "chairs": [
+    "Jon Kleinberg {Jon M. Kleinberg Dblpkxjonmkleinberg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Reducibility among equilibrium problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The complexity of computing a Nash equilibrium",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The effect of collusion in congestion games",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2B",
+   "chairs": [
+    "Tal Malkin {Tal Malkin Dblpmxtalmalkin}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Black-box constructions for secure computation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Information-theoretically secure protocols and security under composition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Private approximation of search problems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4A",
+   "chairs": [
+    "Assaf Naor {Assaf Naor Dblpnxassafnaor}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On the solution-space geometry of random constraint satisfaction problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Counting independent sets up to the tree threshold",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The DLT priority sampling is essentially optimal",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal phylogenetic reconstruction",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4B",
+   "chairs": [
+    "Tal Malkin {Tal Malkin Dblpmxtalmalkin}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Time-space tradeoffs for implementations of snapshots",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Byzantine agreement in the full-information model in O(log n) rounds",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast leader-election protocols with bounded cheaters' edge",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Pricing for fairness: distributed resource allocation for multiple objectives",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5A",
+   "chairs": [
+    "Assaf Naor {Assaf Naor Dblpnxassafnaor}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Near-optimal algorithms for unique games",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "New approximation guarantee for chromatic number",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5B",
+   "chairs": [
+    "Sudipto Guha {Sudipto Guha Dblpgxsudiptoguha}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Finding a maximum weight triangle in n3-Delta time, with applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Time-space trade-offs for predecessor search",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7A",
+   "chairs": [
+    "Frank McSherry {Frank McSherry Dblpfjxfgd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A combinatorial characterization of the testable graph properties: it's all about regularity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Graph limits and parameter testing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Advances in metric embedding theory",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7B",
+   "chairs": [
+    "Tal Malkin {Tal Malkin Dblpmxtalmalkin}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Zero knowledge with efficient provers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Zero-knowledge against quantum attacks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Local zero knowledge",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8A",
+   "chairs": [
+    "Piotr Indyk {Piotr Indyk Dblpixpiotrindyk}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A quasi-polynomial time approximation scheme for minimum weight triangulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Building triangulations using epsilon-nets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The distance trisector curve",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8B",
+   "chairs": [
+    "Madhu Sudan {Madhu Sudan Dblpsxmadhusudan}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Conditional hardness for approximate coloring",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Clique-width minimization is NP-hard",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hardness of approximate two-level logic minimization and PAC learning with membership queries",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 10A",
+   "chairs": [
+    "Sudipto Guha {Sudipto Guha Dblpgxsudiptoguha}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Finding small balanced separators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Graph partitioning using single commodity flows",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Linear time low tree-width partitions and algorithmic consequences",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Approximating the list-chromatic number and the chromatic number in minor-closed and odd-minor-closed classes of graphs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 10B",
+   "chairs": [
+    "Scott Aaronson {Scott Aaronson Dblpfgxbdfi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Hyperbolic polynomials approach to Van der Waerden/Schrijver-Valiant like conjectures: sharper bounds, simpler proofs and algorithmic applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A polynomial quantum algorithm for approximating the Jones polynomial",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the fourier tails of bounded functions over the discrete cube",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lattice problems and norm embeddings",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 11A",
+   "chairs": [
+    "Dieter van Melkebeek {Dieter van Melkebeek Dblpmxdietervanmelkebeek}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Pseudorandom walks on regular digraphs and the RL vs. L problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An efficient algorithm for solving word equations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 11B",
+   "chairs": [
+    "Amin Saberi {Amin Saberi Dblpcixeabh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Online trading algorithms and robust option pricing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On adequate performance measures for paging",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 13A",
+   "chairs": [
+    "Frank McSherry {Frank McSherry Dblpfjxfgd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Logarithmic hardness of the directed congestion minimization problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hardness of cut problems in directed graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Integrality gaps for sparsest cut and minimum linear arrangement problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On earthmover distance, metric labeling, and 0-extension",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 13B",
+   "chairs": [
+    "Piotr Indyk {Piotr Indyk Dblpixpiotrindyk}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Approximate nearest neighbors and the fast Johnson-Lindenstrauss transform",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the importance of idempotence",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Searching dynamic point sets in spaces with bounded doubling dimension",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning a circuit by injecting values",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 14A",
+   "chairs": [
+    "Scott Aaronson {Scott Aaronson Dblpfgxbdfi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Bounded-error quantum state identification and exponential separations in communication complexity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Limitations of quantum coset states for graph isomorphism",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A new quantum lower bound method, : with applications to direct product theorems and time-space tradeoffs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "New upper and lower bounds for randomized and quantum local search",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 14B",
+   "chairs": [
+    "Allan Borodin {Allan Borodin Dblpacxfbge}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "New trade-offs in cost-sharing mechanisms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Simple cost sharing schemes for multicommodity rent-or-buy and stochastic Steiner tree",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Truthful randomized mechanisms for combinatorial auctions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast convergence to Wardrop equilibria by adaptive sampling methods",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 15A",
+   "chairs": [
+    "Scott Aaronson {Scott Aaronson Dblpfgxbdfi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "2-source dispersers for sub-polynomial entropy and Ramsey graphs beating the Frankl-Wilson construction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Linear degree extractors and the inapproximability of max clique and chromatic number",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deterministic extractors for small-space sources",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On basing one-way functions on NP-hardness",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the randomness complexity of efficient sampling",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 15B",
+   "chairs": [
+    "Jon Kleinberg {Jon M. Kleinberg Dblpkxjonmkleinberg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A quasi-PTAS for unsplittable flow on line graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Minimizing average flow time on related machines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Provably near-optimal sampling-based algorithms for Stochastic inventory control models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A subset spanner for Planar graphs, : with application to subset TSP",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Edge-disjoint paths in Planar graphs with constant congestion",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpkxjonmkleinberg": "k/JonMKleinberg",
+  "Dblpacxfbge": "02/5164",
+  "Dblpsxmadhusudan": "s/MadhuSudan",
+  "Dblpmxdietervanmelkebeek": "m/DietervanMelkebeek",
+  "Dblpcixeabh": "28/4017",
+  "Dblpmxtalmalkin": "m/TalMalkin",
+  "Dblpnxassafnaor": "n/AssafNaor",
+  "Dblpgxsudiptoguha": "g/SudiptoGuha",
+  "Dblpfjxfgd": "59/563",
+  "Dblpixpiotrindyk": "i/PiotrIndyk",
+  "Dblpfgxbdfi": "56/1358"
+ }
+}

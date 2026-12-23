@@ -1,0 +1,65 @@
+# Records that are not research papers of STOC. Read by tools/import_dblp.py. Everything not listed here is a paper.
+# keynote, invited, talk (a tutorial): talks printed in the proceedings; skip: a correction to an earlier paper, not shown.
+# key, kind, year, pages, title
+conf/stoc/Broder88	skip	1988	551	Errata to "How hard is to marry at random? (On the approximation of the permanent)".
+conf/stoc/Leighton92	invited	1992	77-96	Methods for Message Routing in Parallel Machines
+conf/stoc/Angluin92	invited	1992	351-369	Computational Learning Theory: Survey and Selected Bibliography
+conf/stoc/Sipser92	invited	1992	603-618	The History and Status of the P versus NP Question
+conf/stoc/Karp93	invited	1993	278-285	Mapping the genome: some combinatorial problems arising in molecular biology.
+conf/stoc/Chazelle94	invited	1994	75-94	Computational geometry: a retrospective.
+conf/stoc/Kurshan94	invited	1994	365-371	The complexity of verification.
+conf/stoc/Wigderson94	invited	1994	645-647	The amazing power of pairwise independence (abstract).
+conf/stoc/BellareGLR94	skip	1994	820	Efficient probabilistic checkable proofs and applications to approximation.
+conf/stoc/DiaconisS95	invited	1995	112-129	What do we know about the Metropolis algorithm?
+conf/stoc/Pulleyblank95	invited	1995	383-387	Two Steiner tree packing problems (Extended Abstract).
+conf/stoc/KosarajuD96	skip	1996	659	Large-Scale Assembly of DNA Strings and Space-Efficient Construction of Suffix Trees (Correction).
+conf/stoc/Vardy97	invited	1997	92-109	Algorithmic Complexity in Coding Theory and the Minimum Distance Problem.
+conf/stoc/Babai97	invited	1997	383-401	Paul Erdös (1913-1996): His Influence on the Theory of Computing.
+conf/stoc/ChungY97	skip	1997	749	Eigenvalues, Flows and Separators of Graphs.
+conf/stoc/FortnowS97	skip	1997	750	Retraction of Probabilistic Computation and Linear Time.
+conf/stoc/Arora98	invited	1998	337-348	The Approximability of NP-hard Problems.
+conf/stoc/Yao01	invited	2001	600	Some perspective on computational complexity (abstract).
+conf/stoc/Papadimitriou01	invited	2001	749-753	Algorithms, games, and the internet.
+conf/stoc/Trakhtenbrot01	invited	2001	754-755	Automata, circuits and hybrids: facets of continuous time.
+conf/stoc/Papadimitriou02	invited	2002	116	The Joy of Theory.
+conf/stoc/Ambainis04	invited	2004	111	Quantum algorithms a decade after shor.
+conf/stoc/Tardos04	invited	2004	341-342	Network games.
+conf/stoc/Wigderson04	invited	2004	579	Depth through breadth, or why should we attend talks in other areas?
+conf/stoc/Fortnow05	invited	2005	120-127	Beyond NP: the work and legacy of Larry Stockmeyer.
+conf/stoc/Raghavan06	invited	2006	129	The changing face of web search: algorithms, auctions and advertising.
+conf/stoc/Impagliazzo06	invited	2006	373-374	Can every randomized algorithm be derandomized?
+conf/stoc/Lynch07	invited	2007	247	Distributed computing theory: algorithms, impossibility results, models, and proofs.
+conf/stoc/Rexford08	keynote	2008	55-56	Rethinking internet routing.
+conf/stoc/ODonnell08	talk	2008	569-578	Some topics in analysis of boolean functions.
+conf/stoc/Haussler08	keynote	2008	639-640	Computing how we became human.
+conf/stoc/Wigderson09	invited	2009	1-2	The work of Leslie Valiant.
+conf/stoc/Goldwasser09	invited	2009	167-168	Athena lecture: Controlling Access to Programs?
+conf/stoc/Kannan10	talk	2010	1-12	Spectral methods for matrices and tensors.
+conf/stoc/Talagrand10	talk	2010	13-36	Are many small sets explicitly small?
+conf/stoc/Montanari10	talk	2010	37-38	Message passing algorithms: a success looking for theoreticians.
+conf/stoc/AkaviaGGM10	skip	2010	795-796	Erratum for: on basing one-way functions on NP-hardness.
+conf/stoc/Miller13	invited	2013	981	Solving large optimization problems using spectral graph theory.
+conf/stoc/Zohar17	talk	2017	1	Recent trends in decentralized cryptocurrencies (invited talk).
+conf/stoc/RoughgardenT17	invited	2017	2	Why prices need algorithms (invited talk).
+conf/stoc/Martens17	invited	2017	3	Optimizing tree pattern queries: why cutting is not enough (invited talk).
+conf/stoc/Rudra17	invited	2017	4	Answering FAQs in CSPs, probabilistic graphical models, databases, logic and matrix operations (invited talk).
+conf/stoc/Syrgkanis17	invited	2017	5	Fast convergence of learning in games (invited talk).
+conf/stoc/Kupferman17	keynote	2017	6	Examining classical graph-theory problems from the viewpoint of formal-verification methods (invited talk).
+conf/stoc/Foster17	invited	2017	7	The next 700 network programming languages (invited talk).
+conf/stoc/Nikolaenko17	invited	2017	8	Practical post-quantum key agreement from generic lattices (invited talk).
+conf/stoc/Lo18	invited	2018	1	Dynamic matching in school choice: efficient seat reassignment after late cancellations (invited talk).
+conf/stoc/Ma18	invited	2018	2	Generalization and equilibrium in generative adversarial nets (GANs) (invited talk).
+conf/stoc/Aho21	keynote	2021	1	Computational thinking in programming language and compiler design (keynote).
+conf/stoc/Levin21	invited	2021	2-3	Climbing algorithms (invited talk).
+conf/stoc/ArenasCJR21	invited	2021	4	A polynomial-time approximation algorithm for counting words accepted by an NFA (invited paper).
+conf/stoc/ArgueGGT21	invited	2021	5	Chasing convex bodies with linear competitive ratio (invited paper).
+conf/stoc/JacotGH21	invited	2021	6	Neural tangent kernel: convergence and generalization in neural networks (invited paper).
+conf/stoc/KleinbergM21	invited	2021	7	Simplicity creates inequity: implications for fairness, stereotypes, and interpretability (invited paper).
+conf/stoc/KimTP21	invited	2021	8	The ghost in the radiation: robust encodings of the black hole interior (invited paper).
+conf/stoc/0001LN0SS21	invited	2021	9	A new analysis of differential privacy's generalization guarantees (invited paper).
+conf/stoc/GrosofSH21	invited	2021	10	Load balancing guardrails: keeping your heavy traffic on the road to low response times (invited paper).
+conf/stoc/Ben-DavidHMSY21	invited	2021	11	Learnability can be independent of set theory (invited paper).
+conf/stoc/AnariV21	talk	2021	12	Log-concave polynomials in theory and applications (tutorial).
+conf/stoc/Sun21	talk	2021	13	Statistical physics of random CSPs (tutorial).
+conf/stoc/Roughgarden24	keynote	2024	1	The Computer in the Sky (Keynote).
+conf/stoc/Feldman24	keynote	2024	2	Algorithmic Contract Design (Keynote).

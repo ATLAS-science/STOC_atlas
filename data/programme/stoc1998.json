@@ -1,0 +1,609 @@
+{
+ "year": 1998,
+ "source": "https://acm-stoc.org/stoc1998/program.pdf",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited talk, May 24",
+   "chairs": [
+    "Fan Chung Graham {Fan R. K. Chung Dblpcxfrkchung}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Developments in Quantum Computing",
+     "authors": [
+      "Peter W. Shor {Peter W. Shor Dblpsxpeterwshor}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Invited talk, May 25",
+   "chairs": [
+    "Milena Mihail {Milena Mihail Dblpcbxbdbj}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "The Approximability of NP-hard Problems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Rump session",
+   "chairs": [
+    "Nicholas Pippenger {Nicholas Pippenger Dblppxnicholaspippenger}"
+   ],
+   "items": []
+  },
+  {
+   "title": "Session 1A",
+   "chairs": [
+    "Russell Impagliazzo {Russell Impagliazzo Dblpixrimpagliazzo}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On the Limits of Non-Approximability of Lattice Problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Shortest Vector Problem in L2 is NP-hard for Randomized Reductions (Extended Abstract)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Quantum Circuits with Mixed States",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 1B",
+   "chairs": [
+    "Milena Mihail {Milena Mihail Dblpcbxbdbj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Exact Sampling and Approximate Counting Techniques",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Polynomial Approximation Algorithm for the Minimum Fill-In Problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Improved Approximation Algorithm for Multiway Cut",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2A",
+   "chairs": [
+    "Michael Kearns {Michael J. Kearns Dblphixgifi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Framework for Fast Quantum Mechanical Algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Quantum vs. Classical Communication and Computation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2B",
+   "chairs": [
+    "Serge Plotkin {Serge A. Plotkin Dblpedxhdc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Finding Maximum Flows in Undirected Graphs Seems Easier than Bipartite Matching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Poly-Logarithmic Deterministic Fully-Dynamic Algorithms for Connectivity, Minimum Spanning Tree, 2-Edge, and Biconnectivity",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3A",
+   "chairs": [
+    "S. Muthu Muthukrishnan {S. Muthukrishnan Dblpmxsmuthukrishnan}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Approximating the Bandwidth via Volume Respecting Embeddings (Extended Abstract)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Semi-Definite Relaxations for Minimum Bandwidth and other Vertex-Ordering Problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Approximation Schemes for Euclidean k-Medians and Related Problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Rounding via Trees: Deterministic Approximation Algorithms for Group Steiner Trees and k-Median",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3B",
+   "chairs": [
+    "Carsten Lund {Carsten Lund Dblplxcarstenlund}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The Cost of the Missing Bit: Communication Complexity with Help",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Perfectly One-Way Probabilistic Hash Functions (Preliminary Version)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Non-Interactive and Non-Malleable Commitment",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Protecting Data Privacy in Private Information Retrieval Schemes",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4A",
+   "chairs": [
+    "Tandy Warnow {Tandy J. Warnow Dblpwxtandywarnow}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On Approximating Arbitrary Metrices by Tree Metrics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Trees and Euclidean Metrics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Random Generation of Embedded Graphs and an Extension to Dobrushin Uniqueness (Extended Abstract)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Algorithms for Constructing Fault-Tolerant Geometric Spanners",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Almost Optimal Dispersers",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4B",
+   "chairs": [
+    "Ramarathnam Venkatesan {Ramarathnam Venkatesan Dblpvxramarathnamvenkatesan}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "NP Might Not Be As Easy As Detecting Unique Solutions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Random Oracle Methodology, Revisited (Preliminary Version)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Randomized Complexity Lower Bounds",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Weak Alternating Automata and Tree Automata Emptiness",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Over Words, Two Variables Are as Powerful as One Quantifier Alternation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5A",
+   "chairs": [
+    "Ran Raz {Ran Raz Dblpjbxfjbc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Decoding Algebraic-Geometric Codes Beyond the Error-Correction Bound",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Analysis of Low Density Codes and Improved Designs Using Irregular Graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Spot-Checkers",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5B",
+   "chairs": [
+    "Ramaramohan Paturi {Ramamohan Paturi Dblppxrpaturi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The Power of a Pebble: Exploring and Mapping Directed Graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Linear-Time Pointer-Machine Algorithms for Least Common Ancestors, MST Verification, and Dominators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Sublinear Bipartiteness Tester for Bunded Degree Graphs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6A",
+   "chairs": [
+    "Ramarathnam Venkatesan {Ramarathnam Venkatesan Dblpvxramarathnamvenkatesan}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Recycling Queries in PCPs and in Linearity Tests (Extended Abstract)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Closure of Monadic NP (Extended Abstract)",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6B",
+   "chairs": [
+    "Fan Chung Graham {Fan R. K. Chung Dblpcxfrkchung}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Information Theoretic Implications for Pairing Heaps",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Min-Wise Independent Permutations (Extended Abstract)",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7A",
+   "chairs": [
+    "Serge Plotkin {Serge A. Plotkin Dblpedxhdc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Algorithms for Capacitated Vehicle Routing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive Packet Routing for Bursty Adversarial Traffic",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Stability Results for Networks with Input and Output Blocking",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Randomized Protocols for Low Congestion Circuit Routing in Multistage Interconnection Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "TCP Dynamic Acknowledgment Delay: Theory and Practice (Extended Abstract)",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7B",
+   "chairs": [
+    "Carsten Lund {Carsten Lund Dblplxcarstenlund}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Honest-Verifier Statistical Zero-Knowledge Equals General Statistical Zero-Knowledge",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Concurrent Zero-Knowledge",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Modular Approach to the Design and Analysis of Authentication and Key Exchange Protocols (Extended Abstract)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Characterization of Span Program Size and Improved Lower Bounds for Monotone Span Programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Checking Polynomial Identities over any Field: Towards a Derandomization?",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8A",
+   "chairs": [
+    "S. Muthu Muthukrishnan {S. Muthukrishnan Dblpmxsmuthukrishnan}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Multicasting in Heterogeneous Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Minimizing Stall Time in Single and Parallel Disk Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On Indexed Data Broadcast",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Segmentation Problems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8B",
+   "chairs": [
+    "Ramaramohan Paturi {Ramamohan Paturi Dblppxrpaturi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Computing Local Dimension of a Semialgebraic Set",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Asymptotic Acceleration of Solving Multivariate Polynomial Systems of Equations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Black Box Approach to the Algebraic Set Decomposition Problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Are Lower Bounds Easier over the Reals?",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 9A",
+   "chairs": [
+    "Serge Plotkin {Serge A. Plotkin Dblpedxhdc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Planar Map Graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Further Algorithmic Aspects of the Local Lemma",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Decision Algorithms for Unsplittable Flow and the Half-Disjoint Paths Problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Approximating Geometrical Graphs via \"Spanners\" and \"Banyans\"",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 9B",
+   "chairs": [
+    "Russell Impagliazzo {Russell Impagliazzo Dblpixrimpagliazzo}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Finding Almost-Satisfying Assignments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Complexity of Unsatisfiability Proofs for Random k-CNF Formulas",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "K-sat on Groups and Undecidability",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Exponential Lower Bound for Depth 3 Arithmetic Circuits",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 10A",
+   "chairs": [
+    "Michael Kearns {Michael J. Kearns Dblphixgifi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A New Composition Theorem for Learning Algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive versus Nonadaptive Attribute-Efficient Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Complexity of Protein Folding (Extended Abstract)",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 10B",
+   "chairs": [
+    "Tandy Warnow {Tandy J. Warnow Dblpwxtandywarnow}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Approximate Nearest Neighbors: Towards Removing the Curse of Dimensionality",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Search for Approximate Nearest Neighbor in High Dimensional Spaces",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improved Bounds for Acyclic Job Shop Scheduling (Extended Abstract)",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 11A",
+   "chairs": [
+    "Milena Mihail {Milena Mihail Dblpcbxbdbj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On Broadcast Disk Paging",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Deterministic Strongly Polynomial Algorithm for Matrix Scaling and Approximate Permanents",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 11B",
+   "chairs": [
+    "Ran Raz {Ran Raz Dblpjbxfjbc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On Separating the Read-k-Times Branching Program Hierarchy",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Robust Efficient Distributed RSA-Key Generation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "One Help Bit Doesn't Help",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpsxpeterwshor": "s/PeterWShor",
+  "Dblpcxfrkchung": "c/FRKChung",
+  "Dblpcbxbdbj": "21/1319",
+  "Dblppxnicholaspippenger": "p/NicholasPippenger",
+  "Dblpixrimpagliazzo": "i/RImpagliazzo",
+  "Dblphixgifi": "78/6858",
+  "Dblpedxhdc": "43/732",
+  "Dblpmxsmuthukrishnan": "m/SMuthukrishnan",
+  "Dblplxcarstenlund": "l/CarstenLund",
+  "Dblpwxtandywarnow": "w/TandyWarnow",
+  "Dblpvxramarathnamvenkatesan": "v/RamarathnamVenkatesan",
+  "Dblpjbxfjbc": "91/5912",
+  "Dblppxrpaturi": "p/RPaturi"
+ }
+}

@@ -1,0 +1,34 @@
+# STOC 1975
+# source: https://dblp.org/db/conf/stoc/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Complexity Measures and Hierarchies for the Evaluation of Integers, Polynomials, and n-linear Forms | Richard J. Lipton {Richard J. Lipton Dblplxrichardjlipton}; David P. Dobkin {David P. Dobkin Dblpdxdavidpdobkin}
+A Generalization and Proof of the Aanderaa-Rosenberg Conjecture | Ronald L. Rivest {Ronald L. Rivest Dblprxronaldlrivest}; Jean Vuillemin {Jean Vuillemin Dblpghxddf}
+The Complexity of Parallel Evaluation of Linear Recurrence | Laurent Hyafil {Laurent Hyafil Dblpeixdccb}; H. T. Kung {H. T. Kung Dblpkxhtkung}
+On Computing the Minima of Quadratic Forms (Preliminary Report) | Andrew Chi-Chih Yao {Andrew Chi-Chih Yao Dblpyxandrewchichihyao}
+A 2.5 n-lower Bound on the Combinatorial Complexity of Boolean Functions | Wolfgang J. Paul {Wolfgang J. Paul Dblpbfxbfhc}
+Lower Bounds on the Size of Boolean Formulas: Preliminary Report | Michael J. Fischer {Michael J. Fischer Dblpfxmichaeljfischer}; Albert R. Meyer {Albert R. Meyer Dblpmxarmeyer}; Mike Paterson {Mike Paterson Dblppxmikepaterson}
+On Non-linear Lower Bounds in Computational Complexity | Leslie G. Valiant {Leslie G. Valiant Dblpvxlesliegvaliant}
+On the Complexity of Grammar and Related Problems | Harry B. Hunt III {Harry B. Hunt III Dblphxharrybhuntiii}; Thomas G. Szymanski {Thomas G. Szymanski Dblphaxbhff}
+a Combinatorial Problem which is Complete in Polynomial Space | Shimon Even {Shimon Even Dblpexshimoneven}; Robert Endre Tarjan {Robert Endre Tarjan Dblptxrobertendretarjan}
+On the Validity and Complexity of Bounded Resolution | Zvi Galil {Zvi Galil Dblpgxzvigalil}
+Feasibly Constructive Proofs and the Propositional Calculus (Preliminary Version) | Stephen A. Cook {Stephen A. Cook Dblpcxstephenacook}
+Computability Concepts for Programming Language Semantics | Herbert Egli {Herbert Egli Dblphfxfhaa}; Robert L. Constable {Robert L. Constable Dblpcxrobertlconstable}
+Proving Assertions about Programs that Manipulate Data Structures | Derek C. Oppen {Derek C. Oppen Dblpdgxcgbc}; Stephen A. Cook {Stephen A. Cook Dblpcxstephenacook}
+On (Un)predictability of Formal Languages (Extended Abstract) | Andrzej Ehrenfeucht {Andrzej Ehrenfeucht Dblpexaehrenfeucht}; Grzegorz Rozenberg {Grzegorz Rozenberg Dblprxgrzegorzrozenberg}
+On Decomposing Languages Defined by Parallel Devices | Sven Skyum {Sven Skyum Dblpsxsvenslkyum}
+Intercalation Theorems for Tree Transducer Languages | C. Raymond Perrault {C. Raymond Perrault Dblpebxebbe}
+On the (Combinatorial) Structure of L Languages without Interactions | Andrzej Ehrenfeucht {Andrzej Ehrenfeucht Dblpexaehrenfeucht}; Grzegorz Rozenberg {Grzegorz Rozenberg Dblprxgrzegorzrozenberg}
+Degree-Languages, Polynomial Time Recognition, and the LBA Problem | Detlef Wotschke {Detlef Wotschke Dblpdfxfgjg}
+Comparative Complexity of Grammar Forms | Seymour Ginsburg {Seymour Ginsburg Dblpgxseymourginsburg}; Nancy A. Lynch {Nancy A. Lynch Dblplxnancyalynch}
+Hashing Schemes for Extendible Arrays (Extended Arrays) | Arnold L. Rosenberg {Arnold L. Rosenberg Dblprxarnoldlrosenberg}; Larry J. Stockmeyer {Larry J. Stockmeyer Dblpeaxiaf}
+Four Models for the Analysis of Optimization of Program Control Structures | Terrence W. Pratt {Terrence W. Pratt Dblpcaxdcjd}
+Node Listings for Reducible Flow Graphs | Alfred V. Aho {Alfred V. Aho Dblpaxavaho}; Jeffrey D. Ullman {Jeffrey D. Ullman Dblpuxjeffreydullman}
+The Complexity of Control Structures and Data Structures | Richard J. Lipton {Richard J. Lipton Dblplxrichardjlipton}; Stanley C. Eisenstat {Stanley C. Eisenstat Dblphdxgag}; Richard A. DeMillo {Richard A. DeMillo Dblpbaxdicd}
+The Optimal Fixedpoint of Recursive Programs | Zohar Manna {Zohar Manna Dblpmxzoharmanna}; Adi Shamir {Adi Shamir Dblpsxadishamir}
+Optimal Code Generation for Expression Trees | Alfred V. Aho {Alfred V. Aho Dblpaxavaho}; Stephen C. Johnson {Stephen C. Johnson Dblpgixdfcd}
+On the Complexity of the Extended String-to-String Correction Problem | Robert A. Wagner {Robert A. Wagner Dblpwxrobertawagner}
+Geometric Complexity | Michael Ian Shamos {Michael Ian Shamos Dblpajxdadb}
+Riemann's Hypothesis and Tests for Primality | Gary L. Miller {Gary L. Miller Dblpmxgarylmiller}
+Two Applications of a Probabilistic Search Technique: Sorting x + y and Building Balanced Search Trees | Michael L. Fredman {Michael L. Fredman Dblpbfxefe}
+Algorithmic Aspects of Vertex Elimination | Donald J. Rose {Donald J. Rose Dblpgfxdhfa}; Robert Endre Tarjan {Robert Endre Tarjan Dblptxrobertendretarjan}
+Linear Algorithms to Recognize Interval Graphs and Test for the Consecutive Ones Property | Kellogg S. Booth {Kellogg S. Booth Dblpbxkelloggsbooth}; George S. Lueker {George S. Lueker Dblplxgslueker}

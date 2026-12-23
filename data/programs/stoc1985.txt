@@ -1,0 +1,56 @@
+# STOC 1985
+# source: https://dblp.org/db/conf/stoc/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+A Simple Parallel Algorithm for the Maximal Independent Set Problem | Michael Luby {Michael Luby Dblplxmichaelluby}
+The Two-Processor Scheduling Problem is in R-NC | Umesh V. Vazirani {Umesh V. Vazirani Dblpvxuvvazirani}; Vijay V. Vazirani {Vijay V. Vazirani Dblpiexfiag}
+Constructing a Perfect Matching is in Random NC | Richard M. Karp {Richard M. Karp Dblpkxrichardmkarp}; Eli Upfal {Eli Upfal Dblpuxeliupfal}; Avi Wigderson {Avi Wigderson Dblpwxaviwigderson}
+A Parallel Algorithm for the Maximal Path Problem | Richard Anderson {Richard J. Anderson Dblpjdxgagh}
+The Parallel Complexity of Exponentiating Polynomials over Finite Fields | Faith E. Fich {Faith E. Fich Dblpfxfefich}; Martin Tompa {Martin Tompa Dblptxmartintompa}
+One, Two, Three \dots Infinity: Lower Bounds for Parallel Computation | Faith E. Fich {Faith E. Fich Dblpfxfefich}; Friedhelm Meyer auf der Heide {Friedhelm Meyer auf der Heide Dblphxfmaufderheide}; Prabhakar Ragde {Prabhakar Ragde Dblpbcxdejh}; Avi Wigderson {Avi Wigderson Dblpwxaviwigderson}
+Tradeoffs for VLSI Models with Subpolynomial Delay | Alok Aggarwal {Alok Aggarwal Dblphfxdafa}
+Algorithms for Routing and Testing Routability of Planar VLSI Layouts | Charles E. Leiserson {Charles E. Leiserson Dblplxceleiserson}; F. Miller Maley {F. Miller Maley Dblpgcxfgjh}
+Provably Good Routing in Graphs: Regular Arrays | Prabhakar Raghavan {Prabhakar Raghavan Dblprxpraghavan}; Clark D. Thompson {Clark D. Thompson Dblptxcdthomborson}
+Expanders Obtained from Affine Transformations (Preliminary Version) | Shuji Jimbo {Shuji Jimbo Dblphhxfbgd}; Akira Maruoka {Akira Maruoka Dblpdbxbejf}
+Expanders, Sorting in Rounds and Superconcentrators of Limited Depth | Noga Alon {Noga Alon Dblpaxnalon}
+White Pebbles Help | Robert E. Wilber {Robert E. Wilber Dblphixeaje}
+Stable Prehension with Three Fingers | Brenda S. Baker {Brenda S. Baker Dblpebxgahg}; Steven Fortune {Steven Fortune Dblpfxstevenfortune}; Eric Grosse {Eric Grosse Dblpcexiac}
+Riemann Hypothesis and Finding Roots over Finite Fields | Ming-Deh A. Huang {Ming-Deh A. Huang Dblphdxcaab}
+Computing with Polynomials Given by Straight-Line Programs I: Greatest Common Divisors | Erich L. Kaltofen {Erich L. Kaltofen Dblpkxerichkaltofen}
+Efficient Parallel Solution of Linear Systems | Victor Y. Pan {Victor Y. Pan Dblpjdxcjaa}; John H. Reif {John H. Reif Dblprxjohnhreif}
+Polynomial Time Solutions of Some Problems in Computational Algebra | Katalin Friedl {Katalin Friedl Dblpgjxgjcg}; Lajos Rónyai {Lajos Rónyai Dblpddxfbfg}
+A General Approach to d-Dimensional Geometric Queries (Extended Abstract) | Andrew Chi-Chih Yao {Andrew Chi-Chih Yao Dblpyxandrewchichihyao}; F. Frances Yao {F. Frances Yao Dblpyxffyao}
+Space-Time Tradeoffs for Orthogonal Range Queries (Extended Abstract) | Pravin M. Vaidya {Pravin M. Vaidya Dblpcaxfdgc}
+A Probabilistic Algorithm for the Post Office Problem | Kenneth L. Clarkson {Kenneth L. Clarkson Dblpijxchid}
+A Linear Time Algorithm for Finding Dominators in Flow Graphs and Related Problems | Dov Harel {Dov Harel Dblpjbxbgfg}
+Multicommodity Flows in Planar Undirected Graphs and Shortest Paths | Hitoshi Suzuki {Hitoshi Suzuki Dblpdaxfbcf}; Takao Nishizeki {Takao Nishizeki Dblpnxtakaonishizeki}; Nobuji Saito {Nobuji Saito Dblpbjxggae}
+The Effect of Updates in Binary Search Trees | Joseph C. Culberson {Joseph C. Culberson Dblpfgxeeff}
+Finding the Median Requires 2n Comparisons | Samuel W. Bent {Samuel W. Bent Dblpjjxejd}; John W. John {John W. John Dblpffxggdg}
+Self-Organizing Sequential Search and Hilbert's Inequalities | Fan R. K. Chung {Fan R. K. Chung Dblpcxfrkchung}; D. J. Hajela {D. J. Hajela Dblpcaxfcfd}; Paul D. Seymour {Paul D. Seymour Dblpfcxbbdf}
+On the Expected Behaviour of Disjoint Set Union Algorithms | Béla Bollobás {Béla Bollobás Dblpggxgadj}; István Simon {István Simon Dblphbxfgfh}
+Concurrent Dynamic Logic (Extended Abstract) | David Peleg {David Peleg Dblppxdavidpeleg}
+Improved Upper and Lower Bounds for Modal Logics of Programs: Preliminary Report | Moshe Y. Vardi {Moshe Y. Vardi Dblpvxmosheyvardi}; Larry J. Stockmeyer {Larry J. Stockmeyer Dblpeaxiaf}
+Transition Systems, Infinitary Languages and the Semantics of Uniform Concurrency | J. W. de Bakker {J. W. de Bakker Dblpdxjacodebakker}; John-Jules Ch. Meyer {John-Jules Ch. Meyer Dblpmxjjcmeyer}; Ernst-Rüdiger Olderog {Ernst-Rüdiger Olderog Dblpoxernstrudigerolderog}; Jeffery I. Zucker {Jeffery I. Zucker Dblpfbxcahe}
+Provable Isomorphisms and Domain Equations in Models of Typed Languages (Preliminary Version) | Kim B. Bruce {Kim B. Bruce Dblpbxkimbbruce}; Giuseppe Longo {Giuseppe Longo Dblpeexdhie}
+Equational Theories and Database Constraints | Stavros S. Cosmadakis {Stavros S. Cosmadakis Dblpebxcagd}; Paris C. Kanellakis {Paris C. Kanellakis Dblpkxparisckanellakis}
+The Polynomial Hierarchy and Fragments of Bounded Arithmetic (Extended Abstract) | Samuel R. Buss {Samuel R. Buss Dblpbxsamuelrbuss}
+The Knowledge Complexity of Interactive Proof-Systems (Extended Abstract) | Shafi Goldwasser {Shafi Goldwasser Dblpgxshafigoldwasser}; Silvio Micali {Silvio Micali Dblpejxfggb}; Charles Rackoff {Charles Rackoff Dblpiixbdeb}
+An Internal Semantics for Modal Logic: Preliminary Report | Ronald Fagin {Ronald Fagin Dblpfxronaldfagin}; Moshe Y. Vardi {Moshe Y. Vardi Dblpvxmosheyvardi}
+An O(\mathop lg n) Expected Rounds Randomized Byzantine Generals Protocol | Gabriel Bracha {Gabriel Bracha Dblpfexedde}
+Fault Tolerance of Minimal Path Routings in a Network | Paul Feldman {Paul Feldman Dblpdhxgjdb}
+The Distributed Firing Squad Problem (Preliminary Version) | Brian A. Coan {Brian A. Coan Dblphixgihi}; Danny Dolev {Danny Dolev Dblpdxdannydolev}; Cynthia Dwork {Cynthia Dwork Dblpidxggbg}; Larry J. Stockmeyer {Larry J. Stockmeyer Dblpeaxiaf}
+Optimal Precision in the Presence of Uncertainty (Preliminary Version) | Joseph Y. Halpern {Joseph Y. Halpern Dblphxjosephyhalpern}; Nimrod Megiddo {Nimrod Megiddo Dblpmxnimrodmegiddo}; Ashfaq A. Munshi {Ashfaq A. Munshi Dblphhxbhjf}
+The Cryptographic Security of Truncated Linearly Related Variables | Johan Håstad {Johan Håstad Dblpehxdbff}; Adi Shamir {Adi Shamir Dblpsxadishamir}
+One-Way Functions and Pseudorandom Generators | Leonid A. Levin {Leonid A. Levin Dblplxleonidalevin}
+Towards a Strong Communication Complexity Theory or Generating Quasi-Random Sequences from Two Communicating Slightly-random Sources (Extended Abstract) | Umesh V. Vazirani {Umesh V. Vazirani Dblpvxuvvazirani}
+On the Stability of the Ethernet | Jonathan Goodman {Jonathan Goodman Dblpbcxgcbg}; Albert G. Greenberg {Albert G. Greenberg Dblpgxalbertggreenberg}; Neal Madras {Neal Madras Dblpcjxfghf}; Peter March {Peter March Dblphdxeijf}
+A Simple Three-Dimensional Real-Time Reliable Cellular Array | Péter Gács {Péter Gács Dblpgxpgacs}; John H. Reif {John H. Reif Dblprxjohnhreif}
+Doubly Lexical Orderings of Matrices | Anna Lubiw {Anna Lubiw Dblpdexeecd}
+The Complexity of the Equivalence Problem for Commutative Semigroups and Symmetric Vector Addition Systems | Dung T. Huynh {Dung T. Huynh Dblpdjxfbci}
+Fast Algorithms for N-Dimensional Restrictions of Hard Problems | Friedhelm Meyer auf der Heide {Friedhelm Meyer auf der Heide Dblphxfmaufderheide}
+Trading Group Theory for Randomness | László Babai {László Babai Dblpbxlaszlobabai}
+An Algorithm for Finding Hamilton Cycles in a Random Graph | Béla Bollobás {Béla Bollobás Dblpggxgadj}; Trevor I. Fenner {Trevor I. Fenner Dblpfxtrevorifenner}; Alan M. Frieze {Alan M. Frieze Dblpfxalanmfrieze}
+Compression and Ranking | Andrew V. Goldberg {Andrew V. Goldberg Dblpgxandrewvgoldberg}; Michael Sipser {Michael Sipser Dblpsxmichaelsipser}
+The Complexity of Backtrack Searches (Preliminary Version) | Larry Carter {Larry Carter Dblpcxlarrycarter}; Larry J. Stockmeyer {Larry J. Stockmeyer Dblpeaxiaf}; Mark N. Wegman {Mark N. Wegman Dblpjjxjf}
+NP Is as Easy as Detecting Unique Solutions | Leslie G. Valiant {Leslie G. Valiant Dblpvxlesliegvaliant}; Vijay V. Vazirani {Vijay V. Vazirani Dblpiexfiag}
+Are Search and Decision Problems Computationally Equivalent? | Richard M. Karp {Richard M. Karp Dblpkxrichardmkarp}; Eli Upfal {Eli Upfal Dblpuxeliupfal}; Avi Wigderson {Avi Wigderson Dblpwxaviwigderson}
+Dual Integer Linear Programs and the Relationship between their Optima | Ron Aharoni {Ron Aharoni Dblpbexbbag}; Paul Erdös {Paul Erdös Dblpexperdos}; Nathan Linial {Nathan Linial Dblplxnathanlinial}

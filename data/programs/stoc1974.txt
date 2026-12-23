@@ -1,0 +1,38 @@
+# STOC 1974
+# source: https://dblp.org/db/conf/stoc/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Degrees of Translatability and Canonical Forms in Program Schemas: Part I | Ashok K. Chandra {Ashok K. Chandra Dblpfgxecgh}
+Semantics and Axiomatics of a Simple Recursive Language | Bruno Courcelle {Bruno Courcelle Dblpcxbcourcelle}; Jean Vuillemin {Jean Vuillemin Dblpghxddf}
+The Decidability of Equivalence for Deterministic Finite-Turn Pushdown Automata | Leslie G. Valiant {Leslie G. Valiant Dblpvxlesliegvaliant}
+Storage Requirements for Deterministic Polynomial Time Recognizable Languages | Stephen A. Cook {Stephen A. Cook Dblpcxstephenacook}; Ravi Sethi {Ravi Sethi Dblpdexdacg}
+Complete Problems for Deterministic Polynomial Time | Neil D. Jones {Neil D. Jones Dblpjxneildjones}; William T. Laaser {William T. Laaser Dblphhxdgb}
+Some Simplified NP-Complete Problems | M. R. Garey {M. R. Garey Dblpgxmrgarey}; David S. Johnson {David S. Johnson Dblpjxdavidsjohnson}; Larry J. Stockmeyer {Larry J. Stockmeyer Dblpeaxiaf}
+Computational Parallels between the Regular and Context-Free Languages | Harry B. Hunt III {Harry B. Hunt III Dblphxharrybhuntiii}; Daniel J. Rosenkrantz {Daniel J. Rosenkrantz Dblpiaxgbaf}
+Complexity Measures for Regular Expressions | Andrzej Ehrenfeucht {Andrzej Ehrenfeucht Dblpexaehrenfeucht}; H. Paul Zeiger {H. Paul Zeiger Dblpbcxcjha}
+The Power of Negative Thinking in Multiplying Boolean Matrices | Vaughan R. Pratt {Vaughan R. Pratt Dblppxvrpratt}
+Determining Graph Properties from Matrix Representations | David G. Kirkpatrick {David G. Kirkpatrick Dblpbjxbcic}
+Computational Complexity of Probabilistic Turing Machines | John T. Gill III {John T. Gill III Dblpaixdhaj}
+Polynomial and Abstract Subrecursive Classes | Kurt Mehlhorn {Kurt Mehlhorn Dblpmxkurtmehlhorn}
+Comparisons of Polynomial-Time Reducibilities | Richard E. Ladner {Richard E. Ladner Dblplxreladner}; Nancy A. Lynch {Nancy A. Lynch Dblplxnancyalynch}; Alan L. Selman {Alan L. Selman Dblpsxalanlselman}
+A Characterization of the Power of Vector Machines | Vaughan R. Pratt {Vaughan R. Pratt Dblppxvrpratt}; Michael O. Rabin {Michael O. Rabin Dblprxmorabin}; Larry J. Stockmeyer {Larry J. Stockmeyer Dblpeaxiaf}
+On the Lengths of Proofs in the Propositional Calculus (Preliminary Version) | Stephen A. Cook {Stephen A. Cook Dblpcxstephenacook}; Robert A. Reckhow {Robert A. Reckhow Dblpchxcdbb}
+On the Complexity of the Theories of Weak Direct Products: A Preliminary Report | Charles Rackoff {Charles Rackoff Dblpiixbdeb}
+Structure of Complexity in the Weak Monadic Second-Order Theories of the Natural Numbers | Edward L. Robertson {Edward L. Robertson Dblprxelrobertson}
+Linear Time Algorithm for Isomorphism of Planar Graphs (Preliminary Report) | John E. Hopcroft {John E. Hopcroft Dblphxjohnehopcroft}; J. K. Wong {J. K. Wong Dblpjexbidi}
+Testing Graph Connectivity | Robert Endre Tarjan {Robert Endre Tarjan Dblptxrobertendretarjan}
+Efficient Stable Sorting with Minimal Extra Space | Edward C. Horvath {Edward C. Horvath Dblpiexcdfb}
+An Efficient Algorithm for Computing Optimal Desk Merge Patterns (Extended Abstract) | Laurent Hyafil {Laurent Hyafil Dblpeixdccb}; F. Prusker {F. Prusker Dblpfbxcagi}; Jean Vuillemin {Jean Vuillemin Dblpghxddf}
+Limitations of Synchronization Primitives with Conditional Branching and Global Variables | Richard J. Lipton {Richard J. Lipton Dblplxrichardjlipton}
+Construction with Parallel Derivatives of the Closure of a Parallel Program Schema | Jonathan K. Millen {Jonathan K. Millen Dblphdxfbgi}
+Parallel Scheduling of Programs in a Restricted Model of Computation | K. Vairavan {K. Vairavan Dblpvxkvairavan}; Richard A. DeMillo {Richard A. DeMillo Dblpbaxdicd}
+Some Restrictions on W-Grammars | Sheila A. Greibach {Sheila A. Greibach Dblpgxsheilaagreibach}
+A New Grammatical Transformation into LL(k) Form (Extended Abstract) | Michael Hammer {Michael Hammer Dblpegxeeha}
+Observations on Nondeterministic Multidimensional Iterative Arrays | Joel I. Seiferas {Joel I. Seiferas Dblpsxjoeliseiferas}
+Intersections of Linear Context-Free Languages and Reversal-Bounded Multipushdown Machines (Extended Abstract) | Ronald V. Book {Ronald V. Book Dblpfixccgb}; Maurice Nivat {Maurice Nivat Dblpafxghjf}; Mike Paterson {Mike Paterson Dblppxmikepaterson}
+Managing Storage for Extendible Arrays | Arnold L. Rosenberg {Arnold L. Rosenberg Dblprxarnoldlrosenberg}
+A Partial Solution to the Reachability-Problem for Vector-Addition Systems | Jan van Leeuwen {Jan van Leeuwen Dblplxjvleeuwen}
+On Some Generalizations of Binary Search | David P. Dobkin {David P. Dobkin Dblpdxdavidpdobkin}; Richard J. Lipton {Richard J. Lipton Dblplxrichardjlipton}
+Computational Complexity and Numerical Stability | Webb Miller {Webb Miller Dblpmxwebbmiller}
+New Algorithms and Lower Bounds for the Parallel Evaluation of Certain Rational Expressions | H. T. Kung {H. T. Kung Dblpkxhtkung}
+Combining Dimensionality and Rate of Growth Arguments for Establishing Lower Bounds on the Number of Multiplications | Zvi M. Kedem {Zvi M. Kedem Dblpkxzvimkedem}
+On the Number of Additions to Compute Specific Polynomials (Preliminary Version) | Allan Borodin {Allan Borodin Dblpacxfbge}; Stephen A. Cook {Stephen A. Cook Dblpcxstephenacook}

@@ -1,0 +1,41 @@
+# STOC 1978
+# source: https://dblp.org/db/conf/stoc/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Combinatorial Optimization with Rational Objective Functions | Nimrod Megiddo {Nimrod Megiddo Dblpmxnimrodmegiddo}
+Maximization Problems on Graphs with Edge Weights Chosen from a Normal Distribution (Extended Abstract) | George S. Lueker {George S. Lueker Dblplxgslueker}
+A Representation for Linear Lists with Movable Fingers | Mark R. Brown {Mark R. Brown Dblpiexejac}; Robert Endre Tarjan {Robert Endre Tarjan Dblptxrobertendretarjan}
+The Macro Model for Data Compression (Extended Abstract) | James A. Storer {James A. Storer Dblpsxjamesastorer}; Thomas G. Szymanski {Thomas G. Szymanski Dblphaxbhff}
+The Subgraph Homeomorphism Problem | Andrea S. LaPaugh {Andrea S. LaPaugh Dblplxaslapaugh}; Ronald L. Rivest {Ronald L. Rivest Dblprxronaldlrivest}
+On the n^log n Isomorphism Technique: A Preliminary Report | Gary L. Miller {Gary L. Miller Dblpmxgarylmiller}
+Exact and Approximate Membership Testers | Larry Carter {Larry Carter Dblpcxlarrycarter}; Robert Floyd {Robert W. Floyd Dblpfxrobertffloyd}; John Gill {John Gill Dblpgfxddfd}; George Markowsky {George Markowsky Dblpbhxcjf}; Mark N. Wegman {Mark N. Wegman Dblpjjxjf}
+Tree Transducers, L Systems and Two-Way Machines (Extended Abstract) | Joost Engelfriet {Joost Engelfriet Dblpexjoostengelfriet}; Grzegorz Rozenberg {Grzegorz Rozenberg Dblprxgrzegorzrozenberg}; Giora Slutzki {Giora Slutzki Dblpifxhaai}
+Operational and Semantic Equivalence between Recursive Programs | Jean-Claude Raoult {Jean-Claude Raoult Dblpdaxdgje}; Jean Vuillemin {Jean Vuillemin Dblpghxddf}
+A New Solution to the Critical Section Problem | Howard P. Katseff {Howard P. Katseff Dblpbfxeabf}
+A Unified Approach to Models of Synchronous Parallel Machines | Leslie M. Goldschlager {Leslie M. Goldschlager Dblpfdxdabf}
+Computability Theory in Admissible Domains | Edward Sciore {Edward Sciore Dblpeexcdae}; A. Tang {A. Tang Dblpbbxcced}
+On Formulating Simultaneity for Studying Parallelism and Synchronization | Raymond E. Miller {Raymond E. Miller Dblpmxraymondemiller}; Chee-Keng Yap {Chee-Keng Yap Dblpyxcheekengyap}
+Parallelism in Random Access Machines | Steven Fortune {Steven Fortune Dblpfxstevenfortune}; James Wyllie {James Wyllie Dblpbfxgeee}
+Data Type Specification: Parameterization and the Power of Specification Techniques | James W. Thatcher {James W. Thatcher Dblphhxeiha}; Eric G. Wagner {Eric G. Wagner Dblpbaxgbge}; Jesse B. Wright {Jesse B. Wright Dblpdcxccjf}
+An Efficient Algorithm for Determining Whether a Cubic Graph is Toroidal | I. S. Filotti {I. S. Filotti Dblpafxbhaj}
+Switching Functions Whose Monotone Complexity Is Nearly Quadratic | Ingo Wegener {Ingo Wegener Dblpwxiwegener}
+Straight-Line Program Length as a Parameter for Complexity Measures | Nancy A. Lynch {Nancy A. Lynch Dblplxnancyalynch}
+Computational Complexity of Computing Polynomials over the Fields of Real and Complex Numbers | Victor Y. Pan {Victor Y. Pan Dblpjdxcjaa}
+Optimal Evaluation of Pairs of Bilinear Forms | Joseph F. JáJá {Joseph F. JáJá Dblpjxjosephjaja}
+Algorithms for Edge Coloring Bipartite Graphs | Harold N. Gabow {Harold N. Gabow Dblpgxharoldngabow}; Oded Kariv {Oded Kariv Dblpdjxebcd}
+On the Parallel Evaluation of Multivariate Polynomials | Laurent Hyafil {Laurent Hyafil Dblpeixdccb}
+Time-Space Tradeoffs for Computing Functions, Using Connectivity Properties of their Circuits | Martin Tompa {Martin Tompa Dblptxmartintompa}
+An NP-Complete Number-Theoretic Problem | Eitan M. Gurari {Eitan M. Gurari Dblpgxeitanmgurari}; Oscar H. Ibarra {Oscar H. Ibarra Dblpixoscarhibarra}
+The Complexity of Satisfiability Problems | Thomas J. Schaefer {Thomas J. Schaefer Dblpfjxghbd}
+Coping with Errors in Binary Search Procedures (Preliminary Report) | Ronald L. Rivest {Ronald L. Rivest Dblprxronaldlrivest}; Albert R. Meyer {Albert R. Meyer Dblpmxarmeyer}; Daniel J. Kleitman {Daniel J. Kleitman Dblpaixffed}; Karl Winklmann {Karl Winklmann Dblpejxcedf}; Joel Spencer {Joel Spencer Dblpsxjoelhspencer}
+On Time-Space Classes and Their Relation to the Theory of Real Addition | Anni R. Bruss {Anni R. Bruss Dblpffxeace}; Albert R. Meyer {Albert R. Meyer Dblpmxarmeyer}
+On the Completeness of a Generalized Matching Problem | David G. Kirkpatrick {David G. Kirkpatrick Dblpbjxbcic}; Pavol Hell {Pavol Hell Dblphxpavolhell}
+Propositional Representation of Arithmetic Proofs (Preliminary Version) | Martin Dowd {Martin Dowd Dblpibxcghc}
+Node- and Edge-Deletion NP-Complete Problems | Mihalis Yannakakis {Mihalis Yannakakis Dblpyxmihalisyannakakis}
+On the Complexity of the Maximum Subgraph Problem | John M. Lewis {John M. Lewis Dblpjixdcbc}
+Nondeterminism and the Size of Two Way Finite Automata | William J. Sakoda {William J. Sakoda Dblphcxcee}; Michael Sipser {Michael Sipser Dblpsxmichaelsipser}
+Indexing of Subrecursive Classes | Dexter Kozen {Dexter Kozen Dblpkxdexterkozen}
+An Analysis of the Full Alpha-Beta Pruning Algorithm | Gérard M. Baudet {Gérard M. Baudet Dblphhxdjji}
+Anomaly Hierarchies of Mechanized Inductive Inference | John Case {John Case Dblpcxjohncase}; Carl H. Smith {Carl H. Smith Dblpsxcarlhsmith}
+Presburger Arithmetic with Bounded Quantifier Alternation | C. R. Reddy {C. R. Reddy Dblpbixcjfh}; Donald W. Loveland {Donald W. Loveland Dblpcdxbhgh}
+A Practical Decision Method for Propositional Dynamic Logic: Preliminary Report | Vaughan R. Pratt {Vaughan R. Pratt Dblppxvrpratt}
+Relativized Questions Involving Probabilistic Algorithms | Charles Rackoff {Charles Rackoff Dblpiixbdeb}

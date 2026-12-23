@@ -1,0 +1,53 @@
+# STOC 1987
+# source: https://dblp.org/db/conf/stoc/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Matrix Multiplication via Arithmetic Progressions | Don Coppersmith {Don Coppersmith Dblpcgxbfj}; Shmuel Winograd {Shmuel Winograd Dblpwxshmuelwinograd}
+Solving Minimum-Cost Flow Problems by Successive Approximation | Andrew V. Goldberg {Andrew V. Goldberg Dblpgxandrewvgoldberg}; Robert Endre Tarjan {Robert Endre Tarjan Dblptxrobertendretarjan}
+A New Approach to All Pairs Shortest Paths in Planar Graphs (Extended Abstract) | Greg N. Frederickson {Greg N. Frederickson Dblpfxgregnfrederickson}
+An Algorithm for Linear Programming which Requires O(((m+n)n^2 + (m+n)^1.5 n)L) Arithmetic Operations | Pravin M. Vaidya {Pravin M. Vaidya Dblpcaxfdgc}
+A Linear Time Algorithm for Computing the Voronoi Diagram of a Convex Polygon | Alok Aggarwal {Alok Aggarwal Dblphfxdafa}; Leonidas J. Guibas {Leonidas J. Guibas Dblpgxleonidasjguibas}; James B. Saxe {James B. Saxe Dblpjfxbiaf}; Peter W. Shor {Peter W. Shor Dblpsxpeterwshor}
+Testing for Cycles in Infinite Graphs with Periodic Structure (Extended Abstract) | Kazuo Iwano {Kazuo Iwano Dblpgfxfhbg}; Kenneth Steiglitz {Kenneth Steiglitz Dblpsxkennethsteiglitz}
+Approximation Algorithms for Shortest Path Motion Planning (Extended Abstract) | Kenneth L. Clarkson {Kenneth L. Clarkson Dblpijxchid}
+The Complexity of Cutting Convex Polytopes | Bernard Chazelle {Bernard Chazelle Dblpcxbernardchazelle}; Herbert Edelsbrunner {Herbert Edelsbrunner Dblpexherbertedelsbrunner}; Leonidas J. Guibas {Leonidas J. Guibas Dblpgxleonidasjguibas}
+Algebraic Methods in the Theory of Lower Bounds for Boolean Circuit Complexity | Roman Smolensky {Roman Smolensky Dblpbaxhcc}
+Optimal Bounds for Decision Problems on the CRCW PRAM | Paul Beame {Paul Beame Dblpbxpaulbeame}; Johan Håstad {Johan Håstad Dblpehxdbff}
+Two Tapes Are Better than One for Off-Line Turing Machines | Wolfgang Maass {Wolfgang Maass Dblpmxwolfgangmaass}; Georg Schnitger {Georg Schnitger Dblpadxdfie}; Endre Szemerédi {Endre Szemerédi Dblpjexbgbb}
+Finite Monoids and the Fine Structure of NC¹ | David A. Mix Barrington {David A. Mix Barrington Dblpbxdambarrington}; Denis Thérien {Denis Thérien Dblptxdenistherien}
+The Strong Exponential Hierarchy Collapses | Lane A. Hemachandra {Lane A. Hemachandra Dblphxlaneahemaspaandra}
+The Boolean Formula Value Problem Is in ALOGTIME | Samuel R. Buss {Samuel R. Buss Dblpbxsamuelrbuss}
+Deterministic Simulation in LOGSPACE | Miklós Ajtai {Miklós Ajtai Dblpjaxgjeh}; János Komlós {János Komlós Dblpjcxgjff}; Endre Szemerédi {Endre Szemerédi Dblpjexbgbb}
+Properties that Characterize LOGCFL | H. Venkateswaran {H. Venkateswaran Dblpfcxfeah}
+Some Consequences of the Existence of Pseudorandom Generators | Eric Allender {Eric Allender Dblpaxeallender}
+Efficiency Considerations in Using Semi-random Sources (Extended Abstract) | Umesh V. Vazirani {Umesh V. Vazirani Dblpvxuvvazirani}
+Imperfect Random Sources and Discrete Controlled Processes | David Lichtenstein {David Lichtenstein Dblpidxegb}; Nathan Linial {Nathan Linial Dblplxnathanlinial}; Michael E. Saks {Michael E. Saks Dblpsxmichaelesaks}
+The Power of Randomness for Communication Complexity (Preliminary Version) | Martin Fürer {Martin Fürer Dblpabxfbhg}
+Towards a Theory of Software Protection and Simulation by Oblivious RAMs | Oded Goldreich {Oded Goldreich Dblpgxodedgoldreich}
+On Hiding Information from an Oracle (Extended Abstract) | Martín Abadi {Martín Abadi Dblpaxmartinabadi}; Joan Feigenbaum {Joan Feigenbaum Dblpfxjoanfeigenbaum}; Joe Kilian {Joe Kilian Dblpicxecdi}
+The Complexity of Perfect Zero-Knowledge (Extended Abstract) | Lance Fortnow {Lance Fortnow Dblpfxlancefortnow}
+Zero Knowledge Proofs of Identity | Uriel Feige {Uriel Feige Dblpfxurielfeige}; Amos Fiat {Amos Fiat Dblpagxije}; Adi Shamir {Adi Shamir Dblpsxadishamir}
+How to Play any Mental Game or A Completeness Theorem for Protocols with Honest Majority | Oded Goldreich {Oded Goldreich Dblpgxodedgoldreich}; Silvio Micali {Silvio Micali Dblpejxfggb}; Avi Wigderson {Avi Wigderson Dblpwxaviwigderson}
+Optimal Distributed Algorithms for Minimum Weight Spanning Tree, Counting, Leader Election and Related Problems (Detailed Summary) | Baruch Awerbuch {Baruch Awerbuch Dblpaxbaruchawerbuch}
+Analysis of Backoff Protocols for Multiple Access Channels (Extended Abstract) | Johan Håstad {Johan Håstad Dblpehxdbff}; Frank Thomson Leighton {Frank Thomson Leighton Dblplxfrankthomsonleighton}; Brian Rogoff {Brian Rogoff Dblpbfxfibi}
+Dynamic Parallel Complexity of Computational Circuits | Gary L. Miller {Gary L. Miller Dblpmxgarylmiller}; Shang-Hua Teng {Shang-Hua Teng Dblptxshanghuateng}
+Constructing Disjoint Paths on Expander Graphs (Extended Abstract) | David Peleg {David Peleg Dblppxdavidpeleg}; Eli Upfal {Eli Upfal Dblpuxeliupfal}
+Reconfiguring a Hypercube in the Presence of Faults (Extended Abstract) | Johan Håstad {Johan Håstad Dblpehxdbff}; Frank Thomson Leighton {Frank Thomson Leighton Dblplxfrankthomsonleighton}; Mark Newman {Mark Newman Dblpbdxbide}
+On the Learnability of Boolean Formulae | Michael J. Kearns {Michael J. Kearns Dblphixgifi}; Ming Li {Ming Li Dblplxminglib}; Leonard Pitt {Leonard Pitt Dblphgxehib}; Leslie G. Valiant {Leslie G. Valiant Dblpvxlesliegvaliant}
+On Learning Boolean Functions | B. K. Natarajan {B. K. Natarajan Dblpnxbknatarajan}
+A Model for Hierarchical Memory | Alok Aggarwal {Alok Aggarwal Dblphfxdafa}; Bowen Alpern {Bowen Alpern Dblpihxfaab}; Ashok K. Chandra {Ashok K. Chandra Dblpfgxecgh}; Marc Snir {Marc Snir Dblpeaxdaeh}
+Parallel Symmetry-Breaking in Sparse Graphs | Andrew V. Goldberg {Andrew V. Goldberg Dblpgxandrewvgoldberg}; Serge A. Plotkin {Serge A. Plotkin Dblpedxhdc}; Gregory E. Shannon {Gregory E. Shannon Dblpgbxcehf}
+A Random NC Algorithm for Depth First Search | Alok Aggarwal {Alok Aggarwal Dblphfxdafa}; Richard J. Anderson {Richard J. Anderson Dblpjdxgagh}
+A New Graph Triconnectivity Algorithm and Its Parallelization | Gary L. Miller {Gary L. Miller Dblpmxgarylmiller}; Vijaya Ramachandran {Vijaya Ramachandran Dblpajxfbbd}
+Matching Is as Easy as Matrix Inversion | Ketan Mulmuley {Ketan Mulmuley Dblpebxcbjg}; Umesh V. Vazirani {Umesh V. Vazirani Dblpvxuvvazirani}; Vijay V. Vazirani {Vijay V. Vazirani Dblpiexfiag}
+Fast Parallel Algorithms for Chordal Graphs (Extended Abstract) | Joseph Naor {Joseph Naor Dblpnxjosephnaor}; Moni Naor {Moni Naor Dblpnxmoninaor}; Alejandro A. Schäffer {Alejandro A. Schäffer Dblpgixeihf}
+Two Algorithms for Maintaining Order in a List | Paul F. Dietz {Paul F. Dietz Dblpehxgcjg}; Daniel Dominic Sleator {Daniel Dominic Sleator Dblpsxdanieldominicsleator}
+An Optimal Online Algorithm for Metrical Task Systems | Allan Borodin {Allan Borodin Dblpacxfbge}; Nathan Linial {Nathan Linial Dblplxnathanlinial}; Michael E. Saks {Michael E. Saks Dblpsxmichaelesaks}
+Searching a Two Key Table Under a Single Key | J. Ian Munro {J. Ian Munro Dblpmxjianmunro}
+The Pagenumber of Genus g Graphs is O(g) | Lenwood S. Heath {Lenwood S. Heath Dblphxlenwoodsheath}; Sorin Istrail {Sorin Istrail Dblpfjxega}
+Simple Algebras Are Difficult | Lajos Rónyai {Lajos Rónyai Dblpddxfbfg}
+Permutation Groups in NC | László Babai {László Babai Dblpbxlaszlobabai}; Eugene M. Luks {Eugene M. Luks Dblpccxgfhf}; Ákos Seress {Ákos Seress Dblpfjxcaac}
+Threshold Spectra for Random Graphs | Saharon Shelah {Saharon Shelah Dblpsxsaharonshelah}; Joel Spencer {Joel Spencer Dblpsxjoelhspencer}
+The Decision Problem for the Probabilities of Higher-Order Properties | Phokion G. Kolaitis {Phokion G. Kolaitis Dblpkxpgkolaitis}; Moshe Y. Vardi {Moshe Y. Vardi Dblpvxmosheyvardi}
+Size-Time Complexity of Boolean Networks for Prefix Computations | Gianfranco Bilardi {Gianfranco Bilardi Dblpdgxbadg}; Franco P. Preparata {Franco P. Preparata Dblppxfppreparata}
+Single-Factor Hensel Lifting and its Application to the Straight-Line Complexity of Certain Polynomials | Erich L. Kaltofen {Erich L. Kaltofen Dblpkxerichkaltofen}
+Realistic Analysis of Some Randomized Algorithms | Eric Bach {Eric Bach Dblpbxericbach}
+Recognizing Primes in Random Polynomial Time | Leonard M. Adleman {Leonard M. Adleman Dblpaxleonardmadleman}; Ming-Deh A. Huang {Ming-Deh A. Huang Dblphdxcaab}

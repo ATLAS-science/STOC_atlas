@@ -1,0 +1,26 @@
+# STOC 1971
+# source: https://dblp.org/db/conf/stoc/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Formal Languages and Power Series | Donald F. Stanat {Donald F. Stanat Dblpsxdonaldfstanat}
+An Algebraic Theory of Recursive Definitions and Recursive Languages | Eric G. Wagner {Eric G. Wagner Dblpbaxgbge}
+Loop Schemata | Robert L. Constable {Robert L. Constable Dblpcxrobertlconstable}
+Some Results Concerning Efficient and Optimal Algorithms | J. Ian Munro {J. Ian Munro Dblpmxjianmunro}
+Fast Matrix Multiplication | Charles M. Fiduccia {Charles M. Fiduccia Dblpbaxficj}
+Linear Representation of Tree Structure: A Mathematical Theory of Parenthesis-Free Notations | William James Meyers {William James Meyers Dblpcigxiidg}
+On Generalized Finite Automata and Unrestricted Generative Grammars | H. W. Buttelmann {H. W. Buttelmann Dblpfgxddec}
+Some Results in Tree Automata | Leon S. Levy {Leon S. Levy Dblpbcxcehc}; Aravind K. Joshi {Aravind K. Joshi Dblpjxaravindkjoshi}
+Block Structure: Retention or Deletion? (Extended Abstract) | Daniel M. Berry {Daniel M. Berry Dblpahxfeeh}
+On the Parallel Computation of Local Operations | Shi-Kuo Chang {Shi-Kuo Chang Dblpcxshikuochang}
+An Iteration Theorem for One-Counter Languages | Luc Boasson {Luc Boasson Dblpahxcjcg}
+Intersection-Closed full AFL and the Recursively Enumerable Languages | Seymour Ginsburg {Seymour Ginsburg Dblpgxseymourginsburg}; Jonathan Goldstine {Jonathan Goldstine Dblpdexgfif}
+Absolutely Parallel Grammars and Two-Way Deterministic Finite-State Transducers | Václav Rajlich {Václav Rajlich Dblprxvaclavrajlich}
+Addressable Data Graphs: Extended Abstract | Arnold L. Rosenberg {Arnold L. Rosenberg Dblprxarnoldlrosenberg}
+The Complexity of Theorem-Proving Procedures | Stephen A. Cook {Stephen A. Cook Dblpcxstephenacook}
+The Care and Feeding of LR(k) Grammars | Alfred V. Aho {Alfred V. Aho Dblpaxavaho}; Jeffrey D. Ullman {Jeffrey D. Ullman Dblpuxjeffreydullman}
+Domolki's Algorithm Applied to Generalized Overlap Resolvable Grammars | David S. Wise {David S. Wise Dblpfgxefef}
+An Algorithm Generating the Decision Table of a Deterministic Bottom Up Parser for a Subset of Context Free Grammars | Gérard Terrine {Gérard Terrine Dblpjexibc}
+A Decision Procedure for Generalized Sequential Mapability-onto of Regular Sets | Robert McNaughton {Robert McNaughton Dblpiaxffab}
+Algebraic Structure Theory of Stochastic Machines | Eugene S. Santos {Eugene S. Santos Dblpgexejhd}
+Complexity of Formal Translations and Speed-Up Results | Robert L. Constable {Robert L. Constable Dblpcxrobertlconstable}; Juris Hartmanis {Juris Hartmanis Dblpiexfgfg}
+Classification of Computable Functions by Primitive Recursive Classes | Michael Machtey {Michael Machtey Dblpabxdief}
+Complexity Classes of Partial Recursive Functions (Preliminary Version) | Edward L. Robertson {Edward L. Robertson Dblprxelrobertson}

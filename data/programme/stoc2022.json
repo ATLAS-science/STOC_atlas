@@ -1,0 +1,1001 @@
+{
+ "year": 2022,
+ "source": "https://acm-stoc.org/stoc2022/schedule_EDT.html",
+ "read": "2026-12-23",
+ "note": "The programme lists the papers of the parallel sessions 1 and 2 together; they are divided by the order of the page.",
+ "sessions": [
+  {
+   "title": "Accademia Nazionale dei Lincei event I",
+   "chairs": [
+    "Stefano Leonardi {Stefano Leonardi Dblplxstefanoleonardi}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Spin Glass Theory",
+     "authors": [
+      "Giorgio Parisi {Giorgio Parisi Dblpdjxcbjj}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Algorithmic Spin Glass Theory",
+     "authors": [
+      "Andrea Montanari {Andrea Montanari Dblpidxfaje}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Accademia Nazionale dei Lincei event II",
+   "chairs": [
+    "James R. Lee {James R. Lee Dblpeaxidh}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "We, The People, Agree",
+     "authors": [
+      "Silvio Micali {Silvio Micali Dblpejxfggb}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Navigating in a maelstrom",
+     "authors": [
+      "Patrick M. Hayden {Patrick M. Hayden Dblphxpatrickmhayden}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Testing quantum computers and quantum mechanics",
+     "authors": [
+      "Umesh V. Vazirani {Umesh V. Vazirani Dblpvxuvvazirani}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Invited talk",
+   "chairs": [
+    "Anupam Gupta {Anupam Gupta Dblpchxcjdb}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Pandemic Models",
+     "authors": [
+      "Claire Mathieu {Claire Kenyon Dblpkxclairekenyon}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Best Papers",
+   "chairs": [
+    "Anupam Gupta {Anupam Gupta Dblpchxcjdb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Locally testable codes with constant rate, distance, and locality",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Asymptotically good Quantum and locally testable classical LDPC codes",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Best Student Papers",
+   "chairs": [
+    "Anupam Gupta {Anupam Gupta Dblpchxcjdb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The optimal error resilience of interactive communication over binary channels",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The exact complexity of pseudorandom functions and the black-box natural proof barrier for bootstrapping results in computational complexity",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 1A: Quantum",
+   "chairs": [
+    "Ronald de Wolf {Ronald de Wolf Dblpwxronalddewolf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Nonlocal games, compression theorems, and the arithmetical hierarchy",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An area law for 2d frustration-free spin systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dequantizing the Quantum singular value transformation: hardness and applications to Quantum chemistry and the Quantum PCP conjecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Near-optimal Quantum algorithms for multivariate mean estimation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distributed Quantum inner product estimation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 1B: Randomness",
+   "chairs": [
+    "Sam Hopkins {Samuel B. Hopkins Dblpbdaxjafdyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The power of two choices in graphical allocation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Expanders via local edge flips in quasilinear time",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "(Fractional) online stochastic matching via fine-grained offline statistics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The power of multiple choices in online stochastic matching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Online edge coloring via tree recurrences and correlation decay",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 1C: Graph Algos",
+   "chairs": [
+    "Kasper Green Larsen {Kasper Green Larsen Dblpahxgcec}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The shortest even cycle problem is tractable",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hardness for triangle problems under even more believable hypotheses: reductions from real APSP, real 3SUM, and OV",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Edge connectivity augmentation in near-linear time",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal vertex connectivity oracles",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deterministic massively parallel connectivity",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2A: Pseudorandomness",
+   "chairs": [
+    "Swastik Kopparty {Swastik Kopparty Dblpiaxeigg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Hypercontractivity on high dimensional expanders",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hypercontractivity on high dimensional expanders (the paper of Bafna, Hopkins, Kaufman and Lovett)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Approximate polymorphisms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning low-degree functions from a logarithmic number of random queries",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Positive spectrahedra: invariance principles and pseudorandom generators",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2B: Streaming",
+   "chairs": [
+    "Michael Kapralov {Michael Kapralov Dblphgxgeah}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "New streaming algorithms for high dimensional EMD and MST",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Brooks' theorem in graph streams: a single-pass semi-streaming algorithm for ∆-coloring",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deterministic (1+ε)-approximate maximum matching with poly(1/ε) passes in the semi-streaming model and beyond",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deterministic graph coloring in the streaming model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Low-temperature Ising dynamics with random initializations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2C: Approximations",
+   "chairs": [
+    "Anupam Gupta {Anupam Gupta Dblpchxcjdb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A PTAS for unsplittable flow on a path",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A subpolynomial approximation algorithm for graph crossing number in low-degree graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improved approximation guarantees for shortest superstrings using cycle classification by overlap to length ratios",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Flow time scheduling and prefix Beck-Fiala",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bypassing the surface embedding: approximation schemes for network design in minor-free graphs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3A: Algebraic",
+   "chairs": [
+    "Mika Goos {Mika Göös Dblpcfxhfij}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Ideals, determinants, and straightening: proving and using lower bounds for polynomial ideals",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast, algebraic multivariate multipoint evaluation in small characteristic and applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Set-multilinear and non-commutative formula lower bounds for iterated matrix multiplication",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3B: Distributed",
+   "chairs": [
+    "Eva Rotenberg {Eva Rotenberg Dblpbdbxgjbb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Near-optimal distributed degree+1 coloring",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distributed ∆-coloring plays hide-and-seek",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Undirected (1+ε)-shortest paths via minor-aggregates: near-optimal deterministic parallel and distributed algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improved communication complexity of fault-tolerant consensus",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Byzantine agreement in polynomial time with near-optimal resilience",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3C: Continuous",
+   "chairs": [
+    "Jerry Li {Jerry Li Dblpbgcxiidi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "No self-concordant barrier interior point method is strongly polynomial",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improved iteration complexities for overconstrained p-norm regression",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Faster maxflow via improved dynamic spectral vertex sparsifiers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Combinatorics via closed orbits: number theoretic Ramanujan graphs are not unique neighbor expanders",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sparsified block elimination for directed laplacians",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the complexity of CSP-based ideal membership problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Matrix anti-concentration inequalities with applications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4A: Coding etc.",
+   "chairs": [
+    "Sam Hopkins {Samuel B. Hopkins Dblpbdaxjafdyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Circuits resilient to short-circuit errors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the hardness of dominant strategy mechanism design",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Explicit binary tree codes with sub-logarithmic size alphabet",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Interactive error correcting codes over binary erasure channels resilient to > ½ adversarial corruption",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deniable encryption in a Quantum world",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Algorithms and certificates for Boolean CSP refutation: smoothed is no harder than random",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Near-optimal no-regret learning for correlated equilibria in multi-player general-sum games",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4B: Matrices etc",
+   "chairs": [
+    "Kasper Green Larsen {Kasper Green Larsen Dblpahxgcec}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Matrix discrepancy from Quantum communication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A new framework for matrix discrepancy: partial coloring bounds via mirror descent",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Uniform approximations for Randomized Hadamard Transforms with applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Testing thresholds for high-dimensional sparse random geometric graphs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4C: AGT",
+   "chairs": [
+    "Brendan Lucier {Brendan Lucier Dblpajxgbjb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Computing simple mechanisms: Lift-and-round over marginal reduced forms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Approximately efficient bilateral trade",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The query complexity of certification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Pricing ordered items",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5A: Quantum",
+   "chairs": [
+    "Ronald de Wolf {Ronald de Wolf Dblpwxronalddewolf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Hamiltonian complexity in the thermodynamic limit",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Computational complexity of the ground state energy density problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimizing strongly interacting fermionic Hamiltonians",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Public-key Quantum money with a classical bank",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Quantum garbled circuits",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5B: Learning",
+   "chairs": [
+    "Jerry Li {Jerry Li Dblpbgcxiidi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Reproducibility in learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Kalman filtering with adversarial corruptions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast rates for nonparametric online learning: from realizability to learning in games",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Binary perceptron: efficient algorithms can find solutions in a rare well-connected cluster",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning general halfspaces with general Massart noise under the Gaussian distribution",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5C: FPT",
+   "chairs": [
+    "Euiwoong Lee {Euiwoong Lee Dblpbcjxfgce}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fast FPT-approximation of branchwidth",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lossy planarization: a constant-factor approximate kernelization for planar vertex deletion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fixed-parameter tractability of graph isomorphism in graphs with an excluded minor",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Twin-width IV: ordered graphs and matrices",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Directed flow-augmentation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6A: CSPs etc.",
+   "chairs": [
+    "Ryan Williams {Ryan Williams Dblpwxryanwilliams}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On approximability of satisfiable k-CSPs: I",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A characterization of approximability for biased CSPs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel repetition for all 3-player games over binary alphabet",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Complexity classification of counting graph homomorphisms modulo a prime number",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6B: Geometry/Metrics",
+   "chairs": [
+    "Anupam Gupta {Anupam Gupta Dblpchxcjdb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Towards optimal lower bounds for k-median and k-means coresets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deterministic, near-linear ε-approximation algorithm for geometric bipartite matching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Locality-sensitive orderings and applications to reliable spanners",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Nearly optimal vertex fault-tolerant spanners in optimal time: sequential, distributed, and parallel",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6C: Sublinear",
+   "chairs": [
+    "Michael Kapralov {Michael Kapralov Dblphgxgeah}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Almost-optimal sublinear-time edit distance in the low distance regime",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Edge sampling and graph parameter estimation via vertex neighborhood accesses",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Low-rank approximation with 1/ε1/3 matrix-vector products",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Constant inapproximability for PPA",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sublinear time spectral density estimation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Maintaining exact distances under multiple edge failures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Memory bounds for the experts problem",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7A: Complexity",
+   "chairs": [
+    "Mika Goos {Mika Göös Dblpcfxhfij}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A strong version of Cobham's theorem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "3.1n - o(n) circuit lower bounds for explicit functions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The approximate degree of DNF and CNF formulas",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Verifying the unseen: interactive proofs for label-invariant distribution properties",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7B: Learning",
+   "chairs": [
+    "Luca Trevisan {Luca Trevisan Dblptxlucatrevisan}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Robustly learning mixtures of k arbitrary Gaussians",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Clustering mixtures with almost optimal separation in polynomial time",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Clustering mixture models in almost-linear time via list-decodable mean estimation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "List-decodable covariance estimation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Randomized communication and implicit graph representations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient mean estimation with pure differential privacy via a sum-of-squares exponential mechanism",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7C: Data Structures",
+   "chairs": [
+    "Eva Rotenberg {Eva Rotenberg Dblpbdbxgjbb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On the optimal time/space tradeoff for hash tables",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An extendable data structure for incremental stable perfect hashing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Almost-linear ε-emulators for planar graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hop-constrained expander decompositions, oblivious routing, and distributed universal optimality",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal oblivious reconfigurable networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8A: Crypto/Coding",
+   "chairs": [
+    "Ryan Williams {Ryan Williams Dblpwxryanwilliams}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Linear space streaming lower bounds for approximating CSPs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Rate one-third non-malleable codes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Proving as fast as computing: succinct arguments with constant prover overhead",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the complexity of two-party differential privacy",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8B: MCMC",
+   "chairs": [
+    "Jerry Li {Jerry Li Dblpbgcxiidi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Entropic independence: optimal mixing of down-up random walks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Simple parallel algorithms for single-site dynamics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Computational thresholds for the fixed-magnetization Ising model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Approximate counting and sampling via local central limit theorems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8C: Fine-grained",
+   "chairs": [
+    "Karl Bringmann {Karl Bringmann Dblpjgxcged}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Hardness of approximation in p via short cycle removal: cycle detection, distance oracles, and beyond",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Breaking the nk barrier for minimum k-cut on simple graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tight dynamic problem lower bounds from generalized BMM and OMv",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Faster min-plus product for monotone instances",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Counting small induced subgraphs with hereditary properties",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 9A: Pseudorandomness",
+   "chairs": [
+    "Luca Trevisan {Luca Trevisan Dblptxlucatrevisan}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Pseudodeterminism: promises and lowerbounds",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Worst-case to average-case reductions via additive combinatorics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Robustness of average-case meta-complexity via pseudorandomness",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 9B: Approximation",
+   "chairs": [
+    "Euiwoong Lee {Euiwoong Lee Dblpbcjxfgce}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Breaching the 2-approximation barrier for the forest augmentation problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An improved approximation algorithm for the minimum k-edge connected multi-subgraph problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improved approximations for Euclidean k-means and k-median, via nested quasi-independent sets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Explainable k-means: don't be greedy, plant bigger trees!",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 9C: Dynamic",
+   "chairs": [
+    "Thatchaphol Saranurak {Thatchaphol Saranurak Dblpbcdxegje}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Subquadratic dynamic path reporting in directed graphs against an adaptive adversary",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic suffix array with polylogarithmic queries and updates",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic algorithms against an adaptive adversary: generic constructions and lower bounds",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Extractors for sum of two sources",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the complexity of dynamic submodular maximization",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpdjxcbjj": "39/2199",
+  "Dblpidxfaje": "83/5094",
+  "Dblplxstefanoleonardi": "l/StefanoLeonardi",
+  "Dblpejxfggb": "49/5661",
+  "Dblphxpatrickmhayden": "h/PatrickMHayden",
+  "Dblpvxuvvazirani": "v/UVVazirani",
+  "Dblpeaxidh": "40/837",
+  "Dblpkxclairekenyon": "k/ClaireKenyon",
+  "Dblpchxcjdb": "27/2931",
+  "Dblpwxronalddewolf": "w/RonalddeWolf",
+  "Dblpbdaxjafdyb": "130/9053-1",
+  "Dblpahxgcec": "07/6242",
+  "Dblpiaxeigg": "80/4866",
+  "Dblphgxgeah": "76/6407",
+  "Dblpcfxhfij": "25/7589",
+  "Dblpbdbxgjbb": "131/6911",
+  "Dblpbgcxiidi": "162/8838",
+  "Dblpajxgbjb": "09/6191",
+  "Dblpbcjxfgce": "129/5624",
+  "Dblpwxryanwilliams": "w/RyanWilliams",
+  "Dblptxlucatrevisan": "t/LucaTrevisan",
+  "Dblpjgxcged": "96/2643",
+  "Dblpbcdxegje": "123/4694"
+ }
+}

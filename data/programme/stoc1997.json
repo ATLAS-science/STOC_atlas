@@ -1,0 +1,598 @@
+{
+ "year": 1997,
+ "source": "https://acm-stoc.org/stoc1997/program.pdf",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited talk, May 4",
+   "chairs": [
+    "Peter Shor {Peter W. Shor Dblpsxpeterwshor}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Algorithmic Complexity in Coding Theory and the Minimum Distance Problem",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Invited talk, May 5",
+   "chairs": [
+    "Moti Yung {Moti Yung Dblpyxmotiyung}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Paul Erdös (1913-1996): His Influence on the Theory of Computing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 1A",
+   "chairs": [
+    "Richard Anderson {Richard J. Anderson Dblpjdxgagh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Some Optimal Inapproximability Results",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Complete Classification of the Approximability of Maximization Problems Derived from Boolean Constraint Satisfaction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "When Hamming Meets Euclid: The Approximability of Geometric TSP and MST (Extended Abstract)",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 1B",
+   "chairs": [
+    "Peter Shor {Peter W. Shor Dblpsxpeterwshor}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Approximate Complex Polynomial Evaluation in Near Constant Work Per Point",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast and Precise Computations of Discrete Fourier Transforms Using Cyclotomic Integers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Quantum Computation of Fourier Transforms over Symmetric Groups",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2A",
+   "chairs": [
+    "Martin Farach {Martin Farach Dblpfxmartinfarachcolton}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "General Techniques for Comparing Unrooted Evolutionary Trees",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tree Pattern Matching and Subset Matching in Randomized O(n log3m) Time",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2B",
+   "chairs": [
+    "Paul Beame {Paul Beame Dblpbxpaulbeame}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Randomized Omega(n2) Lower Bound for Knapsack",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exponential Lower Bounds for Depth 3 Boolean Circuits",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3A",
+   "chairs": [
+    "Valerie King {Valerie King Dblpkxvalerieking}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Approximating Total Flow Time on Parallel Machines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Non-clairvoyant Multiprocessor Scheduling of Jobs with Changing Execution Characteristics (Extended Abstract)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Better Bounds for Online Scheduling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal Time-Critical Scheduling via Resource Augmentation (Extended Abstract)",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3B",
+   "chairs": [
+    "Mihir Bellare {Mihir Bellare Dblpbxmbellare}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Practical Loss-Resilient Codes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Spectral Techniques for Expander Codes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fault-Tolerant Quantum Computation With Constant Error",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Faster Solution of the Key Equation for Decoding BCH Error-Correcting Codes",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4A",
+   "chairs": [
+    "David Zuckerman {David Zuckerman Dblpzxdzuckerman}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On the Construction of Pseudo-Random Permutations: Luby-Rackoff Revisited (Extended Abstract)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reducing Randomness via Irrational Numbers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Is There an Algebraic Proof for P != NC? (Extended Abstract)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "P = BPP if E Requires Exponential Circuits: Derandomizing the XOR Lemma",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SL <= L4/3",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4B",
+   "chairs": [
+    "Michel Goemans {Michel X. Goemans Dblpgxmichelxgoemans}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Using Random Sampling to Find Maximum Flows in Uncapacitated Undirected Graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Combinatorial Complexity of the Central Curve",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Approximation of k-Set Cover by Semi-Local Optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Approximation Algorithms for Facility Location Problems (Extended Abstract)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Covering Points in the Plane by k-Tours: Towards a Polynomial Time Approximation Scheme for General k",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5A",
+   "chairs": [
+    "Mihir Bellare {Mihir Bellare Dblpbxmbellare}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Public-Key Cryptosystem with Worst-Case/Average-Case Equivalence",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Private Information Storage (Extended Abstract)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Computationally Private Information Retrieval (Extended Abstract)",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5B",
+   "chairs": [
+    "Lisa Hellerstein {Lisa Hellerstein Dblphxlisahellerstein}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Approximating Hyper-Rectangles: Learning and Pseudo-Random Sets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Composition Theorem for Learning Algorithms with Applications to Geometric Concept Classes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using and Combining Predictors That Specialize",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6A",
+   "chairs": [
+    "Shimon Even {Shimon Even Dblpexshimoneven}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On-Line Algorithms for Steiner Tree Problems (Extended Abstract)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Online Algorithms for Selective Multicast and Maximal Dense Trees",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6B",
+   "chairs": [
+    "David Zuckerman {David Zuckerman Dblpzxdzuckerman}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Direct Product Results and the GCD Problem, in Old and New Communication Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Linear-Array Problem in Communication Complexity Resolved",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7A",
+   "chairs": [
+    "Richard Anderson {Richard J. Anderson Dblpjdxgagh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Permanents, Pfaffian Orientations, and Even Directed Circuits (Extended Abstract)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Property Testing in Bounded Degree Graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploring Unknown Environments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On Floorplans of Planar Graphs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7B",
+   "chairs": [
+    "Moti Yung {Moti Yung Dblpyxmotiyung}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Linear Zero-Knowledge - A Note on Efficient Zero-Knowledge Proofs and Arguments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Commodity-Based Cryptography (Extended Abstract)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Oblivious Data Structures: Applications to Cryptography",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Is Linear Hashing Good?",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8A",
+   "chairs": [
+    "Mihir Bellare {Mihir Bellare Dblpbxmbellare}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Sub-Constant Error-Probability Low-Degree Test, and a Sub-Constant Error-Probability PCP Characterization of NP",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improved Low-Degree Testing and its Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Probabilistically Checkable Proofs with Zero Knowledge",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Making Games Short (Extended Abstract)",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8B",
+   "chairs": [
+    "Valerie King {Valerie King Dblpkxvalerieking}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Improved Routing and Sorting on Multibutterflies",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Static and Dynamic Path Selection on Expander Graphs: A Random Walk Approach (Preliminary Version)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On Sorting Strings in External Memory (Extended Abstract)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Pointer Jumping Requires Concurrent Read",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 9A",
+   "chairs": [
+    "Moti Yung {Moti Yung Dblpyxmotiyung}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Lower Bounds for Distributed Coin-Flipping and Randomized Consensus",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Byzantine Quorum Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "All of Us are Smarter Than Any of Us: Wait-Free Hierarchies are not Robust",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Decidability of Distributed Decision Tasks (Extended Abstract)",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 9B",
+   "chairs": [
+    "Lisa Hellerstein {Lisa Hellerstein Dblphxlisahellerstein}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Two Algorithms for Nearest-Neighbor Search in High Dimensions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Nearest Neighbor Queries in Metric Spaces",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Locality-Preserving Hashing in Multidimensional Spaces",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Incremental Clustering and Dynamic Information Retrieval",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 10A",
+   "chairs": [
+    "Martin Farach {Martin Farach Dblpfxmartinfarachcolton}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Constant-Factor Approximation Algorithm for Packet Routing, and Balancing Local vs. Global Criteria",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Universal O(Congestion + Dilation + log1+epsilonN) Local Control Packet Switching Algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Consistent Hashing and Random Trees: Distributed Caching Protocols for Relieving Hot Spots on the World Wide Web",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Allocating Bandwidth for Bursty Connections",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 10B",
+   "chairs": [
+    "David Zuckerman {David Zuckerman Dblpzxdzuckerman}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The Swendsen-Wang Process Does Not Always Mix Rapidly",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Approximately Counting Up To Four (Extended Abstract)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sampling Lattice Points",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Interruptible Algorithm for Perfect Sampling via Markov Chains",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 11A",
+   "chairs": [
+    "Peter Shor {Peter W. Shor Dblpsxpeterwshor}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Page Replacement with Multi-Size Pages and Applications to Web Caching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A polylog(n)-Competitive Algorithm for Metrical Task Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 11B",
+   "chairs": [
+    "Paul Beame {Paul Beame Dblpbxpaulbeame}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On ACC0[pk] Frege Proofs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Read-Once Branching Programs, Rectangular Proofs of the Pigeonhole Principle and the Transversal Calculus",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reducing the Complexity of Reductions",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpsxpeterwshor": "s/PeterWShor",
+  "Dblpyxmotiyung": "y/MotiYung",
+  "Dblpjdxgagh": "93/6067",
+  "Dblpfxmartinfarachcolton": "f/MartinFarachColton",
+  "Dblpbxpaulbeame": "b/PaulBeame",
+  "Dblpkxvalerieking": "k/ValerieKing",
+  "Dblpbxmbellare": "b/MBellare",
+  "Dblpzxdzuckerman": "z/DZuckerman",
+  "Dblpgxmichelxgoemans": "g/MichelXGoemans",
+  "Dblphxlisahellerstein": "h/LisaHellerstein",
+  "Dblpexshimoneven": "e/ShimonEven"
+ }
+}

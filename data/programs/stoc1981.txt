@@ -1,0 +1,46 @@
+# STOC 1981
+# source: https://dblp.org/db/conf/stoc/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+The omega-Sequence Equivalence Problem for DOL Systems Is Decidable | Karel Culík II {Karel Culík II Dblpcxkarelculikii}; Tero Harju {Tero Harju Dblphxteroharju}
+Unique Normal Forms in Term Rewriting Systems with Repeated Variables | Paul Chew {Paul Chew Dblpdaxeiei}
+Classes of Functions for Computing on Binary Trees (Extended Abstract) | Frank M. Hawrusik {Frank M. Hawrusik Dblphcxgha}; K. N. Venkataraman {K. N. Venkataraman Dblpchxgfff}; Ann Yasuhara {Ann Yasuhara Dblpagxbhha}
+Examples of Hard Tautologies in the Propositional Calculus | Balakrishnan Krishnamurthy {Balakrishnan Krishnamurthy Dblpabxeac}; Robert N. Moll {Robert N. Moll Dblpmxrobertmoll}
+The Complexity of Parameter Passing in Polymorphic Procedures (or: Programming Language Theorems Independent of Very Strong Theories) | Daniel Leivant {Daniel Leivant Dblplxdanielleivant}
+Pushdown Automata, Graphs, Ends, Second-Order Logic, and Reachability Problems | David E. Muller {David E. Muller Dblpjjxeaij}; Paul E. Schupp {Paul E. Schupp Dblpbjxdbi}
+Fast Programs for Initial Segments and Polynomial Time Computation in Weak Models of Arithmetic (Preliminary Abstract) | Deborah Joseph {Deborah Joseph Dblpjxdeborahjoseph}; Paul Young {Paul Young Dblpajxfefa}
+Localized Search in Sorted Lists | S. Rao Kosaraju {S. Rao Kosaraju Dblpkxsraokosaraju}
+Convex Decompositions of Polyhedra | Bernard Chazelle {Bernard Chazelle Dblpcxbernardchazelle}
+Digital Straightness and Convexity (Extended Abstract) | Chul E. Kim {Chul E. Kim Dblpidxgach}; Azriel Rosenfeld {Azriel Rosenfeld Dblprxazrielrosenfeld}
+A Linear Probing Sort and its Analysis (Preliminary Draft) | Gaston H. Gonnet {Gaston H. Gonnet Dblpgxgastonhgonnet}; J. Ian Munro {J. Ian Munro Dblpmxjianmunro}
+Lower Bounds for the Cycle Detection Problem | Faith E. Fich {Faith E. Fich Dblpfxfefich}
+Time-Space-Optimal String Matching | Zvi Galil {Zvi Galil Dblpgxzvigalil}; Joel I. Seiferas {Joel I. Seiferas Dblpsxjoeliseiferas}
+A Data Structure for Dynamic Trees | Daniel Dominic Sleator {Daniel Dominic Sleator Dblpsxdanieldominicsleator}; Robert Endre Tarjan {Robert Endre Tarjan Dblptxrobertendretarjan}
+On the Parallel Computation for the Knapsack Problem | Andrew Chi-Chih Yao {Andrew Chi-Chih Yao Dblpyxandrewchichihyao}
+A Difference in Efficiency between Synchronous and Asynchronous Systems | Eshrat Arjomandi {Eshrat Arjomandi Dblpaxeshratarjomandi}; Michael J. Fischer {Michael J. Fischer Dblpfxmichaeljfischer}; Nancy A. Lynch {Nancy A. Lynch Dblplxnancyalynch}
+Distributed Algorithms for Synchronizing Interprocess Communication within Real Time | John H. Reif {John H. Reif Dblprxjohnhreif}; Paul G. Spirakis {Paul G. Spirakis Dblpsxpaulgspirakis}
+Reversal Complexity of Counter Machines | Tat-hung Chan {Tat-hung Chan Dblpahxdcae}
+Space-Bounded Probabilistic Turing Machine Complexity Classes Are Closed under Complement (Preliminary Version) | Janos Simon {Janos Simon Dblpgjxdhdc}
+A Characterization of the Class of Functions Computable in Polynomial Time on Random Access Machines | Alberto Bertoni {Alberto Bertoni Dblpjbxgajd}; Giancarlo Mauri {Giancarlo Mauri Dblphjxedhe}; Nicoletta Sabadini {Nicoletta Sabadini Dblpfixfiai}
+Fooling a Two-Way Automaton or One Pushdown Store Is Better Than One Counter for Two Way Machines (Preliminary Version) | Pavol Duris {Pavol Duris Dblpagxebcj}; Zvi Galil {Zvi Galil Dblpgxzvigalil}
+Measures of Parallelism in Alternating Computation Trees (Extended Abstract) | K. N. King {K. N. King Dblpfgxeafi}
+LALR(k) Testing is PSPACE-Complete | Esko Ukkonen {Esko Ukkonen Dblpuxeskoukkonen}; Eljas Soisalon-Soininen {Eljas Soisalon-Soininen Dblpbjxgibj}
+Bandwidth Constrained NP-Complete Problems | Burkhard Monien {Burkhard Monien Dblpmxburkhardmonien}; Ivan Hal Sudborough {Ivan Hal Sudborough Dblpsxihsudborough}
+The Complexity of Dynamic Languages and Dynamic Optimization Problems | James B. Orlin {James B. Orlin Dblpoxjamesborlin}
+Low Level Complexity for Combinatorial Games | Akeo Adachi {Akeo Adachi Dblpehxdhdj}; Shigeki Iwata {Shigeki Iwata Dblpgaxfaei}; Takumi Kasai {Takumi Kasai Dblpgdxghdj}
+An Algorithm for the General Petri Net Reachability Problem | Ernst W. Mayr {Ernst W. Mayr Dblpmxewmayr}
+An Efficient General Purpose Parallel Computer | Zvi Galil {Zvi Galil Dblpgxzvigalil}; Wolfgang J. Paul {Wolfgang J. Paul Dblpbfxbfhc}
+Universal Schemes for Parallel Communication | Leslie G. Valiant {Leslie G. Valiant Dblpvxlesliegvaliant}; Gordon J. Brebner {Gordon J. Brebner Dblpggxfhbj}
+New Layouts for the Shuffle-Exchange Graph (Extended Abstract) | Daniel J. Kleitman {Daniel J. Kleitman Dblpaixffed}; Frank Thomson Leighton {Frank Thomson Leighton Dblplxfrankthomsonleighton}; Margaret Lepley {Margaret Lepley Dblpbgxfica}; Gary L. Miller {Gary L. Miller Dblpmxgarylmiller}
+Bounds on Minimax Edge Length for Complete Binary Trees (Extended Abstract) | Mike Paterson {Mike Paterson Dblppxmikepaterson}; Walter L. Ruzzo {Walter L. Ruzzo Dblprxwalterlruzzo}; Lawrence Snyder {Lawrence Snyder Dblpdgjxidfiyb}
+Lower Bounds for VLSI | Richard J. Lipton {Richard J. Lipton Dblplxrichardjlipton}; Robert Sedgewick {Robert Sedgewick Dblpsxrobertsedgewick}
+The Entropic Limitations on VLSI Computations (Extended Abstract) | Andrew Chi-Chih Yao {Andrew Chi-Chih Yao Dblpyxandrewchichihyao}
+Optimal Wiring between Rectangles | Danny Dolev {Danny Dolev Dblpdxdannydolev}; Kevin Karplus {Kevin Karplus Dblpccxghic}; Alan Siegel {Alan Siegel Dblpjjxcjdc}; Alex Strong {Alex Strong Dblpjfxcjif}; Jeffrey D. Ullman {Jeffrey D. Ullman Dblpuxjeffreydullman}
+A Model of Computation for VLSI with Related Complexity Results | Bernard Chazelle {Bernard Chazelle Dblpcxbernardchazelle}; Louis Monier {Louis Monier Dblpmxlouismonier}
+I/O Complexity: The Red-Blue Pebble Game | Jia-Wei Hong {Jia-Wei Hong Dblpbgxdjji}; H. T. Kung {H. T. Kung Dblpkxhtkung}
+Graphs that Are Almost Binary Trees (Preliminary Version) | Jia-Wei Hong {Jia-Wei Hong Dblpbgxdjji}; Arnold L. Rosenberg {Arnold L. Rosenberg Dblprxarnoldlrosenberg}
+Embedded Implicational Dependencies and their Inference Problem | Ashok K. Chandra {Ashok K. Chandra Dblpfgxecgh}; Harry R. Lewis {Harry R. Lewis Dblplxharryrlewis}; Johann A. Makowsky {Johann A. Makowsky Dblpmxjamakowsky}
+Properties of Acyclic Database Schemes | Catriel Beeri {Catriel Beeri Dblpbxcbeeri}; Ronald Fagin {Ronald Fagin Dblpfxronaldfagin}; David Maier {David Maier Dblpmxdavidmaier}; Alberto O. Mendelzon {Alberto O. Mendelzon Dblpmxaomendelzon}; Jeffrey D. Ullman {Jeffrey D. Ullman Dblpuxjeffreydullman}; Mihalis Yannakakis {Mihalis Yannakakis Dblpyxmihalisyannakakis}
+Issues of Correctness in Database Concurrency Control by Locking | Mihalis Yannakakis {Mihalis Yannakakis Dblpyxmihalisyannakakis}
+On the Faithful Regular Extensions of Iterative Algebras | Francesco Parisi-Presicce {Francesco Parisi-Presicce Dblpdfxgaii}
+Propositional Dynamic Logic of Looping and Converse | Robert S. Streett {Robert S. Streett Dblpeixgceh}
+Equations between Regular Terms and an Application to Process Logic | Ashok K. Chandra {Ashok K. Chandra Dblpfgxecgh}; Joseph Y. Halpern {Joseph Y. Halpern Dblphxjosephyhalpern}; Albert R. Meyer {Albert R. Meyer Dblpmxarmeyer}; Rohit Parikh {Rohit Parikh Dblpajxcage}

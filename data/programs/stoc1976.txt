@@ -1,0 +1,33 @@
+# STOC 1976
+# source: https://dblp.org/db/conf/stoc/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Some Complexity Results for the Traveling Salesman Problem | Christos H. Papadimitriou {Christos H. Papadimitriou Dblppxchpapadimitriou}; Kenneth Steiglitz {Kenneth Steiglitz Dblpsxkennethsteiglitz}
+Some NP-Complete Geometric Problems | M. R. Garey {M. R. Garey Dblpgxmrgarey}; Ronald L. Graham {Ronald L. Graham Dblpgxrlgraham}; David S. Johnson {David S. Johnson Dblpjxdavidsjohnson}
+NP-Complete Decision Problems for Quadratic Polynomials | Kenneth L. Manders {Kenneth L. Manders Dblpidxfiej}; Leonard M. Adleman {Leonard M. Adleman Dblpaxleonardmadleman}
+On Isomorphisms and Density of NP and Other Complete Sets | Juris Hartmanis {Juris Hartmanis Dblpiexfgfg}; Leonard Berman {Leonard Berman Dblpfjxfdia}
+Complexity of Decision Problems Based on Finite Two-Person Perfect-Information Games | Thomas J. Schaefer {Thomas J. Schaefer Dblpfjxghbd}
+Exponential Space Complete Problems for Petri Nets and Commutative Semigroups: Preliminary Report | E. Cardoza {E. Cardoza Dblpjaxfdic}; Richard J. Lipton {Richard J. Lipton Dblplxrichardjlipton}; Albert R. Meyer {Albert R. Meyer Dblpmxarmeyer}
+Parallel Algorithms for the Transitive Closure and the Connected Component Problems | Daniel S. Hirschberg {Daniel S. Hirschberg Dblphxdanielshirschberg}
+Sorting on a Mesh-Connected Parallel Computer | Clark D. Thompson {Clark D. Thompson Dblptxcdthomborson}; H. T. Kung {H. T. Kung Dblpkxhtkung}
+On Abstractions of Parallel Programs | Thomas W. Doeppner Jr. {Thomas W. Doeppner Jr. Dblpgcxcghe}
+A Consistent and Complete Deductive System for the Verification of Parallel Programs | Susan S. Owicki {Susan S. Owicki Dblpagxdbgb}
+A New Incompleteness Result for Hoare's System | Mitchell Wand {Mitchell Wand Dblpwxmitchellwand}
+An Algebraic System for Process Structuring and Interprocess Communication | Takayuki Kimura {Takayuki Kimura Dblpbhxgdbg}
+On Structuring Flowcharts (Preliminary Version) | S. Rao Kosaraju {S. Rao Kosaraju Dblpkxsraokosaraju}
+On Line Context Free Language Recognition in Less than Cubic Time (Extended Abstract) | Susan L. Graham {Susan L. Graham Dblpdbxggeh}; Michael A. Harrison {Michael A. Harrison Dblphxmichaelaharrison}; Walter L. Ruzzo {Walter L. Ruzzo Dblprxwalterlruzzo}
+Finding the Depth of a Flow Graph | Amelia C. Fong {Amelia C. Fong Dblpdgxigd}; Jeffrey D. Ullman {Jeffrey D. Ullman Dblpuxjeffreydullman}
+Dichotomization, Reachability, and the Forbidden Subgraph Problem (Extended Abstract) | Harry B. Hunt III {Harry B. Hunt III Dblphxharrybhuntiii}; Thomas G. Szymanski {Thomas G. Szymanski Dblphaxbhff}
+A Useful Device for Showing the Solvability of Some Decision Problems | Oscar H. Ibarra {Oscar H. Ibarra Dblpixoscarhibarra}; Chul E. Kim {Chul E. Kim Dblpidxgach}
+On Deterministic Context-Free Languages, Multihead Automata, and the Power of an Auxiliary Pushdown Store | Ivan Hal Sudborough {Ivan Hal Sudborough Dblpsxihsudborough}
+Space Bounds for a Game of Graphs | Wolfgang J. Paul {Wolfgang J. Paul Dblpbfxbfhc}; Robert Endre Tarjan {Robert Endre Tarjan Dblptxrobertendretarjan}; James R. Celoni {James R. Celoni Dblpdcxgeaa}
+Real-Time Algorithms for String-Matching and Palindrome Recognition | Zvi Galil {Zvi Galil Dblpgxzvigalil}
+Evaluation of Polynomials with Super-Preconditioning | Richard J. Lipton {Richard J. Lipton Dblplxrichardjlipton}; Larry J. Stockmeyer {Larry J. Stockmeyer Dblpeaxiaf}
+Linear Unification | Mike Paterson {Mike Paterson Dblppxmikepaterson}; Mark N. Wegman {Mark N. Wegman Dblpjjxjf}
+The Analysis of Double Hashing (Extended Abstract) | Leonidas J. Guibas {Leonidas J. Guibas Dblpgxleonidasjguibas}; Endre Szemerédi {Endre Szemerédi Dblpjexbgbb}
+On the Average Behavior of Set Merging Algorithms (Extended Abstract) | Andrew Chi-Chih Yao {Andrew Chi-Chih Yao Dblpyxandrewchichihyao}
+Universal Circuits (Preliminary Report) | Leslie G. Valiant {Leslie G. Valiant Dblpvxlesliegvaliant}
+The Realization of Monotone Boolean Functions (Preliminary Version) | Nicholas Pippenger {Nicholas Pippenger Dblppxnicholaspippenger}
+Associative Retrieval Trie Hash-Coding | Walter A. Burkhard {Walter A. Burkhard Dblpbxwaburkhard}
+Divide-and-Conquer in Multidimensional Space | Jon Louis Bentley {Jon Louis Bentley Dblpiexcjba}; Michael Ian Shamos {Michael Ian Shamos Dblpajxdadb}
+Location of a Point in a Planar Subdivision and its Applications | D. T. Lee {D. T. Lee Dblplxdtlee}; Franco P. Preparata {Franco P. Preparata Dblppxfppreparata}
+Simple Gödel Numberings, Translations, and the P-Hierarchy | Michael Machtey {Michael Machtey Dblpabxdief}; Paul Young {Paul Young Dblpajxfefa}

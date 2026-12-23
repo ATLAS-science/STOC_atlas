@@ -1,0 +1,48 @@
+# STOC 1982
+# source: https://dblp.org/db/conf/stoc/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Two Tapes are Better than One for Nondeterministic Machines | Pavol Duris {Pavol Duris Dblpagxebcj}; Zvi Galil {Zvi Galil Dblpgxzvigalil}
+The Tight Deterministic Time Hierarchy | Martin Fürer {Martin Fürer Dblpabxfbhg}
+Probabilistic Simulations (Preliminary Version) | Nicholas Pippenger {Nicholas Pippenger Dblppxnicholaspippenger}
+Real-Time Simulation of Multicounters by Oblivious One-Tape Turing Machines | Paul M. B. Vitányi {Paul M. B. Vitányi Dblpvxpmbvitanyi}
+Two-Dimensional Alternating Turing Machines | Katsushi Inoue {Katsushi Inoue Dblpiexgjbg}; Itsuo Takanami {Itsuo Takanami Dblpjcxggf}; Hiroshi Taniguchi {Hiroshi Taniguchi Dblpfgxghjj}
+Ensembles Reconnaissables de Mots Biinfinis | Maurice Nivat {Maurice Nivat Dblpafxghjf}; Dominique Perrin {Dominique Perrin Dblphexgebh}
+Trees, Automata, and Games | Yuri Gurevich {Yuri Gurevich Dblpgxyurigurevich}; Leo Harrington {Leo Harrington Dblpabxbjib}
+The Theory of Signature Testing for VLSI | J. Lawrence Carter {J. Lawrence Carter Dblpaexeh}
+How to Assemble Tree Machines (Extended Abstract) | Sandeep N. Bhatt {Sandeep N. Bhatt Dblpfdxebhb}; Charles E. Leiserson {Charles E. Leiserson Dblplxceleiserson}
+A Layout Strategy for VLSI which Is Provably Good (Extended Abstract) | Frank Thomson Leighton {Frank Thomson Leighton Dblplxfrankthomsonleighton}
+Measuring Energy Consumption in VLSI Circuits: a Foundation | Gloria Kissin {Gloria Kissin Dblpigxedea}
+How to Reuse a "Write-Once" Memory (Preliminary Version) | Ronald L. Rivest {Ronald L. Rivest Dblprxronaldlrivest}; Adi Shamir {Adi Shamir Dblpsxadishamir}
+Maintaining Dense Sequential Files in a Dynamic Environment (Extended Abstract) | Dan E. Willard {Dan E. Willard Dblpwxdanewillard}
+Maintaining Order in a Linked List | Paul F. Dietz {Paul F. Dietz Dblpehxgcjg}
+Space-Time Tradeoff for Answering Range Queries (Extended Abstract) | Andrew Chi-Chih Yao {Andrew Chi-Chih Yao Dblpyxandrewchichihyao}
+The Complexity of Relational Query Languages (Extended Abstract) | Moshe Y. Vardi {Moshe Y. Vardi Dblpvxmosheyvardi}
+Relational Queries Computable in Polynomial Time (Extended Abstract) | Neil Immerman {Neil Immerman Dblpixneilimmerman}
+Denotational Semantics of Concurrency | J. W. de Bakker {J. W. de Bakker Dblpdxjacodebakker}; Jeffery I. Zucker {Jeffery I. Zucker Dblpfbxcahe}
+The Complexity of Propositional Linear Temporal Logics | A. Prasad Sistla {A. Prasad Sistla Dblpsxaprasadsistla}; Edmund M. Clarke {Edmund M. Clarke Dblpcxedmundmclarke}
+Decision Procedures and Expressiveness in the Temporal Logic of Branching Time | E. Allen Emerson {E. Allen Emerson Dblpexeallenemerson}; Joseph Y. Halpern {Joseph Y. Halpern Dblphxjosephyhalpern}
+A Probabilistic Dynamic Logic | Yishai A. Feldman {Yishai A. Feldman Dblpcbxfhbe}; David Harel {David Harel Dblphxdavidharel}
+Communication Complexity | Christos H. Papadimitriou {Christos H. Papadimitriou Dblppxchpapadimitriou}; Michael Sipser {Michael Sipser Dblpsxmichaelsipser}
+Symmetric Complementation | John H. Reif {John H. Reif Dblprxjohnhreif}
+Space-Bounded Hierarchies and Probabilistic Computations | Walter L. Ruzzo {Walter L. Ruzzo Dblprxwalterlruzzo}; Janos Simon {Janos Simon Dblpgjxdhdc}; Martin Tompa {Martin Tompa Dblptxmartintompa}
+On the Random Oracle Hypothesis | Stuart A. Kurtz {Stuart A. Kurtz Dblpbdxfcei}
+Bounds on the Time for Parallel RAM's to Compute Simple Functions | Stephen A. Cook {Stephen A. Cook Dblpcxstephenacook}; Cynthia Dwork {Cynthia Dwork Dblpidxggbg}
+Probabilistic, Nondeterministic, and Alternating Decision Trees | Udi Manber {Udi Manber Dblpmxudimanber}; Martin Tompa {Martin Tompa Dblptxmartintompa}
+Edge-Deletion and Edge-Contraction Problems | Takao Asano {Takao Asano Dblpcbxbddg}; Tomio Hirata {Tomio Hirata Dblpfjxcjed}
+The Complexity of Facets (and Some Facets of Complexity) | Christos H. Papadimitriou {Christos H. Papadimitriou Dblppxchpapadimitriou}; Mihalis Yannakakis {Mihalis Yannakakis Dblpyxmihalisyannakakis}
+A Polynomial Reduction from Multivariate to Bivariate Integral Polynomial Factorization | Erich L. Kaltofen {Erich L. Kaltofen Dblpkxerichkaltofen}
+Decidability of Reachability in Vector Addition Systems (Preliminary Version) | S. Rao Kosaraju {S. Rao Kosaraju Dblpkxsraokosaraju}
+Finding Extremal Polygons | James E. Boyce {James E. Boyce Dblpcexeijh}; David P. Dobkin {David P. Dobkin Dblpdxdavidpdobkin}; Robert L. (Scot) Drysdale III {Robert L. (Scot) Drysdale III Dblpdxrobertlscotdrysdale}; Leonidas J. Guibas {Leonidas J. Guibas Dblpgxleonidasjguibas}
+Fast Algorithms under the Extended Riemann Hypothesis: A Concrete Estimate | Eric Bach {Eric Bach Dblpbxericbach}
+Notes on Merging Networks (Preliminary Version) | Zhu Hong {Zhu Hong Dblpjfxcdgc}; Robert Sedgewick {Robert Sedgewick Dblpsxrobertsedgewick}
+On Approximating a Vertex Cover for Planar Graphs | Reuven Bar-Yehuda {Reuven Bar-Yehuda Dblpbxreuvenbaryehuda}; Shimon Even {Shimon Even Dblpexshimoneven}
+Isomorphism of Graphs with Bounded Eigenvalue Multiplicity | László Babai {László Babai Dblpbxlaszlobabai}; D. Yu. Grigoryev {D. Yu. Grigoryev Dblpdexbhbd}; David M. Mount {David M. Mount Dblpmxdavidmmount}
+A New Approximate Graph Coloring Algorithm | Avi Wigderson {Avi Wigderson Dblpwxaviwigderson}
+Las Vegas Is better than Determinism in VLSI and Distributed Computing (Extended Abstract) | Kurt Mehlhorn {Kurt Mehlhorn Dblpmxkurtmehlhorn}; Erik Meineche Schmidt {Erik Meineche Schmidt Dblpfixchdg}
+Routing, Merging and Sorting on Parallel Models of Computation (Extended Abstract) | Allan Borodin {Allan Borodin Dblpacxfbge}; John E. Hopcroft {John E. Hopcroft Dblphxjohnehopcroft}
+Graph Problems on a Mesh-Connected Processor Array (Preliminary Version) | Mikhail J. Atallah {Mikhail J. Atallah Dblpaxmikhailjatallah}; S. Rao Kosaraju {S. Rao Kosaraju Dblpkxsraokosaraju}
+On the Time Complexity of Broadcast Communication Schemes (Preliminary Version) | Albert G. Greenberg {Albert G. Greenberg Dblpgxalbertggreenberg}
+Probabilistic Encryption and How to Play Mental Poker Keeping Secret All Partial Information | Shafi Goldwasser {Shafi Goldwasser Dblpgxshafigoldwasser}; Silvio Micali {Silvio Micali Dblpejxfggb}
+A Technique for Proving Lower Bounds for Distributed Maximum-Finding Algorithms | Jan K. Pachl {Jan K. Pachl Dblpiaxdfgc}; Ephraim Korach {Ephraim Korach Dblpdixbbcb}; Doron Rotem {Doron Rotem Dblprxdoronrotem}
+Cryptographic Protocols | Richard A. DeMillo {Richard A. DeMillo Dblpbaxdicd}; Nancy A. Lynch {Nancy A. Lynch Dblplxnancyalynch}; Michael Merritt {Michael Merritt Dblphjxeecb}
+Polynomial Algorithms for Multiple Processor Agreement | Danny Dolev {Danny Dolev Dblpdxdannydolev}; H. Raymond Strong {H. Raymond Strong Dblpaixfigd}

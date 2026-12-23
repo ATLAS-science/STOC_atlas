@@ -1,0 +1,50 @@
+# STOC 1980
+# source: https://dblp.org/db/conf/stoc/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Definability in Dynamic Logic | Albert R. Meyer {Albert R. Meyer Dblpmxarmeyer}; Rohit Parikh {Rohit Parikh Dblpajxcage}
+Logics for Probabilistic Programming (Extended Abstract) | John H. Reif {John H. Reif Dblprxjohnhreif}
+Complete Axiomatization of Algorithmic Properties of Program Schemes with Bounded Nondeterministic Interpretations | Grazyna Mirkowska {Grazyna Mirkowska Dblpiixcjf}
+Dynamic Algebras and the Nature of Induction | Vaughan R. Pratt {Vaughan R. Pratt Dblppxvrpratt}
+A Decision Method for the Equivalence of some Non-Real-Time Deterministic Pushdown Automata | Esko Ukkonen {Esko Ukkonen Dblpuxeskoukkonen}
+On the Distribution of Independent Formulae of Number Theory | David A. Plaisted {David A. Plaisted Dblppxdaplaisted}
+The Consistency of "P = NP" and Related Problems with Fragments of Number Theory | Richard A. DeMillo {Richard A. DeMillo Dblpbaxdicd}; Richard J. Lipton {Richard J. Lipton Dblplxrichardjlipton}
+Independence Results in Computer Science? (Preliminary Version) | Deborah Joseph {Deborah Joseph Dblpjxdeborahjoseph}; Paul Young {Paul Young Dblpajxfefa}
+Fast Allocation of Nearby Resources in a Distributed System | Nancy A. Lynch {Nancy A. Lynch Dblplxnancyalynch}
+Local and Global Properties in Networks of Processors (Extended Abstract) | Dana Angluin {Dana Angluin Dblpbexcgh}
+Deadlock- and Livelock-Free Packet Switching Networks | Sam Toueg {Sam Toueg Dblptxsamtoueg}
+Kraft Storage and Access for List Implementations (Extended Abstract) | Donna J. Brown {Donna J. Brown Dblpbxdonnajbrown}
+Vector Execution of Flow Graphs (Extended Abstract) | H. Raymond Strong {H. Raymond Strong Dblpaixfigd}
+A Complete Axiomatization for a Large Class of Dependencies in Relational Databases | Fereidoon Sadri {Fereidoon Sadri Dblpsxfereidoonsadri}; Jeffrey D. Ullman {Jeffrey D. Ullman Dblpuxjeffreydullman}
+Horn Clauses and Database Dependencies (Extended Abstract) | Ronald Fagin {Ronald Fagin Dblpfxronaldfagin}
+Dynamically Maintaining Configurations in the Plane (Detailed Abstract) | Mark H. Overmars {Mark H. Overmars Dblpoxmarkhovermars}; Jan van Leeuwen {Jan van Leeuwen Dblplxjvleeuwen}
+Detection is Easier than Computation (Extended Abstract) | Bernard Chazelle {Bernard Chazelle Dblpcxbernardchazelle}; David P. Dobkin {David P. Dobkin Dblpdxdavidpdobkin}
+On Translating a Set of Rectangles | Leonidas J. Guibas {Leonidas J. Guibas Dblpgxleonidasjguibas}; F. Frances Yao {F. Frances Yao Dblpyxffyao}
+An Optimal Solution to a Wire-Routing Problem (Preliminary Version) | Martin Tompa {Martin Tompa Dblptxmartintompa}
+Optimal Tree Layout (Preliminary Version) | Michael J. Fischer {Michael J. Fischer Dblpfxmichaeljfischer}; Mike Paterson {Mike Paterson Dblppxmikepaterson}
+The Chip Complexity of Binary Arithmetic | Richard P. Brent {Richard P. Brent Dblpbxrichardpbrent}; H. T. Kung {H. T. Kung Dblpkxhtkung}
+The Node Cost Measure for Embedding Graphs on the Planar Grid (Extended Abstract) | James A. Storer {James A. Storer Dblpsxjamesastorer}
+An Approach to The k Paths Problem | Allen Cypher {Allen Cypher Dblpjgxeecc}
+Isomorphism for Graphs Embeddable on the Projective Plane | David Lichtenstein {David Lichtenstein Dblpidxegb}
+Isomorphism Testing for Graphs of Bounded Genus | Gary L. Miller {Gary L. Miller Dblpmxgarylmiller}
+A Polynomial-time Algorithm for Determining the Isomorphism of Graphs of Fixed Genus (Working Paper) | I. S. Filotti {I. S. Filotti Dblpafxbhaj}; Jack N. Mayer {Jack N. Mayer Dblpdexdbea}
+Testing Isomorphism on Cone Graphs (Extended Abstract) | Christoph M. Hoffmann {Christoph M. Hoffmann Dblphxchristophmhoffmann}
+The Orbit Problem is Decidable | Ravindran Kannan {Ravi Kannan Dblpkxravikannan}; Richard J. Lipton {Richard J. Lipton Dblplxrichardjlipton}
+Testing Polynomials which Are Easy to Compute (Extended Abstract) | Joos Heintz {Joos Heintz Dblpagxddfi}; Claus-Peter Schnorr {Claus-Peter Schnorr Dblpsxclauspeterschnorr}
+The Complexity of the Equivalence Problem for Straight-Line Programs | Oscar H. Ibarra {Oscar H. Ibarra Dblpixoscarhibarra}; Brian S. Leininger {Brian S. Leininger Dblpjaxchcc}
+Complexity of Implementations on the Level of Algebraic Specifications | Hartmut Ehrig {Hartmut Ehrig Dblpexhartmutehrig}; Bernd Mahr {Bernd Mahr Dblpbexddhf}
+A Time-Space Tradeoff for Sorting on a General Sequential Model of Computation | Allan Borodin {Allan Borodin Dblpacxfbge}; Stephen A. Cook {Stephen A. Cook Dblpcxstephenacook}
+Some Connections between Nonuniform and Uniform Complexity Classes | Richard M. Karp {Richard M. Karp Dblpkxrichardmkarp}; Richard J. Lipton {Richard J. Lipton Dblplxrichardjlipton}
+On Some Deterministic Space Complexity Problems | Jia-Wei Hong {Jia-Wei Hong Dblpbgxdjji}
+Space-time Tradeoffs and First Order Problems in a Model of Programs | Chee-Keng Yap {Chee-Keng Yap Dblpyxcheekengyap}
+Graph Pebbling with Many Free Pebbles can be Difficult | David A. Carlson {David A. Carlson Dblpgexigb}; John E. Savage {John E. Savage Dblpsxjohnesavage}
+Two Familiar Transitive Closure Algorithms which Admit No Polynomial Time, Sublinear Space Implementations | Martin Tompa {Martin Tompa Dblptxmartintompa}
+Time-Space Tradeoffs for some Algebraic Problems | Joseph F. JáJá {Joseph F. JáJá Dblpjxjosephjaja}
+Comparative Schematology and Pebbling with Auxiliary Pushdowns (Preliminary Version) | Nicholas Pippenger {Nicholas Pippenger Dblppxnicholaspippenger}
+An Information-Theoretic Approach to Time Bounds for On-Line Computation (Preliminary Version) | Wolfgang J. Paul {Wolfgang J. Paul Dblpbfxbfhc}; Joel I. Seiferas {Joel I. Seiferas Dblpsxjoeliseiferas}; Janos Simon {Janos Simon Dblpgjxdhdc}
+Linear Expected-Time Algorithms for Connectivity Problems (Extended Abstract) | Richard M. Karp {Richard M. Karp Dblpkxrichardmkarp}; Robert Endre Tarjan {Robert Endre Tarjan Dblptxrobertendretarjan}
+A Shortest-Path Algorithm with Expected Time O(n^2 log n log ^* n) | Peter A. Bloniarz {Peter A. Bloniarz Dblpbxpabloniarz}
+Random Matroids | John H. Reif {John H. Reif Dblprxjohnhreif}; Paul G. Spirakis {Paul G. Spirakis Dblpsxpaulgspirakis}
+Heuristics for Weighted Perfect Matching | Kenneth J. Supowit {Kenneth J. Supowit Dblpadxedhe}; David A. Plaisted {David A. Plaisted Dblppxdaplaisted}; Edward M. Reingold {Edward M. Reingold Dblprxemreingold}
+Generalized Selection and Ranking (Preliminary Version) | Greg N. Frederickson {Greg N. Frederickson Dblpfxgregnfrederickson}; Donald B. Johnson {Donald B. Johnson Dblpiaxbhbj}
+Efficient Dynamic Programming Using Quadrangle Inequalities | F. Frances Yao {F. Frances Yao Dblpyxffyao}
+Critical Path Scheduling of Task Systems with Resource and Processor Constraints (Extended Abstract) | Errol L. Lloyd {Errol L. Lloyd Dblplxerrolllloyd}

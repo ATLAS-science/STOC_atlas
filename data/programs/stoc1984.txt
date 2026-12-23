@@ -1,0 +1,69 @@
+# STOC 1984
+# source: https://dblp.org/db/conf/stoc/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Probabilistic Temporal Logics for Finite and Bounded Models | Sergiu Hart {Sergiu Hart Dblpbfxejfc}; Micha Sharir {Micha Sharir Dblpsxmichasharir}
+Deciding Branching Time Logic | E. Allen Emerson {E. Allen Emerson Dblpexeallenemerson}; A. Prasad Sistla {A. Prasad Sistla Dblpsxaprasadsistla}
+Modelling Fair Processes | Matthew Hennessy {Matthew Hennessy Dblphxmatthewhennessy}
+Liveness Properties as Convergence in Metric Spaces | Pierpaolo Degano {Pierpaolo Degano Dblpjaxbdee}; Ugo Montanari {Ugo Montanari Dblpmxugomontanari}
+Transition Logic: How to Reason About Temporal Properties in a Compositional Way | Rob Gerth {Rob Gerth Dblpcbxcdgi}
+Now You May Compose Temporal Logic Specifications | Howard Barringer {Howard Barringer Dblpbxhbarringer}; Ruurd Kuiper {Ruurd Kuiper Dblpkxruurdkuiper}; Amir Pnueli {Amir Pnueli Dblppxamirpnueli}
+A Minimum Area VLSI Network for O(log n) Time Sorting | Gianfranco Bilardi {Gianfranco Bilardi Dblpdgxbadg}; Franco P. Preparata {Franco P. Preparata Dblppxfppreparata}
+Tight Bounds on the Complexity of Parallel Sorting | Frank Thomson Leighton {Frank Thomson Leighton Dblplxfrankthomsonleighton}
+Lower Bounds on Communication Complexity | Pavol Duris {Pavol Duris Dblpagxebcj}; Zvi Galil {Zvi Galil Dblpgxzvigalil}; Georg Schnitger {Georg Schnitger Dblpadxdfie}
+An Area-Maximum Edge Length Tradeoff for VLSI Layout | Norbert Blum {Norbert Blum Dblpfexeagb}
+On the Pagenumber of Planar Graphs | Jonathan F. Buss {Jonathan F. Buss Dblpbxjonathanfbuss}; Peter W. Shor {Peter W. Shor Dblpsxpeterwshor}
+Channel Routing in VLSI (Extended Abstract) | Andranik Mirzaian {Andranik Mirzaian Dblpmxandranikmirzaian}
+Minimum Spanning Ellipsoids | Mark J. Post {Mark J. Post Dblphdxfihh}
+Digital Disks and a Digital Compactness Measure | Chul E. Kim {Chul E. Kim Dblpidxgach}; Timothy A. Anderson {Timothy A. Anderson Dblpaexfdie}
+Intersecting Is Easier than Sorting | Bernard Chazelle {Bernard Chazelle Dblpcxbernardchazelle}
+Scaling and Related Techniques for Geometry Problems | Harold N. Gabow {Harold N. Gabow Dblpgxharoldngabow}; Jon Louis Bentley {Jon Louis Bentley Dblpiexcjba}; Robert Endre Tarjan {Robert Endre Tarjan Dblptxrobertendretarjan}
+On Shortest Paths in Polyhedral Spaces | Micha Sharir {Micha Sharir Dblpsxmichasharir}; Amir Schorr {Amir Schorr Dblpigxgebf}
+On k-hulls and Related Problems | Richard Cole {Richard Cole Dblpjgxffbg}; Micha Sharir {Micha Sharir Dblpsxmichasharir}; Chee-Keng Yap {Chee-Keng Yap Dblpyxcheekengyap}
+An Algorithm for Constructing Regions with Rectangles: Independence and Minimum Generating Sets for Collections of Intervals | Deborah S. Franzblau {Deborah S. Franzblau Dblpjexcdda}; Daniel J. Kleitman {Daniel J. Kleitman Dblpaixffed}
+Factorization of Polynomials over Finite Fields and Factorization of Primes in Algebraic Number Fields | Ming-Deh A. Huang {Ming-Deh A. Huang Dblphdxcaab}
+Sums of Divisors, Perfect Numbers, and Factoring (Extended Abstract) | Eric Bach {Eric Bach Dblpbxericbach}; Gary L. Miller {Gary L. Miller Dblpmxgarylmiller}; Jeffrey O. Shallit {Jeffrey O. Shallit Dblpsxjeffreyshallit}
+Polynomial Factorization and Nonrandomness of Bits of Algebraic and Some Transcendental Numbers | Ravindran Kannan {Ravi Kannan Dblpkxravikannan}; Arjen K. Lenstra {Arjen K. Lenstra Dblpfixbfjb}; László Lovász {László Lovász Dblplxlaszlolovasz}
+Evaluating Logarithms in GF(2^n) | Don Coppersmith {Don Coppersmith Dblpcgxbfj}
+An Efficient Signature Scheme Based on Quadratic Equations | H. Ong {H. Ong Dblpgdxbcdg}; Claus-Peter Schnorr {Claus-Peter Schnorr Dblpsxclauspeterschnorr}; Adi Shamir {Adi Shamir Dblpsxadishamir}
+Communication with Secrecy Constraints | Alon Orlitsky {Alon Orlitsky Dblpoxalonorlitsky}; Abbas El Gamal {Abbas El Gamal Dblpgxabbaselgamal}
+Correcting Faults in Write-Once Memory | Danny Dolev {Danny Dolev Dblpdxdannydolev}; David Maier {David Maier Dblpmxdavidmaier}; Harry G. Mairson {Harry G. Mairson Dblpdbxgedh}; Jeffrey D. Ullman {Jeffrey D. Ullman Dblpuxjeffreydullman}
+Randomized Speed-Ups in Parallel Computation | Uzi Vishkin {Uzi Vishkin Dblpvxuzivishkin}
+Optimal Parallel Algorithms for String Matching | Zvi Galil {Zvi Galil Dblpgxzvigalil}
+Finding Euler Circuits in Logarithmic Parallel Time | Baruch Awerbuch {Baruch Awerbuch Dblpaxbaruchawerbuch}; Amos Israeli {Amos Israeli Dblpafxgadb}; Yossi Shiloach {Yossi Shiloach Dblphhxdfdg}
+A Probabilistic Relation between Desirable and Feasible Models of Parallel Computation (A Preliminary Version) | Eli Upfal {Eli Upfal Dblpuxeliupfal}
+A Fast Parallel Algorithm for the Maximal Independent Set Problem | Richard M. Karp {Richard M. Karp Dblpkxrichardmkarp}; Avi Wigderson {Avi Wigderson Dblpwxaviwigderson}
+On Maintaining Dynamic Information in a Concurrent Environment (Preliminary Version) | Udi Manber {Udi Manber Dblpmxudimanber}
+Some Unexpected Expected Behavior Results for Bin Packing | Jon Louis Bentley {Jon Louis Bentley Dblpiexcjba}; David S. Johnson {David S. Johnson Dblpjxdavidsjohnson}; Frank Thomson Leighton {Frank Thomson Leighton Dblplxfrankthomsonleighton}; Catherine C. McGeoch {Catherine C. McGeoch Dblpmxcatherinecmcgeoch}; Lyle A. McGeoch {Lyle A. McGeoch Dblpmxlyleamcgeoch}
+A Probabilistic Analysis of Multidimensional Bin Packing Problems | Richard M. Karp {Richard M. Karp Dblpkxrichardmkarp}; Michael Luby {Michael Luby Dblplxmichaelluby}; Alberto Marchetti-Spaccamela {Alberto Marchetti-Spaccamela Dblpmxalbertomarchettispaccamela}
+Every Poset Has a Good Comparison | Jeff Kahn {Jeff Kahn Dblphjxghci}; Michael E. Saks {Michael E. Saks Dblpsxmichaelesaks}
+A New Polynomial-Time Algorithm for Linear Programming | Narendra Karmarkar {Narendra Karmarkar Dblphexdcjb}
+A Simplex Algorithm Whose Average Number of Steps is Bounded between Two Quadratic Functions of the Smaller Dimension | Ilan Adler {Ilan Adler Dblpbexebja}; Nimrod Megiddo {Nimrod Megiddo Dblpmxnimrodmegiddo}
+Powers of Graphs: A Powerful Approximation Technique for Bottleneck Problems | Dorit S. Hochbaum {Dorit S. Hochbaum Dblphxdoritshochbaum}; David B. Shmoys {David B. Shmoys Dblpsxdavidbshmoys}
+Determining Equivalence of Expressions in Random Polynomial Time (Extended Abstract) | Gaston H. Gonnet {Gaston H. Gonnet Dblpgxgastonhgonnet}
+Fast Expected-Time and Approximation Algorithms for Geometric Minimum Spanning Trees (Extended Abstract) | Kenneth L. Clarkson {Kenneth L. Clarkson Dblpijxchid}
+Building a Complete Inverted File for a Set of Text Files in Linear Time | Anselm Blumer {Anselm Blumer Dblpbxanselmblumer}; J. Blumer {J. Blumer Dblpagxcajg}; Andrzej Ehrenfeucht {Andrzej Ehrenfeucht Dblpexaehrenfeucht}; David Haussler {David Haussler Dblphxdavidhaussler}; Ross M. McConnell {Ross M. McConnell Dblpebxecej}
+On Finding the Exact Solution of a Zero-One Knapsack Problem | Andrew V. Goldberg {Andrew V. Goldberg Dblpgxandrewvgoldberg}; Alberto Marchetti-Spaccamela {Alberto Marchetti-Spaccamela Dblpmxalbertomarchettispaccamela}
+Average Case Selection | Walter Cunto {Walter Cunto Dblpicxgeec}; J. Ian Munro {J. Ian Munro Dblpmxjianmunro}
+Finding Small Simple Cycle Separators for 2-Connected Planar Graphs | Gary L. Miller {Gary L. Miller Dblpmxgarylmiller}
+Data Structures for On-Line Updating of Matroid Intersection Solutions (Preliminary Version) | Greg N. Frederickson {Greg N. Frederickson Dblpfxgregnfrederickson}; Mandayam A. Srinivas {Mandayam A. Srinivas Dblpjgxgfaf}
+On Tape Versus Core; An Application of Space Efficient Perfect Hash Functions to the Invariance of Space | Cees F. Slot {Cees F. Slot Dblpdgxgaja}; Peter van Emde Boas {Peter van Emde Boas Dblpedxfjca}
+Quadratic Lower Bounds for Deterministic and Nondeterministic One-Tape Turing Machines (Extended Abstract) | Wolfgang Maass {Wolfgang Maass Dblpmxwolfgangmaass}
+Uniform Definability on Finite Structures with Successor | Michel de Rougemont {Michel de Rougemont Dblprxmichelderougemont}
+A General Result on Infinite Trees and Its Applications (Preliminary Report) | David Harel {David Harel Dblphxdavidharel}
+Pebblings, Edgings, and Equational Logic | Dexter Kozen {Dexter Kozen Dblpkxdexterkozen}
+A Theory of the Learnable | Leslie G. Valiant {Leslie G. Valiant Dblpvxlesliegvaliant}
+Automata Theoretic Techniques for Modal Logics of Programs (Extended Abstract) | Moshe Y. Vardi {Moshe Y. Vardi Dblpvxmosheyvardi}; Pierre Wolper {Pierre Wolper Dblpwxpierrewolper}
+The Complexity of Elementary Algebra and Geometry (Preliminary Abstract) | Michael Ben-Or {Michael Ben-Or Dblpccxgebg}; Dexter Kozen {Dexter Kozen Dblpkxdexterkozen}; John H. Reif {John H. Reif Dblprxjohnhreif}
+Problems, Complete in "Average" Instance | Leonid A. Levin {Leonid A. Levin Dblplxleonidalevin}
+Comparison of Arithmetic Functions with Respect to Boolean Circuit Depth (Extended Abstract) | Helmut Alt {Helmut Alt Dblpaxhelmutalt}
+A Theorem on Probabilistic Constant Depth Computations | Miklós Ajtai {Miklós Ajtai Dblpjaxgjeh}; Michael Ben-Or {Michael Ben-Or Dblpccxgebg}
+Threshold Functions and Bounded Depth Monotone Circuits | Ravi B. Boppana {Ravi B. Boppana Dblpehxfgfh}
+On Monotone Formulae with Restricted Depth (Preliminary Version) | Maria M. Klawe {Maria M. Klawe Dblpaaxfghf}; Wolfgang J. Paul {Wolfgang J. Paul Dblpbfxbfhc}; Nicholas Pippenger {Nicholas Pippenger Dblppxnicholaspippenger}; Mihalis Yannakakis {Mihalis Yannakakis Dblpyxmihalisyannakakis}
+Amortized Efficiency of List Update Rules | Daniel Dominic Sleator {Daniel Dominic Sleator Dblpsxdanieldominicsleator}; Robert Endre Tarjan {Robert Endre Tarjan Dblptxrobertendretarjan}
+The Impact of Synchronous Communication on the Problem of Electing a Leader in a Ring | Greg N. Frederickson {Greg N. Frederickson Dblpfxgregnfrederickson}; Nancy A. Lynch {Nancy A. Lynch Dblplxnancyalynch}
+On the Possibility and Impossibility of Achieving Clock Synchronization | Danny Dolev {Danny Dolev Dblpdxdannydolev}; Joseph Y. Halpern {Joseph Y. Halpern Dblphxjosephyhalpern}; H. Raymond Strong {H. Raymond Strong Dblpaixfigd}
+Log-Logarithmic Protocols for Resolving Ethernet and Semaphore Conflicts (Preliminary Report) | Dan E. Willard {Dan E. Willard Dblpwxdanewillard}
+An Efficient Network Synchronization Protocol | Baruch Awerbuch {Baruch Awerbuch Dblpaxbaruchawerbuch}
+A New Look at Fault Tolerant Network Routing | Danny Dolev {Danny Dolev Dblpdxdannydolev}; Joseph Y. Halpern {Joseph Y. Halpern Dblphxjosephyhalpern}; Barbara Simons {Barbara Simons Dblpsxbarbarabsimons}; H. Raymond Strong {H. Raymond Strong Dblpaixfigd}
+Efficient Fault Tolerant Routings in Networks | Andrei Z. Broder {Andrei Z. Broder Dblpajxedab}; Danny Dolev {Danny Dolev Dblpdxdannydolev}; Michael J. Fischer {Michael J. Fischer Dblpfxmichaeljfischer}; Barbara Simons {Barbara Simons Dblpsxbarbarabsimons}
+Distributed Elections in an Archimedean Ring of Processors (Preliminary Version) | Paul M. B. Vitányi {Paul M. B. Vitányi Dblpvxpmbvitanyi}

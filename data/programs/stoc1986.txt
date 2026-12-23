@@ -1,0 +1,50 @@
+# STOC 1986
+# source: https://dblp.org/db/conf/stoc/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Bounded-Width Polynomial-Size Branching Programs Recognize Exactly Those Languages in NC¹ | David A. Mix Barrington {David A. Mix Barrington Dblpbxdambarrington}
+Almost Optimal Lower Bounds for Small Depth Circuits | Johan Håstad {Johan Håstad Dblpehxdbff}
+With Probability One, A Random Oracle Separates PSPACE from the Polynomial-Time Hierarchy | Jin-yi Cai {Jin-yi Cai Dblpcxjinyicai}
+Two lower bounds for branching programs | Miklós Ajtai {Miklós Ajtai Dblpjaxgjeh}; László Babai {László Babai Dblpbxlaszlobabai}; Péter Hajnal {Péter Hajnal Dblpccxdeci}; János Komlós {János Komlós Dblpjcxgjff}; Pavel Pudlák {Pavel Pudlák Dblpjaxecie}; Vojtech Rödl {Vojtech Rödl Dblprxvojtechrodl}; Endre Szemerédi {Endre Szemerédi Dblpjexbgbb}; György Turán {György Turán Dblpfaxehab}
+On Nontrivial Separators for k-Page Graphs and Simulations by Nondeterministic One-Tape Turing Machines | Zvi Galil {Zvi Galil Dblpgxzvigalil}; Ravi Kannan {Ravi Kannan Dblpkxravikannan}; Endre Szemerédi {Endre Szemerédi Dblpjexbgbb}
+How hard is to marry at random? (On the approximation of the permanent) | Andrei Z. Broder {Andrei Z. Broder Dblpajxedab}
+Private Coins versus Public Coins in Interactive Proof Systems | Shafi Goldwasser {Shafi Goldwasser Dblpgxshafigoldwasser}; Michael Sipser {Michael Sipser Dblpsxmichaelsipser}
+The Complexity of Optimization Problems | Mark W. Krentel {Mark W. Krentel Dblpihxggba}
+A Provably Efficient Algorithm for Dynamic Storage Allocation | Edward G. Coffman Jr. {Edward G. Coffman Jr. Dblpcxedwardgcoffmanjr}; Frank Thomson Leighton {Frank Thomson Leighton Dblplxfrankthomsonleighton}
+Tight Bounds for Minimax Grid Matching, With Applications to the Average Case Analysis of Algorithms | Frank Thomson Leighton {Frank Thomson Leighton Dblplxfrankthomsonleighton}; Peter W. Shor {Peter W. Shor Dblpsxpeterwshor}
+Four Pages are Necessary and Sufficient for Planar Graphs (Extended Abstract) | Mihalis Yannakakis {Mihalis Yannakakis Dblpyxmihalisyannakakis}
+Making Data Structures Persistent | James R. Driscoll {James R. Driscoll Dblphaxeghb}; Neil Sarnak {Neil Sarnak Dblpbfxfecg}; Daniel Dominic Sleator {Daniel Dominic Sleator Dblpsxdanieldominicsleator}; Robert Endre Tarjan {Robert Endre Tarjan Dblptxrobertendretarjan}
+Rotation Distance, Triangulations, and Hyperbolic Geometry | Daniel Dominic Sleator {Daniel Dominic Sleator Dblpsxdanieldominicsleator}; Robert Endre Tarjan {Robert Endre Tarjan Dblptxrobertendretarjan}; William P. Thurston {William P. Thurston Dblphdxbidf}
+A New Approach to the Maximum Flow Problem | Andrew V. Goldberg {Andrew V. Goldberg Dblpgxandrewvgoldberg}; Robert Endre Tarjan {Robert Endre Tarjan Dblptxrobertendretarjan}
+Fast Algorithms for Convex Quadratic Programming and Multicommodity Flows | Sanjiv Kapoor {Sanjiv Kapoor Dblpeexeibd}; Pravin M. Vaidya {Pravin M. Vaidya Dblpcaxfdgc}
+Parallel Hashing-An Efficient Implementation of Shared Memory (Preliminary Version) | Anna R. Karlin {Anna R. Karlin Dblpkxannarkarlin}; Eli Upfal {Eli Upfal Dblpuxeliupfal}
+Limits on the Power of Concurrent-Write Parallel Machines | Paul Beame {Paul Beame Dblpbxpaulbeame}
+New Lower Bounds for Parallel Computation | Ming Li {Ming Li Dblplxminglib}; Yaacov Yesha {Yaacov Yesha Dblpyxyaacovyesha}
+Deterministic Selection in O(log log N) Parallel Time | Miklós Ajtai {Miklós Ajtai Dblpjaxgjeh}; János Komlós {János Komlós Dblpjcxgjff}; William L. Steiger {William L. Steiger Dblpajxfcie}; Endre Szemerédi {Endre Szemerédi Dblpjexbgbb}
+Linear Programming with Two Variables per Inequality in Poly-Log Time (Preliminary Version) | George S. Lueker {George S. Lueker Dblplxgslueker}; Nimrod Megiddo {Nimrod Megiddo Dblpmxnimrodmegiddo}; Vijaya Ramachandran {Vijaya Ramachandran Dblpajxfbbd}
+Deterministic coin tossing and accelerating cascades: micro and macro techniques for designing parallel algorithms | Richard Cole {Richard Cole Dblpjgxffbg}; Uzi Vishkin {Uzi Vishkin Dblpvxuzivishkin}
+Introducing Efficient Parallelism into Approximate String Matching and a New Serial Algorithm | Gad M. Landau {Gad M. Landau Dblplxgadmlandau}; Uzi Vishkin {Uzi Vishkin Dblpvxuzivishkin}
+Parallel Evaluation of Division-Free Arithmetic Expressions | S. Rao Kosaraju {S. Rao Kosaraju Dblpkxsraokosaraju}
+Explicit Expanders and the Ramanujan Conjectures | Alexander Lubotzky {Alexander Lubotzky Dblpddxbaah}; Ralph Phillips {Ralph Phillips Dblpbcgxgijd}; Peter Sarnak {Peter Sarnak Dblpeixccdd}
+Non-Blocking Networks (Preliminary Version) | Paul Feldman {Paul Feldman Dblpdhxgjdb}; Joel Friedman {Joel Friedman Dblpgfxeej}; Nicholas Pippenger {Nicholas Pippenger Dblppxnicholaspippenger}
+An Optimal Sorting Algorithm for Mesh Connected Computers | Claus-Peter Schnorr {Claus-Peter Schnorr Dblpsxclauspeterschnorr}; Adi Shamir {Adi Shamir Dblpsxadishamir}
+Optimal Simulations between Mesh-Connected Arrays of Processors (Preliminary Version) | S. Rao Kosaraju {S. Rao Kosaraju Dblpkxsraokosaraju}; Mikhail J. Atallah {Mikhail J. Atallah Dblpaxmikhailjatallah}
+Classifying Learnable Geometric Concepts with the Vapnik-Chervonenkis Dimension (Extended Abstract) | Anselm Blumer {Anselm Blumer Dblpbxanselmblumer}; Andrzej Ehrenfeucht {Andrzej Ehrenfeucht Dblpexaehrenfeucht}; David Haussler {David Haussler Dblphxdavidhaussler}; Manfred K. Warmuth {Manfred K. Warmuth Dblpwxmanfredkwarmuth}
+Reasoning about Fair Concurrent Programs | Costas Courcoubetis {Costas Courcoubetis Dblpdfxfdhg}; Moshe Y. Vardi {Moshe Y. Vardi Dblpvxmosheyvardi}; Pierre Wolper {Pierre Wolper Dblpwxpierrewolper}
+A Note on One-Way Functions and Polynomial-Time Isomorphisms (Extended Abstract) | Ker-I Ko {Ker-I Ko Dblpefxchah}; Timothy J. Long {Timothy J. Long Dblplxtimothyjlong}; Ding-Zhu Du {Ding-Zhu Du Dblpdxdingzhudu}
+The Complexity of Reasoning about Knowledge and Time: Extended Abstract | Joseph Y. Halpern {Joseph Y. Halpern Dblphxjosephyhalpern}; Moshe Y. Vardi {Moshe Y. Vardi Dblpvxmosheyvardi}
+Almost All Primes Can Be Quickly Certified | Shafi Goldwasser {Shafi Goldwasser Dblpgxshafigoldwasser}; Joe Kilian {Joe Kilian Dblpicxecdi}
+Uniform Closure Properties of P-Computable Functions | Erich L. Kaltofen {Erich L. Kaltofen Dblpkxerichkaltofen}
+A Fast Parallel Algorithm to Compute the Rank of a Matrix over an Arbitrary Field | Ketan Mulmuley {Ketan Mulmuley Dblpebxcbjg}
+A Fast Parallel Algorithm for Determining All Roots of a Polynomial with Real Roots | Michael Ben-Or {Michael Ben-Or Dblpccxgebg}; Ephraim Feig {Ephraim Feig Dblpjdxdbjb}; Dexter Kozen {Dexter Kozen Dblpkxdexterkozen}; Prasoon Tiwari {Prasoon Tiwari Dblpgbxfehg}
+Finding Irreducible Polynomials over Finite Fields | Leonard M. Adleman {Leonard M. Adleman Dblpaxleonardmadleman}; Hendrik W. Lenstra Jr. {Hendrik W. Lenstra Jr. Dblpaaxebi}
+Pseudo-random Permutation Generators and Cryptographic Composition | Michael Luby {Michael Luby Dblplxmichaelluby}; Charles Rackoff {Charles Rackoff Dblpiixbdeb}
+Limits on the Security of Coin Flips when Half the Processors Are Faulty (Extended Abstract) | Richard Cleve {Richard Cleve Dblphcxgjbg}
+Fault Tolerance in Networks of Bounded Degree (Preliminary Version) | Cynthia Dwork {Cynthia Dwork Dblpidxggbg}; David Peleg {David Peleg Dblppxdavidpeleg}; Nicholas Pippenger {Nicholas Pippenger Dblppxnicholaspippenger}; Eli Upfal {Eli Upfal Dblpuxeliupfal}
+A Linear-Time Algorithm for Triangulating Simple Polygons | Robert Endre Tarjan {Robert Endre Tarjan Dblptxrobertendretarjan}; Christopher J. Van Wyk {Christopher J. Van Wyk Dblpcdxgfif}
+Topologically Sweeping an Arrangement | Herbert Edelsbrunner {Herbert Edelsbrunner Dblpexherbertedelsbrunner}; Leonidas J. Guibas {Leonidas J. Guibas Dblpgxleonidasjguibas}
+Constructing Higher-Dimensional Convex Hulls at Logarithmic Cost per Face | Raimund Seidel {Raimund Seidel Dblpsxraimundseidel}
+Further Applications of Random Sampling to Computational Geometry | Kenneth L. Clarkson {Kenneth L. Clarkson Dblpijxchid}
+Probing Convex Polytopes | David P. Dobkin {David P. Dobkin Dblpdxdavidpdobkin}; Herbert Edelsbrunner {Herbert Edelsbrunner Dblpexherbertedelsbrunner}; Chee-Keng Yap {Chee-Keng Yap Dblpyxcheekengyap}
+Two Probabilistic Results on Rectilinear Steiner Trees | Marshall W. Bern {Marshall W. Bern Dblpbxmwbern}
+Computing the Volume Is Difficult | Imre Bárány {Imre Bárány Dblpjbxdced}; Zoltán Füredi {Zoltán Füredi Dblpjjxejh}
+Aspects of Information Flow in VLSI Circuits (Extended Abstract) | Alan Siegel {Alan Siegel Dblpjjxcjdc}

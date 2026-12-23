@@ -1,0 +1,666 @@
+{
+ "year": 1994,
+ "source": "https://acm-stoc.org/stoc1994/stoc94program.pdf",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Plenary I",
+   "chairs": [
+    "Michael T. Goodrich {Michael T. Goodrich Dblpgxmichaeltgoodrich}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Computational geometry: a retrospective",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Plenary II",
+   "chairs": [
+    "Joan Feigenbaum {Joan Feigenbaum Dblpfxjoanfeigenbaum}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "The complexity of verification",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Plenary III",
+   "chairs": [
+    "Richard Karp {Richard M. Karp Dblpkxrichardmkarp}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "The amazing power of pairwise independence (abstract)",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 1A",
+   "chairs": [
+    "Roberto Tamassia {Roberto Tamassia Dblptxrobertotamassia}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A near optimal algorithm for edge separators (preliminary version)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A randomized linear-time algorithm for finding minimum spanning trees",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Polylog-time and near-linear work approximation scheme for undirected shortest paths",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Faster shortest-path algorithms for planar graphs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 1B",
+   "chairs": [
+    "Michael Saks {Michael E. Saks Dblpsxmichaelesaks}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On the complexity of negation-limited Boolean networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the computational power of depth 2 circuits with threshold and modulo gates",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Circuit complexity: from the worst case to the average case",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A weight-size trade-off for circuits with MOD m gates",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2A",
+   "chairs": [
+    "David Eppstein {David Eppstein Dblpexdeppstein}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On point location and motion planning among simplices",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On lazy randomized incremental construction",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2B",
+   "chairs": [
+    "Bruce Maggs {Bruce M. Maggs Dblpmxbrucemmaggs}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fault-tolerant scheduling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the fault tolerance of the butterfly",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3A",
+   "chairs": [
+    "Bruce Maggs {Bruce M. Maggs Dblpmxbrucemmaggs}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient routing in all-optical networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scalable expanders: exploiting hierarchical random wiring",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On contention resolution protocols and associated probabilistic phenomena",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The minimum latency problem",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3B",
+   "chairs": [
+    "Richard Beigel {Richard Beigel Dblpbxrichardbeigel}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Two prover protocols: low error at affordable rates",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improved non-approximability results",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Natural proofs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Nearly-linear size holographic proofs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4A",
+   "chairs": [
+    "Richard Ladner {Richard E. Ladner Dblplxreladner}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient asynchronous distributed symmetry breaking",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Time bounds for mutual exclusion and related problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Simple and efficient leader election in the full information model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A simple constructive computability theorem for wait-free computation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4B",
+   "chairs": [
+    "Peter Shor {Peter W. Shor Dblpsxpeterwshor}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Weakly learning DNF and characterizing statistical query learning using Fourier analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Simulating access to hidden information while learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the learnability of discrete distributions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Choosing a learning team: a topological approach",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5A",
+   "chairs": [
+    "Amihood Amir {Amihood Amir Dblpaxaamir}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Optimal parallel suffix tree construction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Symmetry breaking for suffix tree construction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Real-time pattern matching and quasi-real-time construction of suffix trees (preliminary version)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The complexity of searching a sorted array of strings",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5B",
+   "chairs": [
+    "David Eppstein {David Eppstein Dblpexdeppstein}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Color-coding: a new method for finding simple paths, cycles and other small subgraphs within large graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Search for the maximum of a random walk",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A spectral technique for coloring random 3-colorable graphs (preliminary version)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Pseudorandomness for network algorithms",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6A",
+   "chairs": [
+    "Vijaya Ramachandran {Vijaya Ramachandran Dblpajxfbbd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Trade-offs between communication throughput and parallel time",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal parallel string algorithms: sorting, merging and computing the minimum",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6B",
+   "chairs": [
+    "Eric Bach {Eric Bach Dblpbxericbach}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The computational complexity of recognizing permutation functions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The independence of the modulo p counting principles",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7A",
+   "chairs": [
+    "Greg Frederickson {Greg N. Frederickson Dblpfxgregnfrederickson}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Low degree spanning trees of small weight",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": ".879-approximation algorithms for MAX CUT and MAX 2SAT",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An O(log k) approximation algorithm for the k minimum spanning tree problem in the plane",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Greed is good: approximating independent sets in sparse and bounded-degree graphs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7B",
+   "chairs": [
+    "Richard Beigel {Richard Beigel Dblpbxrichardbeigel}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Beyond NP-completeness for problems of bounded width: hardness for the W hierarchy",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Simulating quadratic dynamical systems is PSPACE-complete (preliminary version)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Approximation schemes for PSPACE-complete problems for succinct specifications (preliminary version)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Pseudorandom generators and learning algorithms for AC",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8A",
+   "chairs": [
+    "Greg Frederickson {Greg N. Frederickson Dblpfxgregnfrederickson}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Improved approximation algorithms for the multi-commodity flow problem and local competitive routing in dynamic networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Derandomization through approximation: an NC algorithm for minimum cuts",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the k-server conjecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An accelerated interior point method whose running time depends only on A (extended abstract)",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8B",
+   "chairs": [
+    "Joan Feigenbaum {Joan Feigenbaum Dblpfxjoanfeigenbaum}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "How to share a function securely",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Computational complexity and knowledge complexity (extended abstract)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Receipt-free secret-ballot elections (extended abstract)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A minimal model for secure computation (extended abstract)",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 9A",
+   "chairs": [
+    "Eric Bach {Eric Bach Dblpbxericbach}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On construction of k-wise independent random variables",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tiny families of functions with random properties (preliminary version): a quality-size trade-off for hashing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improved algorithms via approximations of probability distributions (extended abstract)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Balanced allocations (extended abstract)",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 9B",
+   "chairs": [
+    "Richard Karp {Richard M. Karp Dblpkxrichardmkarp}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Lower bounds for parallel linear programming and other problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Decision tree complexity and Betti numbers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lower bounds for union-split-find related problems on random access machines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lower bounds on testing membership to a polyhedron by algebraic decision trees",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 10A",
+   "chairs": [
+    "Vijaya Ramachandran {Vijaya Ramachandran Dblpajxfbbd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Random sampling in cut, flow, and network design problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Augmenting undirected connectivity in RNC and in randomized Õ(n3) time",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 10B",
+   "chairs": [
+    "Richard Ladner {Richard E. Ladner Dblplxreladner}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Two heads are better than two tapes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the power of finite automata with both nondeterministic and probabilistic states (preliminary version)",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 11A",
+   "chairs": [
+    "Roberto Tamassia {Roberto Tamassia Dblptxrobertotamassia}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Improved data structures for fully dynamic biconnectivity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient splitting off algorithms for graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Alpha-algorithms for incremental planarity testing (preliminary version)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The connectivity carcass of a vertex subset in a graph and its incremental maintenance",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 11B",
+   "chairs": [
+    "Joan Feigenbaum {Joan Feigenbaum Dblpfxjoanfeigenbaum}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On complexity as bounded rationality (extended abstract)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Simple strategies for large zero-sum games with applications to complexity theory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimality and domination in repeated games with bounded players",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast algorithms for finding randomized strategies in game trees",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 12A",
+   "chairs": [
+    "Amihood Amir {Amihood Amir Dblpaxaamir}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Aligning sequences via an evolutionary tree: complexity and approximation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Non-standard stringology: algorithms and complexity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A functional equation often arising in the analysis of algorithms (extended abstract)",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 12B",
+   "chairs": [
+    "Baruch Schieber {Baruch Schieber Dblpsxbaruchschieber}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A coding theorem for distributed computation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Time-adaptive algorithms for synchronization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A theory of clock synchronization (extended abstract)",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpgxmichaeltgoodrich": "g/MichaelTGoodrich",
+  "Dblpfxjoanfeigenbaum": "f/JoanFeigenbaum",
+  "Dblpkxrichardmkarp": "k/RichardMKarp",
+  "Dblptxrobertotamassia": "t/RobertoTamassia",
+  "Dblpsxmichaelesaks": "s/MichaelESaks",
+  "Dblpexdeppstein": "e/DEppstein",
+  "Dblpmxbrucemmaggs": "m/BruceMMaggs",
+  "Dblpbxrichardbeigel": "b/RichardBeigel",
+  "Dblplxreladner": "l/RELadner",
+  "Dblpsxpeterwshor": "s/PeterWShor",
+  "Dblpaxaamir": "a/AAmir",
+  "Dblpajxfbbd": "09/5113",
+  "Dblpbxericbach": "b/EricBach",
+  "Dblpfxgregnfrederickson": "f/GregNFrederickson",
+  "Dblpsxbaruchschieber": "s/BaruchSchieber"
+ }
+}

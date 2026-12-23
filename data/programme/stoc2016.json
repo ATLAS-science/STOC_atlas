@@ -1,0 +1,704 @@
+{
+ "year": 2016,
+ "source": "https://acm-stoc.org/stoc2016/program-grid.html",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "The Interplay of Sampling and Optimization in High Dimension",
+     "authors": [
+      "Santosh S. Vempala {Santosh S. Vempala Dblpvxsantoshvempala}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Computational Geometry, from Low to High Dimensions",
+     "authors": [
+      "Timothy M. Chan {Timothy M. Chan Dblpgaxdffg}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 1A",
+   "chairs": [
+    "Timothy Chan {Timothy M. Chan Dblpgaxdffg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Almost tight bounds for eliminating depth cycles in three dimensions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Geometric median in nearly linear time",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Separating subadditive euclidean functionals",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bounded degree cosystolic expanders of every dimension",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 1B",
+   "chairs": [
+    "Avi Wigderson {Avi Wigderson Dblpwxaviwigderson}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Constant-round interactive proofs for delegating computation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Candidate hard unique game",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the effect of randomness on planted 3-coloring models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Matrix rigidity of random toeplitz matrices",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2A",
+   "chairs": [
+    "Sanjeev Arora {Sanjeev Arora Dblpaxsarora}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Complexity theoretic limitations on learning halfspaces",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A cost function for similarity-based hierarchical clustering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The computational power of optimization in online learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Instance optimal learning of discrete distributions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2B",
+   "chairs": [
+    "Debmalya Panigrahi {Debmalya Panigrahi Dblpibxgfeh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Lift-and-round to improve weighted completion time on unrelated machines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A (1+epsilon)-approximation for makespan scheduling with precedence constraints using LP hierarchies",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast spectral algorithms from sum-of-squares proofs: tensor decomposition and planted sparse vectors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Maximizing determinants under partition constraints",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3A",
+   "chairs": [
+    "Zeev Dvir {Zeev Dvir Dblpdcxdjhh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "High-rate locally-correctable and locally-testable codes with sub-polynomial query complexity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Repairing Reed-solomon codes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficiently decoding Reed-Muller codes from random errors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3B",
+   "chairs": [
+    "Alexandr Andoni {Alexandr Andoni Dblpggxgaaj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Optimal principal component analysis in distributed and streaming models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Weighted low rank approximations with provable guarantees",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sparse fourier transform in any constant dimension with nearly-optimal sample complexity in sublinear time",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4A",
+   "chairs": [
+    "Zeev Dvir {Zeev Dvir Dblpdcxdjhh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Two-source dispersers for polylogarithmic entropy and improved ramsey graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Non-malleable extractors and codes, with their many tampered extensions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Extractors for sumset sources",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4B",
+   "chairs": [
+    "Fabrizio Grandoni {Fabrizio Grandoni Dblpgxfgrandoni}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Parallel exhaustive search without coordination",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Beyond matroids: secretary problem and prophet inequality with general constraints",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Online matching: haste makes waste!",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5",
+   "chairs": [
+    "Yishay Mansour {Yishay Mansour Dblpmxyishaymansour}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A tight space bound for consensus",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The 4/3 additive spanner exponent is tight",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6A",
+   "chairs": [
+    "Konstantin Makarychev {Konstantin Makarychev Dblpdhxbabb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Cell-probe lower bounds for dynamic problems via a new communication model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Simulating branching programs with edit distance and friends: or: a polylog shaved is a lower bound made",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deterministic decremental single source shortest paths: beyond the o(mn) bound",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "New deterministic approximation algorithms for fully dynamic matching",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6B",
+   "chairs": [
+    "Éva Tardos {Éva Tardos Dblptxevatardos}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Algorithmic Bayesian persuasion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The sample complexity of auctions with side information",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Do prices coordinate markets?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A discrete and bounded envy-free cake cutting protocol for four agents",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7A",
+   "chairs": [
+    "Jing Chen {Jing Chen Dblpchxedgeybh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Distributed (∆+1)-coloring in sublogarithmic rounds",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A lower bound for the distributed Lovász local lemma",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A deterministic almost-tight distributed algorithm for approximating single-source shortest paths",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Contention resolution with log-logstar channel accesses",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7B",
+   "chairs": [
+    "Debmalya Panigrahi {Debmalya Panigrahi Dblpibxgfeh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fault tolerant subgraph for single source reachability: generic and optimal",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deterministic and probabilistic binary search in graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Ramanujan coverings of graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Enumerating parametric global minimum cuts by random interleaving",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8A",
+   "chairs": [
+    "Fabrizio Grandoni {Fabrizio Grandoni Dblpgxfgrandoni}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Improved approximation for node-disjoint paths in planar graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A PTAS for planar group Steiner tree via spanner bootstrapping and prize collecting",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Approximating connectivity domination in weighted bounded-genus graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Routing under balance",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8B",
+   "chairs": [
+    "Jakob Nordstrom {Jakob Nordström Dblpiixdbed}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Near-optimal small-depth lower bounds for small distance connectivity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the size of homogeneous and of depth four formulas with low individual degree",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Super-linear gate and super-quadratic wire lower bounds for depth-two and depth-three threshold circuits",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Poly-logarithmic Frege depth lower bounds via an expander switching lemma",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 9",
+   "chairs": [
+    "Yishay Mansour {Yishay Mansour Dblpmxyishaymansour}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Reed-Muller codes achieve capacity on erasure channels",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Explicit two-source extractors and resilient functions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Graph isomorphism in quasipolynomial time [extended abstract]",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 10A",
+   "chairs": [
+    "Sofya Raskhodnikova {Sofya Raskhodnikova Dblpbexdgfe}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Tight bounds for single-pass streaming complexity of the set cover problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Streaming algorithms for embedding and computing edit distance in the low distance regime",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On approximating functions of the singular values in a stream",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Beating CountSketch for heavy hitters in insertion streams",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 10B",
+   "chairs": [
+    "Mario Szegedy {Mario Szegedy Dblpcbxdcdi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Bipartite perfect matching is in quasi-NC",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exact algorithms via monotone local search",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Basis collapse for holographic algorithms over all domain sizes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Base collapse of holographic algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Separations in query complexity based on pointer functions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 11A",
+   "chairs": [
+    "Konstantin Makarychev {Konstantin Makarychev Dblpdhxbabb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Semidefinite programs on sparse random graphs and their application to community detection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "How robust are reconstruction thresholds for community detection?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sparsified Cholesky and multigrid solvers for connection laplacians",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel algorithms for select and partition with noisy comparisons",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 11B",
+   "chairs": [
+    "Mario Szegedy {Mario Szegedy Dblpcbxdcdi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Separations in query complexity using cheat sheets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Entangled simultaneity versus classical interactivity in communication complexity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Classical verification of quantum proofs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient quantum tomography",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sample-optimal tomography of quantum states",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 12A",
+   "chairs": [
+    "Jing Chen {Jing Chen Dblpchxedgeybh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A duality based unified approach to Bayesian mechanism design",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Breaking the logarithmic barrier for truthful combinatorial auctions with submodular bidders",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Watch and learn: optimizing from revealed preferences feedback",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The price of anarchy in large games",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 12B",
+   "chairs": [
+    "Avi Wigderson {Avi Wigderson Dblpwxaviwigderson}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Exponential separation of communication and external information",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Interactive compression for product distributions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Constant-rate coding for multiparty interactive communication is impossible",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Communication lower bounds for statistical estimation problems via a distributed data processing inequality",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 13A",
+   "chairs": [
+    "Sofya Raskhodnikova {Sofya Raskhodnikova Dblpbexdgfe}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A polynomial lower bound for testing monotonicity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Relating two property testing models for bounded degree directed graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Algorithmic stability for adaptive data analysis",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 13B",
+   "chairs": [
+    "Huijia Lin {Huijia Lin Dblpdhxhhi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Algebraic attacks against random local functions and their countermeasures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Searchable symmetric encryption: optimal locality in linear space via two-dimensional balanced allocations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Watermarking cryptographic capabilities",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Unlabeled (17:15 slot): Session not labeled on page",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The fourier transform of poisson multinomial distributions and its algorithmic applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A size-free CLT for poisson multinomials and its applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Textbook non-malleable commitments",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpvxsantoshvempala": "v/SantoshVempala",
+  "Dblpgaxdffg": "60/3556",
+  "Dblpwxaviwigderson": "w/AviWigderson",
+  "Dblpaxsarora": "a/SArora",
+  "Dblpibxgfeh": "81/6547",
+  "Dblpdcxdjhh": "32/3977",
+  "Dblpggxgaaj": "66/6009",
+  "Dblpgxfgrandoni": "g/FGrandoni",
+  "Dblpmxyishaymansour": "m/YishayMansour",
+  "Dblpdhxbabb": "37/1011",
+  "Dblptxevatardos": "t/EvaTardos",
+  "Dblpchxedgeybh": "27/4364-17",
+  "Dblpiixdbed": "88/3143",
+  "Dblpbexdgfe": "14/3654",
+  "Dblpcbxdcdi": "21/3238",
+  "Dblpdhxhhi": "37/778"
+ }
+}

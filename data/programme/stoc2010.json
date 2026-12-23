@@ -1,0 +1,653 @@
+{
+ "year": 2010,
+ "source": "https://acm-stoc.org/stoc2010/program.htm",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Tutorial: Spectral Methods for Matrices and Tensors",
+   "chairs": [
+    "Parikshit Gopalan {Parikshit Gopalan Dblpbgxbfif}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Spectral methods for matrices and tensors",
+     "authors": [],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Tutorial: Are Many Small Sets Explicitly Small?",
+   "chairs": [
+    "Robert Kleinberg {Robert Kleinberg Dblpkxrdkleinberg}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Are many small sets explicitly small?",
+     "authors": [],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Tutorial: Message Passing Algorithms",
+   "chairs": [
+    "Piotr Indyk {Piotr Indyk Dblpixpiotrindyk}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Message passing algorithms: a success looking for theoreticians",
+     "authors": [],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Knuth Prize Lecture",
+   "chairs": [
+    "Mihalis Yannakakis {Mihalis Yannakakis Dblpyxmihalisyannakakis}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Approximation Algorithms in Theory and Practice",
+     "authors": [
+      "David S. Johnson {David S. Johnson Dblpjxdavidsjohnson}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 1A",
+   "chairs": [
+    "Kenneth L. Clarkson {Kenneth L. Clarkson Dblpijxchid}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Perfect matchings in o(n log n) time in regular bipartite graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Extensions and limits to vertex sparsification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Subgraph sparsification and nearly optimal ultrasparsifiers",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 1B",
+   "chairs": [
+    "Oded Regev {Oded Regev Dblprxodedregev}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "How to compress interactive communication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A strong direct product theorem for disjointness",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hardness amplification in proof complexity",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2A",
+   "chairs": [
+    "Robert Kleinberg {Robert Kleinberg Dblpkxrdkleinberg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Load balancing and orientability thresholds for random hypergraphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Combinatorial approach to the interpolation method and scaling limits in sparse random graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The maximum multiflow problems with bounded fractionality",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Faster approximation schemes for fractional multicommodity flow problems via dynamic graph algorithms",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2B",
+   "chairs": [
+    "Alexander Russell {Alexander Russell Dblprxalexanderrussell}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A full characterization of quantum advice",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "BQP and the polynomial hierarchy",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A quantum lovász local lemma",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Near-optimal extractors against quantum storage",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3A",
+   "chairs": [
+    "Yael Tauman Kalai {Yael Tauman Kalai Dblpkxyaeltaumankalai}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Public-key cryptography from different assumptions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Oblivious RAMs without cryptogrpahic assumptions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the round complexity of covert computation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3B",
+   "chairs": [
+    "Piotr Indyk {Piotr Indyk Dblpixpiotrindyk}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Detecting high log-densities: an O(n1/4) approximation for densest k-subgraph",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Approximation schemes for steiner forest on planar graphs and graphs of bounded treewidth",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal homologous cycles, total unimodularity, and linear programming",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4A",
+   "chairs": [
+    "Valentine Kabanets {Valentine Kabanets Dblpkxvalentinekabanets}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Improving exhaustive search implies superpolynomial lower bounds",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the complexity of circuit satisfiability",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Satisfiability allows no nontrivial sparsification unless the polynomial-time hierarchy collapses",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4B",
+   "chairs": [
+    "Parikshit Gopalan {Parikshit Gopalan Dblpbgxbfif}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Recognizing well-parenthesized expressions in the streaming model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Measuring independence of datasets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Zero-one frequency laws",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5A",
+   "chairs": [
+    "Constantinos Daskalakis {Constantinos Daskalakis Dblpdxconstantinosdaskalakis}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Budget constrained auctions with heterogeneous items",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bayesian algorithmic mechanism design",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-parameter mechanism design and sequential posted pricing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5B",
+   "chairs": [
+    "Leonard J. Schulman {Leonard J. Schulman Dblpfdxehef}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Saving space by algebraization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the structure of cubic and quartic polynomials",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A sparse Johnson: Lindenstrauss transform",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6A",
+   "chairs": [
+    "Piotr Indyk {Piotr Indyk Dblpixpiotrindyk}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A deterministic single exponential time algorithm for most lattice problems based on voronoi cell computations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sorting under partial information (without the ellipsoid algorithm)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Matroid matching: the power of local search",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6B",
+   "chairs": [
+    "Constantinos Daskalakis {Constantinos Daskalakis Dblpdxconstantinosdaskalakis}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Improved algorithms for computing fisher's market clearing prices: computing fisher's market clearing prices",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the searchability of small-world networks with arbitrary underlying structure",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Almost tight bounds for rumour spreading with conductance",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7A",
+   "chairs": [
+    "Valentine Kabanets {Valentine Kabanets Dblpkxvalentinekabanets}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On the list-decodability of random linear codes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Local list-decoding and testing of random linear codes from high error",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Pseudorandom generators for polynomial threshold functions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficiency improvements in constructing pseudorandom generators from one-way functions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7B",
+   "chairs": [
+    "Parikshit Gopalan {Parikshit Gopalan Dblpbgxbfif}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The limits of buffering: a tight lower bound for dynamic membership in the external memory model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Maintaining a large matching and a small vertex cover",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Connectivity oracles for failure prone graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Approximate sparse recovery: optimizing time and measurements",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8A",
+   "chairs": [
+    "Kenneth L. Clarkson {Kenneth L. Clarkson Dblpijxchid}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The HOM problem is decidable",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Complexity theory for operators in analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Solving polynomial equations in smoothed polynomial time and a near solution to smale's 17th problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distributed computation in dynamic networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8B",
+   "chairs": [
+    "Oded Regev {Oded Regev Dblprxodedregev}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Optimal bounds for sign-representing the intersection of two halfspaces by polynomials",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bounding the average sensitivity and noise sensitivity of polynomial threshold functions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An invariance principle for polytopes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficiently learning mixtures of two Gaussians",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 9",
+   "chairs": [
+    "Leonard J. Schulman {Leonard J. Schulman Dblpfdxehef}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Augmenting undirected node-connectivity by one",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "QIP = PSPACE",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An improved LP-based approximation for steiner tree",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 11A",
+   "chairs": [
+    "Piotr Indyk {Piotr Indyk Dblpixpiotrindyk}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Changing base without losing space",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards polynomial lower bounds for dynamic problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An optimal ancestry scheme and small universal posets",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 11B",
+   "chairs": [
+    "Robert Kleinberg {Robert Kleinberg Dblpkxrdkleinberg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Bilipschitz snowflakes and metrics of negative type",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Approximations for the isoperimetric and spectral profile of graphs and related parameters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Weighted geometric set cover via quasi-uniform sampling",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 12A",
+   "chairs": [
+    "Valentine Kabanets {Valentine Kabanets Dblpkxvalentinekabanets}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Deterministic identity testing of depth-4 multilinear circuits with bounded top fan-in",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tensor-rank and lower bounds for arithmetic formulas",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Non-commutative circuits and the sum-of-squares problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the hardness of the noncommutative determinant",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 12B",
+   "chairs": [
+    "Yael Tauman Kalai {Yael Tauman Kalai Dblpkxyaeltaumankalai}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A shorter proof of the graph minor algorithm: the unique linkage theorem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Odd cycle packing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the geometry of differential privacy",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Differential privacy under continual observation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 13A",
+   "chairs": [
+    "Oded Regev {Oded Regev Dblprxodedregev}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On the complexity of #CSP",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tractable hypergraph properties for constraint satisfaction and conjunctive queries",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Conditional hardness of precedence constrained scheduling on identical machines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Graph expansion and the unique games conjecture",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 13B",
+   "chairs": [
+    "Kenneth L. Clarkson {Kenneth L. Clarkson Dblpijxchid}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Interactive privacy via the median mechanism",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The price of privately releasing contingency tables and the spectra of random matrices with correlated rows",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Privacy amplification with asymptotically optimal entropy loss",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbgxbfif": "16/1585",
+  "Dblpkxrdkleinberg": "k/RDKleinberg",
+  "Dblpixpiotrindyk": "i/PiotrIndyk",
+  "Dblpjxdavidsjohnson": "j/DavidSJohnson",
+  "Dblpyxmihalisyannakakis": "y/MihalisYannakakis",
+  "Dblpijxchid": "89/2783",
+  "Dblprxodedregev": "r/OdedRegev",
+  "Dblprxalexanderrussell": "r/AlexanderRussell",
+  "Dblpkxyaeltaumankalai": "k/YaelTaumanKalai",
+  "Dblpkxvalentinekabanets": "k/ValentineKabanets",
+  "Dblpdxconstantinosdaskalakis": "d/ConstantinosDaskalakis",
+  "Dblpfdxehef": "53/4745"
+ }
+}

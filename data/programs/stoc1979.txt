@@ -1,0 +1,40 @@
+# STOC 1979
+# source: https://dblp.org/db/conf/stoc/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+The recognition of Series Parallel digraphs | Jacobo Valdes {Jacobo Valdes Dblpddxgfhc}; Robert Endre Tarjan {Robert Endre Tarjan Dblptxrobertendretarjan}; Eugene L. Lawler {Eugene L. Lawler Dblpfjxeidf}
+Network Flow and Generalized Path Compression | Zvi Galil {Zvi Galil Dblpgxzvigalil}; Amnon Naamad {Amnon Naamad Dblpbdxih}
+On Determining the Genus of a Graph in O(v^O(g)) Steps | I. S. Filotti {I. S. Filotti Dblpafxbhaj}; Gary L. Miller {Gary L. Miller Dblpmxgarylmiller}; John H. Reif {John H. Reif Dblprxjohnhreif}
+Decomposing a Polygon into its Convex Parts | Bernard Chazelle {Bernard Chazelle Dblpcxbernardchazelle}; David P. Dobkin {David P. Dobkin Dblpdxdavidpdobkin}
+Computing Integrated Costs of Sequences of Operations with Application to Dictionaries | Philippe Flajolet {Philippe Flajolet Dblpfxpflajolet}; Jean Françon {Jean Françon Dblpghxcgef}; Jean Vuillemin {Jean Vuillemin Dblpghxddf}
+A Near Optimal Data Structure for a Type of Range Query Problem | Michael L. Fredman {Michael L. Fredman Dblpbfxefe}
+On a Multidimensional Search Problem (Preliminary Version) | S. Rao Kosaraju {S. Rao Kosaraju Dblpkxsraokosaraju}
+The Complexity of Finding Periods | Robert Sedgewick {Robert Sedgewick Dblpsxrobertsedgewick}; Thomas G. Szymanski {Thomas G. Szymanski Dblphaxbhff}
+Area-Time Complexity for VLSI | Clark D. Thompson {Clark D. Thompson Dblptxcdthomborson}
+Deadlock-Free Packet Switching Networks | Sam Toueg {Sam Toueg Dblptxsamtoueg}; Jeffrey D. Ullman {Jeffrey D. Ullman Dblpuxjeffreydullman}
+Storage Representations for Tree-Like Data Structures | Arnold L. Rosenberg {Arnold L. Rosenberg Dblprxarnoldlrosenberg}; Derick Wood {Derick Wood Dblpwxderickwood}; Zvi Galil {Zvi Galil Dblpgxzvigalil}
+Implicit Data Structures (Preliminary Draft) | J. Ian Munro {J. Ian Munro Dblpmxjianmunro}; Hendra Suwanda {Hendra Suwanda Dblpdaxeac}
+On the Cryptocomplexity of Knapsack Systems | Adi Shamir {Adi Shamir Dblpsxadishamir}
+Finding Patterns Common to a Set of Strings (Extended Abstract) | Dana Angluin {Dana Angluin Dblpbexcgh}
+The Complexity of the Equivalence Problem for Counter Machines, Semilinear Sets, and Simple Programs | Eitan M. Gurari {Eitan M. Gurari Dblpgxeitanmgurari}; Oscar H. Ibarra {Oscar H. Ibarra Dblpixoscarhibarra}
+Some Connections between Mathematical Logic and Complexity Theory | Richard A. DeMillo {Richard A. DeMillo Dblpbaxdicd}; Richard J. Lipton {Richard J. Lipton Dblplxrichardjlipton}
+A Completeness Technique for D-Axiomatizable Semantics | Francine Berman {Francine Berman Dblpbxfberman}
+On the Expressive Power of Dynamic Logic (Preliminary Report) | Albert R. Meyer {Albert R. Meyer Dblpmxarmeyer}; Karl Winklmann {Karl Winklmann Dblpejxcedf}
+A Programming Language Theorem Which Is Independent of Peano Arithmetic | Michael J. O'Donnell {Michael J. O'Donnell Dblpoxmichaeljodonnell}
+Negation Can Be Exponentially Powerful | Leslie G. Valiant {Leslie G. Valiant Dblpvxlesliegvaliant}
+On the Complexity of Bilinear Forms with Commutativity | Joseph F. JáJá {Joseph F. JáJá Dblpjxjosephjaja}
+Some Complexity Questions Related to Distributive Computing (Preliminary Report) | Andrew Chi-Chih Yao {Andrew Chi-Chih Yao Dblpyxandrewchichihyao}
+The Complexity of Problems in Systems of Communicating Sequential Processes (Extended Abstract) | Richard E. Ladner {Richard E. Ladner Dblplxreladner}
+Time-Space Trade-Offs for Asynchronous Parallel Models: Reducibilities and Equivalences | Gary L. Peterson {Gary L. Peterson Dblpfgxcgbb}
+Fast Parallel Processing Array Algorithms for some Graph Problems (Preliminary Version) | S. Rao Kosaraju {S. Rao Kosaraju Dblpkxsraokosaraju}
+The Pebbling Problem is Complete in Polynomial Space | John R. Gilbert {John R. Gilbert Dblpgxjohnrgilbert}; Thomas Lengauer {Thomas Lengauer Dblplxtlengauer}; Robert Endre Tarjan {Robert Endre Tarjan Dblptxrobertendretarjan}
+Completeness Classes in Algebra | Leslie G. Valiant {Leslie G. Valiant Dblpvxlesliegvaliant}
+Upper and Lower Bounds on Time-Space Tradeoffs | Thomas Lengauer {Thomas Lengauer Dblplxtlengauer}; Robert Endre Tarjan {Robert Endre Tarjan Dblptxrobertendretarjan}
+On gamma-Reducibility versus Polynomial Time Many-One Reducibility (Extended Abstract) | Timothy J. Long {Timothy J. Long Dblplxtimothyjlong}
+Universal Games of Incomplete Information | John H. Reif {John H. Reif Dblprxjohnhreif}
+Computable Queries for Relational Data Bases (Preliminary Report) | Ashok K. Chandra {Ashok K. Chandra Dblpfgxecgh}; David Harel {David Harel Dblphxdavidharel}
+Equivalence of Relational Database Schemes | Catriel Beeri {Catriel Beeri Dblpbxcbeeri}; Alberto O. Mendelzon {Alberto O. Mendelzon Dblpmxaomendelzon}; Yehoshua Sagiv {Yehoshua Sagiv Dblpcgxfaig}; Jeffrey D. Ullman {Jeffrey D. Ullman Dblpuxjeffreydullman}
+Minimum Covers in the Relational Database Model (Extended Abstract) | David Maier {David Maier Dblpmxdavidmaier}
+Deterministic CFL's Are Accepted Simultaneously in Polynomial Time and Log Squared Space | Stephen A. Cook {Stephen A. Cook Dblpcxstephenacook}
+Real-Time Simulation of Concatenable Double-Ended Queues by Double-Ended Queues (Preliminary Version) | S. Rao Kosaraju {S. Rao Kosaraju Dblpkxsraokosaraju}
+Tree-Size Bounded Alternation | Walter L. Ruzzo {Walter L. Ruzzo Dblprxwalterlruzzo}
+Lower Bounds on the Size of Sweeping Automata | Michael Sipser {Michael Sipser Dblpsxmichaelsipser}

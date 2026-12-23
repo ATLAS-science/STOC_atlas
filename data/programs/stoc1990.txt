@@ -1,0 +1,62 @@
+# STOC 1990
+# source: https://dblp.org/db/conf/stoc/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+BLASTING through the Information Theoretic Barrier with FUSION TREES | Michael L. Fredman {Michael L. Fredman Dblpbfxefe}; Dan E. Willard {Dan E. Willard Dblpwxdanewillard}
+On the Dynamic Finger Conjecture for Splay Trees (Extended Abstract) | Richard Cole {Richard Cole Dblpjgxffbg}
+Unique Binary Search Tree Representations and Equality-testing of Sets and Sequences | Rajamani Sundar {Rajamani Sundar Dblpfbxhci}; Robert Endre Tarjan {Robert Endre Tarjan Dblptxrobertendretarjan}
+The Information Theory Bound Is Tight for Selection in a Heap | Greg N. Frederickson {Greg N. Frederickson Dblpfxgregnfrederickson}
+Lower Bounds for the Union-Find and the Split-Find Problem on Pointer Machines | Johannes A. La Poutré {Johannes A. La Poutré Dblplxjohannesalapoutre}
+Optimal Randomized Algorithms for Local Sorting and Set-Maxima | Wayne Goddard {Wayne Goddard Dblpaaxccec}; Valerie King {Valerie King Dblpkxvalerieking}; Leonard J. Schulman {Leonard J. Schulman Dblpfdxehef}
+On the Necessity of Occam Algorithms | Raymond A. Board {Raymond A. Board Dblpfdxeehg}; Leonard Pitt {Leonard Pitt Dblphgxehib}
+Learning Boolean Functions in an Infinite Atribute Space (Extended Abstract) | Avrim Blum {Avrim Blum Dblpbxavrimblum}
+Self-Testing/Correcting with Applications to Numerical Problems | Manuel Blum {Manuel Blum Dblpbxmanuelblum}; Michael Luby {Michael Luby Dblplxmichaelluby}; Ronitt Rubinfeld {Ronitt Rubinfeld Dblprxronittrubinfeld}
+Coherent Functions and Program Checkers (Extended Abstract) | Andrew Chi-Chih Yao {Andrew Chi-Chih Yao Dblpyxandrewchichihyao}
+The Use of a Synchronizer Yields Maximum Computation Rate in Distributed Networks (Extended Abstract) | Shimon Even {Shimon Even Dblpexshimoneven}; Sergio Rajsbaum {Sergio Rajsbaum Dblprxsrajsbaum}
+The Wakeup Problem (Extended Abstract) | Michael J. Fischer {Michael J. Fischer Dblpfxmichaeljfischer}; Shlomo Moran {Shlomo Moran Dblpmxshlomomoran}; Steven Rudich {Steven Rudich Dblprxsrudich}; Gadi Taubenfeld {Gadi Taubenfeld Dblpgdxdhfg}
+How to Distribute a Dictionary in a Complete Network | Martin Dietzfelbinger {Martin Dietzfelbinger Dblpdxmartindietzfelbinger}; Friedhelm Meyer auf der Heide {Friedhelm Meyer auf der Heide Dblphxfmaufderheide}
+Computing with Unreliable Information (Preliminary Version) | Uriel Feige {Uriel Feige Dblpfxurielfeige}; David Peleg {David Peleg Dblppxdavidpeleg}; Prabhakar Raghavan {Prabhakar Raghavan Dblprxpraghavan}; Eli Upfal {Eli Upfal Dblpuxeliupfal}
+Efficient Robust Parallel Computations (Extended Abstract) | Zvi M. Kedem {Zvi M. Kedem Dblpkxzvimkedem}; Krishna V. Palem {Krishna V. Palem Dblpebxeeei}; Paul G. Spirakis {Paul G. Spirakis Dblpsxpaulgspirakis}
+On-line Algorithms for Path Selection in a Nonblocking Network (Extended Abstract) | Sanjeev Arora {Sanjeev Arora Dblpaxsarora}; Frank Thomson Leighton {Frank Thomson Leighton Dblplxfrankthomsonleighton}; Bruce M. Maggs {Bruce M. Maggs Dblpmxbrucemmaggs}
+Optimal Disk I/O with Parallel Block Transfer (Extended Abstract) | Jeffrey Scott Vitter {Jeffrey Scott Vitter Dblpvxjeffreyscottvitter}; Elizabeth A. M. Shriver {Elizabeth A. M. Shriver Dblpgexcggh}
+Deterministic Sampling-A New Technique for Fast Pattern Matching | Uzi Vishkin {Uzi Vishkin Dblpvxuzivishkin}
+Towards Overcoming the Transitive-Closure Bottleneck: Efficient Parallel Algorithms for Planar Digraphs | Ming-Yang Kao {Ming-Yang Kao Dblpkxmingyangkao}; Philip N. Klein {Philip N. Klein Dblpkxphilipnklein}
+Deterministic Sorting in Nearly Logarithmic Time on the Hypercube and Related Computers | Robert Cypher {Robert Cypher Dblpccxeebj}; C. Greg Plaxton {C. Greg Plaxton Dblppxcgplaxton}
+Psuedorandom Generators for Space-Bounded Computation | Noam Nisan {Noam Nisan Dblpnxnoamnisan}
+Small-bias Probability Spaces: Efficient Constructions and Applications | Joseph Naor {Joseph Naor Dblpnxjosephnaor}; Moni Naor {Moni Naor Dblpnxmoninaor}
+The Analysis of Closed Hashing under Limited Randomness (Extended Abstract) | Jeanette P. Schmidt {Jeanette P. Schmidt Dblpedxggjf}; Alan Siegel {Alan Siegel Dblpjjxcjdc}
+The Computational Complexity of Universal Hashing | Yishay Mansour {Yishay Mansour Dblpmxyishaymansour}; Noam Nisan {Noam Nisan Dblpnxnoamnisan}; Prasoon Tiwari {Prasoon Tiwari Dblpgbxfehg}
+Not All Keys Can Be Hashed in Constant Time (Preliminary Version) | Joseph Gil {Joseph Gil Dblpgxjosephgil}; Friedhelm Meyer auf der Heide {Friedhelm Meyer auf der Heide Dblphxfmaufderheide}; Avi Wigderson {Avi Wigderson Dblpwxaviwigderson}
+A Technique for Lower Bounding the Cover Time | David Zuckerman {David Zuckerman Dblpzxdzuckerman}
+Approximate Inclusion-Exclusion | Nathan Linial {Nathan Linial Dblplxnathanlinial}; Noam Nisan {Noam Nisan Dblpnxnoamnisan}
+Towards Optimal Simulations of Formulas by Bounded-Width Programs | Richard Cleve {Richard Cleve Dblphcxgjbg}
+Functions with Bounded Symmetric Communication Complexity and Circuits with \mathop mod m Gates | Mario Szegedy {Mario Szegedy Dblpcbxdcdi}
+Monotone Circuits for Matching Require Linear Depth | Ran Raz {Ran Raz Dblpjbxfjbc}; Avi Wigderson {Avi Wigderson Dblpwxaviwigderson}
+A Separator Theorem for Graphs with an Excluded Minor and its Applications | Noga Alon {Noga Alon Dblpaxnalon}; Paul D. Seymour {Paul D. Seymour Dblpfcxbbdf}; Robin Thomas {Robin Thomas Dblpabxcafe}
+Separators in Two and Three Dimensions | Gary L. Miller {Gary L. Miller Dblpmxgarylmiller}; William P. Thurston {William P. Thurston Dblphdxbidf}
+Leighton-Rao Might Be Practical: Faster Approximation Algorithms for Concurrent Flow with Uniform Capacities | Philip N. Klein {Philip N. Klein Dblpkxphilipnklein}; Clifford Stein {Clifford Stein Dblpsxcliffordstein}; Éva Tardos {Éva Tardos Dblptxevatardos}
+Output Sensitive Construction of Levels and Voronoi Diagrams in R^d of Order 1 to k | Ketan Mulmuley {Ketan Mulmuley Dblpebxcbjg}
+Solving Query-Retrieval Problems by Compacting Voronoi Diagrams (Extended Abstract) | Alok Aggarwal {Alok Aggarwal Dblphfxdafa}; Mark Hansen {Mark Hansen Dblpdfxfiai}; Frank Thomson Leighton {Frank Thomson Leighton Dblplxfrankthomsonleighton}
+Quantitative Steinitz's Theorems with Applications to Multifingered Grasping | David G. Kirkpatrick {David G. Kirkpatrick Dblpbjxbcic}; Bhubaneswar Mishra {Bhubaneswar Mishra Dblpmxbhubaneswarmishra}; Chee-Keng Yap {Chee-Keng Yap Dblpyxcheekengyap}
+An Optimal Algorithm for On-line Bipartite Matching | Richard M. Karp {Richard M. Karp Dblpkxrichardmkarp}; Umesh V. Vazirani {Umesh V. Vazirani Dblpvxuvvazirani}; Vijay V. Vazirani {Vijay V. Vazirani Dblpiexfiag}
+Online Algorithms for Locating Checkpoints | Marshall W. Bern {Marshall W. Bern Dblpbxmwbern}; Daniel H. Greene {Daniel H. Greene Dblpfixghhj}; Arvind Raghunathan {Arvind Raghunathan Dblpabxggej}; Madhu Sudan {Madhu Sudan Dblpsxmadhusudan}
+Random Walks on Weighted Graphs, and Applications to On-line Algorithms (Preliminary Version) | Don Coppersmith {Don Coppersmith Dblpcgxbfj}; Peter Doyle {Peter Doyle Dblphhxgjji}; Prabhakar Raghavan {Prabhakar Raghavan Dblprxpraghavan}; Marc Snir {Marc Snir Dblpeaxdaeh}
+On the Power of Randomization in Online Algorithms (Extended Abstract) | Shai Ben-David {Shai Ben-David Dblpbfxgdbj}; Allan Borodin {Allan Borodin Dblpacxfbge}; Richard M. Karp {Richard M. Karp Dblpkxrichardmkarp}; Gábor Tardos {Gábor Tardos Dblptxgabortardos}; Avi Wigderson {Avi Wigderson Dblpwxaviwigderson}
+One-Way Functions are Necessary and Sufficient for Secure Signatures | John Rompel {John Rompel Dblpacxghig}
+Pseudo-Random Generators under Uniform Assumptions | Johan Håstad {Johan Håstad Dblpehxdbff}
+The Discrete Log is Very Discreet | A. W. Schrift {A. W. Schrift Dblpfhxgdfg}; Adi Shamir {Adi Shamir Dblpsxadishamir}
+Witness Indistinguishable and Witness Hiding Protocols | Uriel Feige {Uriel Feige Dblpfxurielfeige}; Adi Shamir {Adi Shamir Dblpsxadishamir}
+Public-key Cryptosystems Provably Secure against Chosen Ciphertext Attacks | Moni Naor {Moni Naor Dblpnxmoninaor}; Moti Yung {Moti Yung Dblpyxmotiyung}
+On the Complexity of Local Search (Extended Abstract) | Christos H. Papadimitriou {Christos H. Papadimitriou Dblppxchpapadimitriou}; Alejandro A. Schäffer {Alejandro A. Schäffer Dblpgixeihf}; Mihalis Yannakakis {Mihalis Yannakakis Dblpyxmihalisyannakakis}
+Quantifiers and Approximation (Extended Abstract) | Alessandro Panconesi {Alessandro Panconesi Dblpfdxgffi}; Desh Ranjan {Desh Ranjan Dblprxdeshranjan}
+On Polynomial Time Bounded Truth-Table Reducibility of NP Sets to Sparse Sets | Mitsunori Ogiwara {Mitsunori Ogihara Dblpoxmitsunoriogihara}; Osamu Watanabe {Osamu Watanabe Dblpwxosamuwatanabeb}
+The Undecidability of the Semi-Unification Problem (Preliminary Report) | A. J. Kfoury {A. J. Kfoury Dblpkxassafjkfoury}; Jerzy Tiuryn {Jerzy Tiuryn Dblptxjerzytiuryn}; Pawel Urzyczyn {Pawel Urzyczyn Dblpuxpawelurzyczyn}
+Decidability of the Multiplicity Equivalence of Multitape Finite Automata | Tero Harju {Tero Harju Dblphxteroharju}; Juhani Karhumäki {Juhani Karhumäki Dblpkxjuhanikarhumaki}
+Perfect Zero-Knowledge in Constant Rounds | Mihir Bellare {Mihir Bellare Dblpbxmbellare}; Silvio Micali {Silvio Micali Dblpejxfggb}; Rafail Ostrovsky {Rafail Ostrovsky Dblpoxrafailostrovsky}
+The (True) Complexity of Statistical Zero Knowledge | Mihir Bellare {Mihir Bellare Dblpbxmbellare}; Silvio Micali {Silvio Micali Dblpejxfggb}; Rafail Ostrovsky {Rafail Ostrovsky Dblpoxrafailostrovsky}
+The Round Complexity of Secure Protocols (Extended Abstract) | Donald Beaver {Donald Beaver Dblpafxceb}; Silvio Micali {Silvio Micali Dblpejxfggb}; Phillip Rogaway {Phillip Rogaway Dblprxphilliprogaway}
+Efficient Computation on Oblivious RAMs | Rafail Ostrovsky {Rafail Ostrovsky Dblpoxrafailostrovsky}
+Computing in Quotient Groups | William M. Kantor {William M. Kantor Dblphbxbhah}; Eugene M. Luks {Eugene M. Luks Dblpccxgfhf}
+On the Decidability of Sparse Univariate Polynomial Interpolation (Preliminary Version) | Allan Borodin {Allan Borodin Dblpacxfbge}; Prasoon Tiwari {Prasoon Tiwari Dblpgbxfehg}
+Searching for Primitive Roots in Finite Fields | Victor Shoup {Victor Shoup Dblpsxvshoup}
+On the Complexity of Computing a Gröbner Basis for the Radical of a Zero Dimensional Ideal | Yagati N. Lakshman {Yagati N. Lakshman Dblpdexbhgf}
+The Number Field Sieve | Arjen K. Lenstra {Arjen K. Lenstra Dblpfixbfjb}; Hendrik W. Lenstra Jr. {Hendrik W. Lenstra Jr. Dblpaaxebi}; Mark S. Manasse {Mark S. Manasse Dblpmxmarksmanasse}; John M. Pollard {John M. Pollard Dblppxjohnmpollard}

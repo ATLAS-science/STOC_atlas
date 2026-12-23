@@ -1,0 +1,674 @@
+{
+ "year": 2008,
+ "source": "https://acm-stoc.org/stoc2008/STOC_program.pdf",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynote, May 18",
+   "chairs": [
+    "Joan Feigenbaum {Joan Feigenbaum Dblpfxjoanfeigenbaum}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Rethinking internet routing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote, May 20",
+   "chairs": [
+    "Cynthia Dwork {Cynthia Dwork Dblpidxggbg}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Computing how we became human",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tutorial",
+   "chairs": [
+    "Shuchi Chawla {Shuchi Chawla Dblpcxshuchichawla}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Some topics in analysis of boolean functions",
+     "authors": [],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Session 1A",
+   "chairs": [
+    "Venkat Guruswami {Venkatesan Guruswami Dblpgxvenkatesanguruswami}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Parallel repetition in projection games and a concentration bound",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sdp gaps and ugc hardness for multiway cut, 0-extension, and metric labeling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unique games on expanding constraint graphs are easy: extended abstract",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 1B",
+   "chairs": [
+    "David Shmoys {David B. Shmoys Dblpsxdavidbshmoys}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The complexity of temporal constraint satisfaction problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An effective ergodic theorem and some applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Algorithms for subset selection in linear regression",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3A",
+   "chairs": [
+    "Xiaotie Deng {Xiaotie Deng Dblpdxxiaotiedeng}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Interdomain routing and games",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal approximation for the submodular welfare problem in the value oracle model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal mechanism design and money burning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3B",
+   "chairs": [
+    "Anupam Gupta {Anupam Gupta Dblpchxcjdb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The pattern matrix method for lower bounds on quantum communication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Classical interaction cannot replace a quantum message",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Span-program-based quantum algorithm for evaluating formulas",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4A",
+   "chairs": [
+    "Rafael Pass {Rafael Pass Dblppxrpass}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Delegating computation: interactive proofs for muggles",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Universal semantic communication I",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Infeasibility of instance compression and succinct PCPs for NP",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A (de)constructive approach to program checking",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4B",
+   "chairs": [
+    "Shuchi Chawla {Shuchi Chawla Dblpcxshuchichawla}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An o(log2 k)-approximation algorithm for the k-vertex connected spanning subgraph problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Minimum k-way cuts via deterministic greedy tree packing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Network design for vertex connectivity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A fixed-parameter algorithm for the directed feedback vertex set problem",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5A",
+   "chairs": [
+    "Cynthia Dwork {Cynthia Dwork Dblpidxggbg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Lossy trapdoor functions and their applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Trapdoors for hard lattices and new cryptographic constructions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Finding short lattice vectors within mordell's inequality",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5B",
+   "chairs": [
+    "Martin Dyer {Martin E. Dyer Dblpicxghji}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Tight rmr lower bounds for mutual exclusion and other problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Randomized k-server on hierarchical binary trees",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Randomized competitive algorithms for generalized caching",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6: Plenary Session",
+   "chairs": [
+    "David Shmoys {David B. Shmoys Dblpsxdavidbshmoys}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Optimal algorithms and inapproximability results for every CSP?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal hierarchical decompositions for congestion minimization in networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7A",
+   "chairs": [
+    "Venkat Guruswami {Venkatesan Guruswami Dblpgxvenkatesanguruswami}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "List-decoding reed-muller codes over small fields",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Decodability of group homomorphisms beyond the johnson bound",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Combinatorial construction of locally testable codes",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7B",
+   "chairs": [
+    "Xiaotie Deng {Xiaotie Deng Dblpdxxiaotiedeng}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Balanced outcomes in social exchange networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Pricing combinatorial markets for tournaments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast-converging tatonnement algorithms for one-time and ongoing market problems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8A",
+   "chairs": [
+    "Konstantin Makarychev {Konstantin Makarychev Dblpdhxbabb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A combinatorial construction of almost-ramanujan graphs using the zig-zag product",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An optimal sdp algorithm for max-cut, and equally optimal long code tests",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On hardness of learning intersection of two halfspaces",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8B",
+   "chairs": [
+    "Joan Feigenbaum {Joan Feigenbaum Dblpfxjoanfeigenbaum}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Inapproximability of pure nash equilibria",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The myth of the folk theorem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Regret minimization and the price of total anarchy",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 9A",
+   "chairs": [
+    "Ronitt Rubinfeld {Ronitt Rubinfeld Dblprxronittrubinfeld}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Testing symmetric properties of distributions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Every minor-closed property of sparse graphs is testable",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Algebraic property testing: the role of invariance",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 9B",
+   "chairs": [
+    "Rafael Pass {Rafael Pass Dblppxrpass}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Complete fairness in secure two-party computation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Games for exchanging information",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cryptography with constant computational overhead",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 10A",
+   "chairs": [
+    "Anupam Gupta {Anupam Gupta Dblpchxcjdb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The vpn conjecture is true",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Faster approximate lossy generalized flow via interior point algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On partitioning graphs via single commodity flows",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Graph and map isomorphism and all polyhedral embeddings in linear time",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 10B",
+   "chairs": [
+    "Martin Dyer {Martin E. Dyer Dblpicxghji}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fast polynomial factorization and modular composition in small characteristic",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A quadratic lower bound for the permanent and determinant problem over any characteristic != 2",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast integer multiplication using modular arithmetic",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Read-once polynomial identity testing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 11A",
+   "chairs": [
+    "Shai Ben-David {Shai Ben-David Dblpbfxgdbj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The chow parameters problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Agnostically learning decision trees",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Random projection trees and low dimensional manifolds",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 11B",
+   "chairs": [
+    "Luca Trevisan {Luca Trevisan Dblptxlucatrevisan}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Inverse conjecture for the gowers norm is false",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unconditional pseudorandom generators for low degree polynomials",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Graph sparsification by effective resistances",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 13A",
+   "chairs": [
+    "Ronitt Rubinfeld {Ronitt Rubinfeld Dblprxronittrubinfeld}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Uniform direct product theorems: simplified, optimized, and derandomized",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hardness amplification proofs require majority",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Direct product theorems for classical communication complexity via subdistribution bounds: extended abstract",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 13B",
+   "chairs": [
+    "Shuchi Chawla {Shuchi Chawla Dblpcxshuchichawla}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A learning theory approach to non-interactive database privacy",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Evolvability from learning algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On agnostic boosting and parity learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 15A",
+   "chairs": [
+    "Steve Chien {Steve Chien Dblpcxstevechien}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Robust lower bounds for communication and stream computation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sketching in adversarial environments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Communication in the presence of replication",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 15B",
+   "chairs": [
+    "Konstantin Makarychev {Konstantin Makarychev Dblpdhxbabb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A discriminative framework for clustering via similarity functions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-armed bandits in metric spaces",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Stateless distributed gradient descent for positive linear programs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 16A",
+   "chairs": [
+    "Luca Trevisan {Luca Trevisan Dblptxlucatrevisan}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Towards an optimal separation of space and length in resolution",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Elusive functions and lower bounds for arithmetic circuits",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the constant-depth complexity of k-clique",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Algebrization: a new barrier in complexity theory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hardness-randomness tradeoffs for bounded depth arithmetic circuits",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 16B",
+   "chairs": [
+    "Steve Chien {Steve Chien Dblpcxstevechien}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Optimal query complexity bounds for finding graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Additive approximation for bounded degree survivable network design",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Additive guarantees for degree bounded directed network design",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Logconcave random graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Graphs, polymorphisms and the complexity of homomorphism problems",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpfxjoanfeigenbaum": "f/JoanFeigenbaum",
+  "Dblpidxggbg": "83/6616",
+  "Dblpcxshuchichawla": "c/ShuchiChawla",
+  "Dblpgxvenkatesanguruswami": "g/VenkatesanGuruswami",
+  "Dblpsxdavidbshmoys": "s/DavidBShmoys",
+  "Dblpdxxiaotiedeng": "d/XiaotieDeng",
+  "Dblpchxcjdb": "27/2931",
+  "Dblppxrpass": "p/RPass",
+  "Dblpicxghji": "82/6798",
+  "Dblpdhxbabb": "37/1011",
+  "Dblprxronittrubinfeld": "r/RonittRubinfeld",
+  "Dblpbfxgdbj": "15/6319",
+  "Dblptxlucatrevisan": "t/LucaTrevisan",
+  "Dblpcxstevechien": "c/SteveChien"
+ }
+}

@@ -1,0 +1,653 @@
+{
+ "year": 1993,
+ "source": "https://acm-stoc.org/stoc1993/stoc93program.txt",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited talk",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Mapping the genome: some combinatorial problems arising in molecular biology",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "A, 9:20–10:30 am",
+   "chairs": [
+    "Pravin Vaidya {Pravin M. Vaidya Dblpcaxfdgc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Some complexity issues on the simply connected regions of the two-dimensional plane",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Quantum complexity theory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Thermodynamics of computation and information distance",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "B, 9:20–10:30 am",
+   "chairs": [
+    "David Peleg {David Peleg Dblppxdavidpeleg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fully polynomial Byzantine agreement in t+1 rounds",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast asynchronous Byzantine agreement with optimal resilience",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Asynchronous secure computation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "A, 11:00 am–12:10 pm",
+   "chairs": [
+    "Pravin Vaidya {Pravin M. Vaidya Dblpcaxfdgc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "k one-way heads cannot do string-matching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A theory of parameterized pattern matching: algorithms and applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multiple matching of rectangular patterns",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "B, 11:00 am–12:10 pm",
+   "chairs": [
+    "David Peleg {David Peleg Dblppxdavidpeleg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Generalized FLP impossibility result for t-resilient asynchronous computations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Wait-free k-set agreement is impossible: the topology of public knowledge",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The asynchronous computability theorem for t-resilient tasks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "A, 2:00–3:35 pm",
+   "chairs": [
+    "Michael Goodrich {Michael T. Goodrich Dblpgxmichaeltgoodrich}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Linear programming without the matrix",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Comparison-based search in the presence of errors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A robust model for finding optimal evolutionary trees",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Maximum k-chains in planar point sets: combinatorial structure and algorithms",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "B, 2:00–3:35 pm",
+   "chairs": [
+    "Anna Karlin {Anna R. Karlin Dblpkxannarkarlin}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Lower bounds for randomized mutual exclusion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Competitive distributed file allocation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Contention in shared memory algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "What can be computed locally?",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "A, 4:00–6:00 pm",
+   "chairs": [
+    "Michael Goodrich {Michael T. Goodrich Dblpgxmichaeltgoodrich}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Reinventing the wheel: an optimal data structure for connectivity queries",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Locality based graph coloring",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Separator based sparsification for dynamic planar graph algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Polynomial space polynomial delay algorithms for listing families of graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A linear time algorithm for finding tree-decompositions of small treewidth",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "B, 4:00–6:00 pm",
+   "chairs": [
+    "Andrew C.-C. Yao {Andrew Chi-Chih Yao Dblpyxandrewchichihyao}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "More deterministic simulation in logspace",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Expanders that beat the eigenvalue bound: explicit construction and applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The biased coin problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient construction of a small hitting set for combinatorial rectangles in high dimension",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Constructing small sample spaces satisfying given constraints",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "A, 9:20–10:20 am",
+   "chairs": [
+    "Richard Beigel {Richard Beigel Dblpbxrichardbeigel}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On the hardness of approximating minimization problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient probabilistically checkable proofs and applications to approximations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Probabilistically checkable debate systems and approximation algorithms for PSPACE-hard functions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "B, 9:20–10:30 am",
+   "chairs": [
+    "Avrim Blum {Avrim Blum Dblpbxavrimblum}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient learning of typical finite automata from random walks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Finiteness results for sigmoidal \"neural\" networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bounds for the computational power and learning complexity of analog neural nets",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "A, 11:00 am–12:10 pm",
+   "chairs": [
+    "Michael Paterson {Mike Paterson Dblppxmikepaterson}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Proportionate progress: a notion of fairness in resource allocation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-routing superconcentrators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Space-efficient scheduling of multithreaded computations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "B, 11:00 am–12:10 pm",
+   "chairs": [
+    "Avrim Blum {Avrim Blum Dblpbxavrimblum}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Cryptographic hardness of distribution-specific learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "How to use expert advice",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient noise-tolerant learning from statistical queries",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "A, 2:00–3:35 pm",
+   "chairs": [
+    "Chee Yap {Chee-Keng Yap Dblpyxcheekengyap}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Online load balancing and network flow",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Markov chains, computer proofs, and average-case analysis of best fit bin packing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On-line algorithms for cache sharing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Angles of planar triangular graphs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "B, 2:00–3:35 pm",
+   "chairs": [
+    "Joe Kilian {Joe Kilian Dblpicxecdi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Many birds with one stone: multi-objective approximation algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A parallel approximation algorithm for positive linear programming",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Randomness-optimal unique element isolation, with applications to perfect matching and related problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Decision trees: old and new results",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "A, 4:00–5:35 pm",
+   "chairs": [
+    "Alok Aggarwal {Alok Aggarwal Dblphfxdafa}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A deterministic algorithm for the three-dimensional diameter problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Matrix searching with the shortest path metric",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improved bounds on weak epsilon-nets for convex sets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Piecewise linear paths among convex obstacles",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "B, 4:00–6:00 pm",
+   "chairs": [
+    "Andrew C.-C. Yao {Andrew Chi-Chih Yao Dblpyxandrewchichihyao}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Depth reduction for noncommutative arithmetic circuits",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modified ranks of tensors and the size of circuits",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Characterizing non-deterministic circuit size",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Size-depth trade-offs for threshold circuits",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Simulating threshold circuits by majority circuits",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "A, 9:20–10:30 am",
+   "chairs": [
+    "Michael Paterson {Mike Paterson Dblppxmikepaterson}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Multi-scale self-simulation: a technique for reconfiguring arrays with faults",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "How much can hardware help routing?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Routing permutations on graphs via matchings",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "B, 9:20–10:30 am",
+   "chairs": [
+    "Paris Kannelakis {Paris C. Kanellakis Dblpkxparisckanellakis}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Parametric real-time reasoning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Constant time factors do matter",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Monotone monadic SNP and constraint satisfaction",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "A, 11:00 am–12:10 pm",
+   "chairs": [
+    "Sandeep Bhatt {Sandeep N. Bhatt Dblpfdxebhb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On-line load balancing with applications to machine scheduling and virtual circuit routing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Approximate load balancing on dynamic and asynchronous networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal online scheduling of parallel jobs with dependencies",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "B, 11:00 am–12:10 pm",
+   "chairs": [
+    "David Peleg {David Peleg Dblppxdavidpeleg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Time optimal self-stabilizing synchronization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast perfection-information leader-election protocol with linear immunity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cryptographic defense against traffic analysis",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "A, 2:00–3:35 pm",
+   "chairs": [
+    "F. Tom Leighton {Frank Thomson Leighton Dblplxfrankthomsonleighton}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Excluded minors, network decomposition, and multicommodity flow",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improved bounds on the max-flow min-cut ratio for multicommodity flows",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Approximate max-flow min-(multi)cut theorems and their applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A primal-dual approximation algorithm for generalized Steiner network problems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "B, 2:00–3:35 pm",
+   "chairs": [
+    "Martin Tompa {Martin Tompa Dblptxmartintompa}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Time-space trade-offs for undirected st-connectivity on a JAG",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Short random walks on graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Matchings in lattice graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deterministic coding for interactive communication",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "A, 4:00–5:15 pm",
+   "chairs": [
+    "F. Tom Leighton {Frank Thomson Leighton Dblplxfrankthomsonleighton}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An O~(n2) algorithm for minimum cuts",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Finding minimum-quotient cuts in planar graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The network inhibition problem",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "B, 4:00–5:15 pm",
+   "chairs": [
+    "Joe Kilian {Joe Kilian Dblpicxecdi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Checking approximate computations over the reals",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the generation of multivariate polynomials which are hard to factor",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Counting curves and their projections",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpcaxfdgc": "20/5362",
+  "Dblppxdavidpeleg": "p/DavidPeleg",
+  "Dblpgxmichaeltgoodrich": "g/MichaelTGoodrich",
+  "Dblpkxannarkarlin": "k/AnnaRKarlin",
+  "Dblpyxandrewchichihyao": "y/AndrewChiChihYao",
+  "Dblpbxrichardbeigel": "b/RichardBeigel",
+  "Dblpbxavrimblum": "b/AvrimBlum",
+  "Dblppxmikepaterson": "p/MikePaterson",
+  "Dblpyxcheekengyap": "y/CheeKengYap",
+  "Dblpicxecdi": "82/4238",
+  "Dblphfxdafa": "75/3050",
+  "Dblpkxparisckanellakis": "k/ParisCKanellakis",
+  "Dblpfdxebhb": "53/4171",
+  "Dblplxfrankthomsonleighton": "l/FrankThomsonLeighton",
+  "Dblptxmartintompa": "t/MartinTompa"
+ }
+}

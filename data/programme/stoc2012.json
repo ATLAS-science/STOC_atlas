@@ -1,0 +1,678 @@
+{
+ "year": 2012,
+ "source": "https://acm-stoc.org/stoc2012/program.htm",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Tutorial",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Algorithmic Trading and Computational Finance (tutorial)",
+     "authors": [
+      "Michael J. Kearns {Michael J. Kearns Dblphixgifi}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Session 1A",
+   "chairs": [
+    "Dan Spielman {Daniel A. Spielman Dblpsxdanielaspielman}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Faster approximate multicommodity flow using quadratically coupled flows",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "When the cut condition is enough: a complete characterization for multiflow problems in series-parallel networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Strongly polynomial algorithm for a class of minimum-cost flow problems with separable convex objectives",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 1B",
+   "chairs": [
+    "Oded Regev {Oded Regev Dblprxodedregev}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Quantum money from hidden subspaces",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Certifiable quantum dice: or, true random number generation secure against quantum adversaries",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Span programs for functions with constant-sized 1-certificates: extended abstract",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2",
+   "chairs": [
+    "Toniann Pitassi {Toniann Pitassi Dblppxtpitassi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The cell probe complexity of dynamic range counting",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Linear vs. semidefinite extended formulations: exponential separation and strong lower bounds",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3A",
+   "chairs": [
+    "Amin Saberi {Amin Saberi Dblpcixeabh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Polyhedral clinching auctions and the adwords polytope",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Matroid prophet inequalities",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Online matching with concave returns",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3B",
+   "chairs": [
+    "Shubanghi Saraf {Shubhangi Saraf Dblphfxhcej}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Computing a nonnegative matrix factorization - provably",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On identity testing of tensors, low-rank recovery and compressed sensing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Structure theorem and isomorphism test for graphs with excluded topological subgraphs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4A",
+   "chairs": [
+    "Toniann Pitassi {Toniann Pitassi Dblppxtpitassi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Short proofs for the determinant identities",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Time-space tradeoffs in resolution: superpolynomial lower bounds for superlinear space",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the virtue of succinct proofs: amplifying communication complexity hardness to time-space trade-offs in proof complexity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Determinism versus nondeterminism with arithmetic tests and computation: extended abstract",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4B",
+   "chairs": [
+    "Oded Regev {Oded Regev Dblprxodedregev}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Solution of the propeller conjecture in R3",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "2log1-ε n hardness for the closest vector problem with preprocessing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A new point of NP-hardness for unique games",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hypercontractivity, sum-of-squares proofs, and their applications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5A",
+   "chairs": [
+    "Madhur Tulsiani {Madhur Tulsiani Dblpgdxfaae}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "From irreducible representations to locally decodable codes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Folded codes from function field towers and improved optimal rate list decoding",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Subspace evasive sets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Edge transitive ramanujan graphs and symmetric LDPC good codes",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5B",
+   "chairs": [
+    "Sanjeev Khanna {Sanjeev Khanna Dblpkxsanjeevkhanna}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Approximation algorithms for semi-random partitioning problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A near-linear time ε-approximation algorithm for geometric bipartite matching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using petal-decompositions to build a low stretch spanning tree",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improved smoothed analysis of multiobjective optimization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6A",
+   "chairs": [
+    "Amin Saberi {Amin Saberi Dblpcixeabh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Prior-free auctions with ordered bidders",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the limits of black-box reductions in mechanism design",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Budget feasible mechanism design: from prior-free to bayesian",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An algorithmic characterization of multi-dimensional mechanisms",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6B",
+   "chairs": [
+    "Rahul Santhanam {Rahul Santhanam Dblpiexbbhj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Tight bounds on computing error-correcting codes by bounded-depth circuits with arbitrary gates",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tight bounds for monotone switching networks via fourier analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Interactive information complexity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The multiparty communication complexity of set disjointness",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7A",
+   "chairs": [
+    "Satish Rao {Satish Rao Dblprxsrao}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fast matrix rank algorithms and applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Nearly optimal sparse fourier transform",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Polynomial time algorithms for multi-type branching processesand stochastic context-free grammars",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal online buffer scheduling for block devices",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7B",
+   "chairs": [
+    "Shubhanghi Saraf {Shubhangi Saraf Dblphfxhcej}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Jacobian hits circuits: hitting-sets, lower bounds for depth-D occur-k formulas & depth-3 transcendence degree-k circuits",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Separating multilinear branching programs and formulas",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reconstruction of depth-4 multilinear circuits with top fan-in 2",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Affine projections of polynomials: extended abstract",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8A",
+   "chairs": [
+    "Suresh Venkatasubramanian {Suresh Venkatasubramanian Dblpbcxeggc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The traveling salesman problem: low-dimensionality implies a polynomial time approximation scheme",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On vertex sparsifiers with Steiner nodes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Approximation algorithms and hardness of integral concurrent flow",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8B",
+   "chairs": [
+    "Dana Ron {Dana Ron Dblpifxeiaa}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Learning poisson binomial distributions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Nearly optimal solutions for the chow parameters problem and low-weight approximation of halfspaces",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Making polynomials robust to noise",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 9A",
+   "chairs": [
+    "Rahul Santhanam {Rahul Santhanam Dblpiexbbhj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Competitive contagion in networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Finding red balloons with split contracts: robustness to individuals' selfishness",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An analysis of one-dimensional schelling segregation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 9B",
+   "chairs": [
+    "Guy Rothblum {Guy N. Rothblum Dblpaaxgcdc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Pseudorandom generators with long stretch and low locality from random local one-way functions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Characterizing pseudoentropy and simplifying pseudorandom generator constructions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design extractors, non-malleable condensers and privacy amplification",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 10",
+   "chairs": [
+    "David Williamson {David P. Williamson Dblpwxdavidpwilliamson}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Routing in undirected graphs with constant congestion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving christofides' algorithm for the s-t path TSP",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multiplying matrices faster than coppersmith-winograd",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 11A",
+   "chairs": [
+    "Rina Panigrahy {Rina Panigrahy Dblppxrinapanigrahy}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Catching the k-NAESAT threshold",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Complexity of counting CSP with complex weights",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The freezing threshold for k-colourings of a random graph",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Robust satisfiability of constraint satisfaction problems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 11B",
+   "chairs": [
+    "Dana Ron {Dana Ron Dblpifxeiaa}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Tight bounds for distributed functional monitoring",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Global computation in a poorly connected world: fast rumor spreading with no dependence on conductance",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tight time-space tradeoff for mutual exclusion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A tight RMR lower bound for randomized mutual exclusion",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 12A",
+   "chairs": [
+    "Andrew McGregor {Andrew McGregor Dblpfbxbbgj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A complementary pivot algorithm for markets under separable, piecewise-linear concave utilities",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Rational proofs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Minimax option pricing meets black-scholes in the limit",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A quantitative gibbard-satterthwaite theorem without neutrality",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 12B",
+   "chairs": [
+    "Tom Hayes {Thomas P. Hayes Dblpgcxccde}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Monotone expansion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Nearly complete graphs decomposable into large induced matchings and their applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Probabilistic existence of rigid combinatorial structures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "From query complexity to computational complexity",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 13A",
+   "chairs": [
+    "Andrew McGregor {Andrew McGregor Dblpfbxbbgj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Multi-way spectral partitioning and higher-order cheeger inequalities",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Many sparse cuts via higher eigenvalues",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Approximating the exponential, the lanczos method and an Õ(m)-time spectral algorithm for balanced separator",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Matroids and integrality gaps for hypergraphic steiner tree relaxations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Strict fibonacci heaps",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tight lower bounds for the online labeling problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fully dynamic approximate distance oracles for planar graphs via forbidden-set distance labels",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 13B",
+   "chairs": [
+    "Guy Rothblum {Guy N. Rothblum Dblpaaxgcdc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On-the-fly multiparty computation on the cloud via multikey fully homomorphic encryption",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multiparty computation secure against continual memory leakage",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Beating randomized response on incoherent matrices",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unconditional differentially private mechanisms for linear queries",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal private halfspace counting via discrepancy",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblphixgifi": "78/6858",
+  "Dblpsxdanielaspielman": "s/DanielASpielman",
+  "Dblprxodedregev": "r/OdedRegev",
+  "Dblppxtpitassi": "p/TPitassi",
+  "Dblpcixeabh": "28/4017",
+  "Dblphfxhcej": "75/7249",
+  "Dblpgdxfaae": "63/5004",
+  "Dblpkxsanjeevkhanna": "k/SanjeevKhanna",
+  "Dblpiexbbhj": "84/1179",
+  "Dblprxsrao": "r/SRao",
+  "Dblpbcxeggc": "12/4662",
+  "Dblpifxeiaa": "85/4800",
+  "Dblpaaxgcdc": "00/6232",
+  "Dblpwxdavidpwilliamson": "w/DavidPWilliamson",
+  "Dblppxrinapanigrahy": "p/RinaPanigrahy",
+  "Dblpfbxbbgj": "51/1169",
+  "Dblpgcxccde": "62/2234"
+ }
+}

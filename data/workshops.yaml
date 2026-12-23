@@ -1,0 +1,61 @@
+# All STOC meetings. n = the number of the meeting (n = year - 1968; there was one every year).
+# FCRC = part of the Federated Computing Research Conference, a joint meeting of many ACM conferences, each with a programme and a book of papers of its own.
+# Dates and places: the table of all meetings on https://acm-stoc.org/ and the records of the proceedings in dblp. web: the record of the proceedings.
+- {n: 1, year: 1969, dates: "May 5-7, 1969", place: "Marina del Rey, CA, USA", web: "https://doi.org/10.1145/800169", program: "stoc1969.txt", checked: true}
+- {n: 2, year: 1970, dates: "May 4-6, 1970", place: "Northampton, MA, USA", web: "https://doi.org/10.1145/800161", program: "stoc1970.txt", checked: true}
+- {n: 3, year: 1971, dates: "May 3-5, 1971", place: "Shaker Heights, OH, USA", web: "https://doi.org/10.1145/800157", program: "stoc1971.txt", checked: true}
+- {n: 4, year: 1972, dates: "May 1-3, 1972", place: "Denver, CO, USA", web: "https://doi.org/10.1145/800152", program: "stoc1972.txt", checked: true}
+- {n: 5, year: 1973, dates: "April 30 - May 2, 1973", place: "Austin, TX, USA", web: "https://doi.org/10.1145/800125", program: "stoc1973.txt", checked: true}
+- {n: 6, year: 1974, dates: "April 30 - May 2, 1974", place: "Seattle, WA, USA", web: "https://doi.org/10.1145/800119", program: "stoc1974.txt", checked: true}
+- {n: 7, year: 1975, dates: "May 5-7, 1975", place: "Albuquerque, NM, USA", web: "https://doi.org/10.1145/800116", program: "stoc1975.txt", checked: true}
+- {n: 8, year: 1976, dates: "May 3-5, 1976", place: "Hershey, PA, USA", web: "https://doi.org/10.1145/800113", program: "stoc1976.txt", checked: true}
+- {n: 9, year: 1977, dates: "May 2-4, 1977", place: "Boulder, CO, USA", web: "https://doi.org/10.1145/800105", program: "stoc1977.txt", checked: true}
+- {n: 10, year: 1978, dates: "May 1-3, 1978", place: "San Diego, CA, USA", web: "https://doi.org/10.1145/800133", program: "stoc1978.txt", checked: true}
+- {n: 11, year: 1979, dates: "April 30 - May 2, 1979", place: "Atlanta, GA, USA", web: "https://doi.org/10.1145/800135", program: "stoc1979.txt", checked: true}
+- {n: 12, year: 1980, dates: "April 28-30, 1980", place: "Los Angeles, CA, USA", web: "https://doi.org/10.1145/800141", program: "stoc1980.txt", checked: true}
+- {n: 13, year: 1981, dates: "May 11-13, 1981", place: "Milwaukee, WI, USA", web: "https://doi.org/10.1145/800076", program: "stoc1981.txt", checked: true}
+- {n: 14, year: 1982, dates: "May 5-7, 1982", place: "San Francisco, CA, USA", web: "https://doi.org/10.1145/800070", program: "stoc1982.txt", checked: true}
+- {n: 15, year: 1983, dates: "April 25-27, 1983", place: "Boston, MA, USA", web: "https://doi.org/10.1145/800061", program: "stoc1983.txt", checked: true}
+- {n: 16, year: 1984, dates: "April 30 - May 2, 1984", place: "Washington, DC, USA", web: "https://doi.org/10.1145/800057", program: "stoc1984.txt", checked: true}
+- {n: 17, year: 1985, dates: "May 6-8, 1985", place: "Providence, RI, USA", web: "https://doi.org/10.1145/22145", program: "stoc1985.txt", checked: true}
+- {n: 18, year: 1986, dates: "May 28-30, 1986", place: "Berkeley, CA, USA", web: "https://doi.org/10.1145/12130", program: "stoc1986.txt", checked: true}
+- {n: 19, year: 1987, dates: "May 25-27, 1987", place: "New York, NY, USA", web: "https://doi.org/10.1145/28395", program: "stoc1987.txt", checked: true}
+- {n: 20, year: 1988, dates: "May 2-4, 1988", place: "Chicago, IL, USA", web: "https://doi.org/10.1145/62212", program: "stoc1988.txt", checked: true}
+- {n: 21, year: 1989, dates: "May 14-17, 1989", place: "Seattle, WA, USA", web: "https://doi.org/10.1145/73007", program: "stoc1989.txt", checked: true}
+- {n: 22, year: 1990, dates: "May 13-17, 1990", place: "Baltimore, MD, USA", web: "https://doi.org/10.1145/100216", program: "stoc1990.txt", checked: true}
+- {n: 23, year: 1991, dates: "May 5-8, 1991", place: "New Orleans, LA, USA", web: "https://doi.org/10.1145/103418", program: "stoc1991.txt", checked: true}
+- {n: 24, year: 1992, dates: "May 4-6, 1992", place: "Victoria, BC, Canada", web: "https://doi.org/10.1145/129712", program: "stoc1992.txt", checked: true}
+- {n: 25, year: 1993, dates: "May 16-18, 1993", place: "San Diego, CA, USA", web: "https://doi.org/10.1145/167088", program: "stoc1993.txt", checked: true}   # part of FCRC
+- {n: 26, year: 1994, dates: "May 23-25, 1994", place: "Montreal, Canada", web: "https://doi.org/10.1145/195058", program: "stoc1994.txt", checked: true}
+- {n: 27, year: 1995, dates: "May 29 - June 1, 1995", place: "Las Vegas, NV, USA", web: "https://doi.org/10.1145/225058", program: "stoc1995.txt", checked: true}
+- {n: 28, year: 1996, dates: "May 22-24, 1996", place: "Philadelphia, PA, USA", web: "https://doi.org/10.1145/237814", program: "stoc1996.txt", checked: true}   # part of FCRC
+- {n: 29, year: 1997, dates: "May 4-6, 1997", place: "El Paso, TX, USA", web: "https://doi.org/10.1145/258533", program: "stoc1997.txt", checked: true}
+- {n: 30, year: 1998, dates: "May 23-26, 1998", place: "Dallas, TX, USA", web: "https://doi.org/10.1145/276698", program: "stoc1998.txt", checked: true}
+- {n: 31, year: 1999, dates: "May 1-4, 1999", place: "Atlanta, GA, USA", web: "https://doi.org/10.1145/301250", program: "stoc1999.txt", checked: true}   # part of FCRC
+- {n: 32, year: 2000, dates: "May 21-23, 2000", place: "Portland, OR, USA", web: "https://doi.org/10.1145/335305", program: "stoc2000.txt", checked: true}
+- {n: 33, year: 2001, dates: "July 6-8, 2001", place: "Heraklion, Crete, Greece", web: "https://doi.org/10.1145/380752", program: "stoc2001.txt", checked: true}   # with ICALP (one common day)
+- {n: 34, year: 2002, dates: "May 19-21, 2002", place: "Montreal, Canada", web: "https://doi.org/10.1145/509907", program: "stoc2002.txt", checked: true}   # with the conference on computational complexity (one common day)
+- {n: 35, year: 2003, dates: "June 9-11, 2003", place: "San Diego, CA, USA", web: "https://doi.org/10.1145/780542", program: "stoc2003.txt", checked: true}   # part of FCRC
+- {n: 36, year: 2004, dates: "June 13-15, 2004", place: "Chicago, IL, USA", web: "https://doi.org/10.1145/1007352", program: "stoc2004.txt", checked: true}
+- {n: 37, year: 2005, dates: "May 22-24, 2005", place: "Baltimore, MD, USA", web: "https://doi.org/10.1145/1060590", program: "stoc2005.txt", checked: true}
+- {n: 38, year: 2006, dates: "May 21-23, 2006", place: "Seattle, WA, USA", web: "https://doi.org/10.1145/1132516", program: "stoc2006.txt", checked: true}
+- {n: 39, year: 2007, dates: "June 11-13, 2007", place: "San Diego, CA, USA", web: "https://doi.org/10.1145/1250790", program: "stoc2007.txt", checked: true}   # part of FCRC
+- {n: 40, year: 2008, dates: "May 17-20, 2008", place: "Victoria, BC, Canada", web: "https://doi.org/10.1145/1374376", program: "stoc2008.txt", checked: true}
+- {n: 41, year: 2009, dates: "May 31 - June 2, 2009", place: "Bethesda, MD, USA", web: "https://doi.org/10.1145/1536414", program: "stoc2009.txt", checked: true}
+- {n: 42, year: 2010, dates: "June 5-8, 2010", place: "Cambridge, MA, USA", web: "https://doi.org/10.1145/1806689", program: "stoc2010.txt", checked: true}
+- {n: 43, year: 2011, dates: "June 6-8, 2011", place: "San Jose, CA, USA", web: "https://doi.org/10.1145/1993636", program: "stoc2011.txt", checked: true}   # part of FCRC
+- {n: 44, year: 2012, dates: "May 19-22, 2012", place: "New York, NY, USA", web: "https://doi.org/10.1145/2213977", program: "stoc2012.txt", checked: true}
+- {n: 45, year: 2013, dates: "June 1-4, 2013", place: "Palo Alto, CA, USA", web: "https://doi.org/10.1145/2488608", program: "stoc2013.txt", checked: true}
+- {n: 46, year: 2014, dates: "May 31 - June 3, 2014", place: "New York, NY, USA", web: "https://doi.org/10.1145/2591796", program: "stoc2014.txt", checked: true}
+- {n: 47, year: 2015, dates: "June 14-17, 2015", place: "Portland, OR, USA", web: "https://doi.org/10.1145/2746539", program: "stoc2015.txt", checked: true}   # part of FCRC
+- {n: 48, year: 2016, dates: "June 18-21, 2016", place: "Cambridge, MA, USA", web: "https://doi.org/10.1145/2897518", program: "stoc2016.txt", checked: true}
+- {n: 49, year: 2017, dates: "June 19-23, 2017", place: "Montreal, Canada", web: "https://doi.org/10.1145/3055399", program: "stoc2017.txt", checked: true}
+- {n: 50, year: 2018, dates: "June 25-29, 2018", place: "Los Angeles, CA, USA", web: "https://doi.org/10.1145/3188745", program: "stoc2018.txt", checked: true}
+- {n: 51, year: 2019, dates: "June 23-26, 2019", place: "Phoenix, AZ, USA", web: "https://doi.org/10.1145/3313276", program: "stoc2019.txt", checked: true}   # part of FCRC
+- {n: 52, year: 2020, dates: "June 22-26, 2020", place: "online (planned in Chicago)", web: "https://doi.org/10.1145/3357713", program: "stoc2020.txt", checked: true}
+- {n: 53, year: 2021, dates: "June 21-25, 2021", place: "online (planned in Rome)", web: "https://doi.org/10.1145/3406325", program: "stoc2021.txt", checked: true}
+- {n: 54, year: 2022, dates: "June 20-24, 2022", place: "Rome, Italy", web: "https://doi.org/10.1145/3519935", program: "stoc2022.txt", checked: true}
+- {n: 55, year: 2023, dates: "June 20-23, 2023", place: "Orlando, FL, USA", web: "https://doi.org/10.1145/3564246", program: "stoc2023.txt", checked: true}   # part of FCRC
+- {n: 56, year: 2024, dates: "June 24-28, 2024", place: "Vancouver, Canada", web: "https://doi.org/10.1145/3618260", program: "stoc2024.txt", checked: true}
+- {n: 57, year: 2025, dates: "June 23-27, 2025", place: "Prague, Czech Republic", web: "https://doi.org/10.1145/3717823", program: "stoc2025.txt", checked: true}
+- {n: 58, year: 2026, dates: "June 22-27, 2026", place: "Salt Lake City, UT, USA", web: "https://doi.org/10.1145/3798129", program: "stoc2026.txt", checked: true}

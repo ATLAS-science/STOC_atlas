@@ -1,0 +1,27 @@
+# Settings of this atlas. The tools and the web page are the same in every conference atlas;
+# only this file and the data differ. See CONFERENCE-ATLAS.md for the shared format.
+id: stoc                      # short id, lower case; ids of papers start with it ("stoc2025:004")
+short: "STOC"
+name: ACM Symposium on Theory of Computing
+edition_word: symposium       # "workshop" or "symposium" or "conference"
+repo: https://github.com/ATLAS-science/STOC_atlas
+site: https://atlas-science.github.io/STOC_atlas/
+intro: >-
+  Every circle is a person who took part in STOC, the ACM symposium on the theory of computing.
+  Its question is simple: which tasks can a computer solve quickly, and which can it not?
+  For example, it is easy to check a filled-in Sudoku, but it seems much harder to fill in an empty one. Nobody has yet
+  proved that it must be harder: this is the famous question "P or NP". It was put at STOC in 1971,
+  in the paper of Stephen Cook. STOC meets every year since 1969 and, together with FOCS, is the main meeting of this science.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  Circles that touch nothing are people who wrote alone at STOC, or who chaired a session or gave a talk there.
+  The papers and their authors come from dblp, the computer science bibliography, which gives every
+  author an id of their own, so two people with the same name stay two circles.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the sessions and session chairs of 1969-1991, 1996 and 2003 (the old programmes are kept
+  only as pictures), the session chairs of 2019 and the sessions of the second half of that programme.
+talks_note: >-
+  Keynotes, invited talks, prize lectures, tutorials, panels and session chairs are shown with a label and counted apart
+  from the papers; choose what to see in the list “Show”.

@@ -1,0 +1,393 @@
+{
+ "year": 2019,
+ "source": "https://acm-stoc.org/stoc2019/toc.html",
+ "read": "2026-12-23",
+ "note": "The sessions are those of the table of contents, which is readable only up to \"Algorithmic Statistics\"; the chairs are not given there.",
+ "sessions": [
+  {
+   "title": "Award Papers and More",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Log-concave polynomials II: high-dimensional walks and an FPRAS for counting bases of a matroid",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Oracle separation of BQP and PH",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The reachability problem for Petri nets is not elementary",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bootstrapping results for threshold circuits \"just beyond\" known lower bounds",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The log-approximate-rank conjecture is false",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A strongly polynomial algorithm for linear exchange markets",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Discrete Optimization",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An optimal approximation for submodular maximization under a matroid constraint in the adaptive complexity model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallelizing greedy for submodular set function maximization in matroids and beyond",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Submodular maximization with matroid and packing constraints in parallel",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unconstrained submodular maximization with constant adaptive complexity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic set cover: improved algorithms and lower bounds",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Approximation algorithms for minimum norm and ordered optimization problems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Planar Graphs Algorithms",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Almost optimal distance oracles for planar graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Planar diameter via metric compression",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Polylogarithmic approximation for Euler genus on bounded degree graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Planar graphs of bounded degree have bounded queue number",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Quantum Computing I",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The parallel repetition of non-signaling games: counterexamples and dichotomy",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Quantum singular value transformation and beyond: exponential improvements for quantum matrix arithmetics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Quantum weak coin flipping",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A quantum-inspired classical algorithm for recommendation systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Graph Algorithms I",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The number of minimum k-cuts: improving the Karger-Stein bound",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Breaking quadratic time for small vertex connectivity and an approximation scheme",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "O(log2 k / log log k)-approximation algorithm for directed Steiner tree: a tight quasi-polynomial-time algorithm",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Streaming",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Polynomial pass lower bounds for graph streaming algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An optimal space lower bound for approximating MAX-CUT",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Stronger l2/l2 compressed sensing; without iterating",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Privacy",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Private selection from private candidates",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The structure of optimal private tests for simple hypotheses",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Gentle measurement of quantum states and differential privacy",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Graph Algorithms II Distributed/Dynamic",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Distributed exact weighted all-pairs shortest paths in near-linear time",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distributed edge connectivity in sublinear time",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards the locality of Vizing's theorem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Decremental strongly-connected components and single-source reachability in near-linear time",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic low-stretch trees via dynamic low-diameter decompositions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A new algorithm for decremental single-source shortest paths with applications to vertex-capacitated flow and cut problems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Complexity Theory I Circuits",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Near-optimal lower bounds on the threshold degree and sign-rank of AC0",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reconstruction of non-degenerate homogeneous depth three circuits",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Separating monotone VP and VNP",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the approximation resistance of balanced linear threshold functions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A fixed-depth size-hierarchy theorem for AC0[⊕] via the coin problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DNF sparsification beyond sunflowers",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Quantum Computation II",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Quantum Lovász local lemma: Shearer's bound is tight",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Quantum proof systems for iterated exponential time, and beyond",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Good approximate quantum LDPC codes from spacetime circuit Hamiltonians",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hamiltonian simulation with nearly optimal dependence on spectral norm",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Quantum state certification",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exponential separation between shallow quantum circuits and unbounded fan-in shallow classical circuits",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Property Testing",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Testing graphs in vertex-distribution-free models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Testing graphs against an unknown distribution",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Testing unateness nearly optimally",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Random walks and forbidden minors II: a poly(d ε-1)-query tester for minor-closed properties of bounded degree graphs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Constraint Satisfaction",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Bridging between 0/1 and linear programming via random walks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Faster k-SAT algorithms using biased-PPSZ",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CSPs with global modular constraints: algorithms and hardness via polynomial representations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Algebraic approach to promise constraint satisfaction",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Pseudorandomness / Algorithmic Game Theory",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fooling polytopes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Pseudorandom generators for width-3 branching programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The complexity of splitting necklaces and bisecting ham sandwiches",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The communication complexity of local search",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "EC Joint Session (truncated)",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Settling the sample complexity of single-parameter revenue maximization",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {}
+}
