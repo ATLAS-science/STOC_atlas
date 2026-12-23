@@ -1,0 +1,33 @@
+# STOC 1973
+# source: https://dblp.org/db/conf/stoc/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Word Problems Requiring Exponential Time: Preliminary Report | Larry J. Stockmeyer {Larry J. Stockmeyer Dblpeaxiaf}; Albert R. Meyer {Albert R. Meyer Dblpmxarmeyer}
+On the Time and Tape Complexity of Languages I | Harry B. Hunt III {Harry B. Hunt III Dblphxharrybhuntiii}
+Jump PDA's, Deterministic Context-Free Languages Principal AFDLs and Polynomial Time Recognition-Extended Abstract | Sheila A. Greibach {Sheila A. Greibach Dblpgxsheilaagreibach}
+An Observation on Time-Storage Trade Off | Stephen A. Cook {Stephen A. Cook Dblpcxstephenacook}
+Elementary Bounds for Presburger Arithmetic | Derek C. Oppen {Derek C. Oppen Dblpdgxcgbc}
+Approximation Algorithms for Combinatorial Problems | David S. Johnson {David S. Johnson Dblpjxdavidsjohnson}
+Toward Mechanical Verification of Properties of Roundoff Error Propagation | Webb Miller {Webb Miller Dblpmxwebbmiller}
+An Unusual Application of Program-Proving | Mitchell Wand {Mitchell Wand Dblpwxmitchellwand}
+Fast On-Line Integer Multiplication | Michael J. Fischer {Michael J. Fischer Dblpfxmichaeljfischer}; Larry J. Stockmeyer {Larry J. Stockmeyer Dblpeaxiaf}
+Duality Applied to the Complexity of Matrix Multiplications and other Bilinear Forms | John E. Hopcroft {John E. Hopcroft Dblphxjohnehopcroft}; Jean E. Musinski {Jean E. Musinski Dblpdaxbcai}
+On the Optimal Evaluation of a Set of Bilinear Forms | Roger W. Brockett {Roger W. Brockett Dblpehxddia}; David P. Dobkin {David P. Dobkin Dblpdxdavidpdobkin}
+Testing Flow Graph Reducibility | Robert Endre Tarjan {Robert Endre Tarjan Dblptxrobertendretarjan}
+Type Two Computational Complexity | Robert L. Constable {Robert L. Constable Dblpcxrobertlconstable}
+Polynomial Time Reducibility | Richard E. Ladner {Richard E. Ladner Dblplxreladner}
+Sets that Don't Help | Nancy A. Lynch {Nancy A. Lynch Dblplxnancyalynch}; Albert R. Meyer {Albert R. Meyer Dblpmxarmeyer}; Michael J. Fischer {Michael J. Fischer Dblpfxmichaeljfischer}
+Analysis of Algorithms, a Case Study: Determinants of Polynomials | W. Morven Gentleman {W. Morven Gentleman Dblpijxeife}; Stephen C. Johnson {Stephen C. Johnson Dblpgixdfcd}
+Fast Computation of GCDs | Robert T. Moenck {Robert T. Moenck Dblpejxffha}
+The Computational Complexity of Algebraic Numbers | H. T. Kung {H. T. Kung Dblpkxhtkung}
+Attributed Translations | Philip M. Lewis II {Philip M. Lewis II Dblplxphilipmlewis}; Daniel J. Rosenkrantz {Daniel J. Rosenkrantz Dblpiaxgbaf}; Richard Edwin Stearns {Richard Edwin Stearns Dblpsxrichardedwinstearns}
+The Lane Tracing Algorithm for Constructing LR(k) Parsers | David Pager {David Pager Dblpdixgdid}
+Complete Register Allocation Problems | Ravi Sethi {Ravi Sethi Dblpdexdacg}
+Context-Free Error Analysis by Evaluation of Algebraic Power Series | Ray Teitelbaum {Ray Teitelbaum Dblpbgxdgia}
+Tree Transductions and Families of Tree Languges | Brenda S. Baker {Brenda S. Baker Dblpebxgahg}
+Neighborhood Search Algorithms for Finding Optimal Traveling Salesman Tours Must Be Inefficient | Peter Weiner {Peter Weiner Dblpeixgiga}; Sam L. Savage {Sam L. Savage Dblpicxjcg}; A. Bagchi {A. Bagchi Dblpefxcbbh}
+From Algebras to Programming Languages | Eric G. Wagner {Eric G. Wagner Dblpbaxgbge}
+Correct and Optimal Implementations of Recursion in a Simple Programming Language | Jean Vuillemin {Jean Vuillemin Dblpghxddf}
+Analysis of Structured Programs | S. Rao Kosaraju {S. Rao Kosaraju Dblpkxsraokosaraju}
+On Finding Lowest Common Ancestors in Trees | Alfred V. Aho {Alfred V. Aho Dblpaxavaho}; John E. Hopcroft {John E. Hopcroft Dblphxjohnehopcroft}; Jeffrey D. Ullman {Jeffrey D. Ullman Dblpuxjeffreydullman}
+Classes of Semigroups and Classes of Sets | Samuel Eilenberg {Samuel Eilenberg Dblpcixfeih}
+Computing Permutations with Double-Ended Queues, Parallel Stacks and Parallel Queues | Vaughan R. Pratt {Vaughan R. Pratt Dblppxvrpratt}

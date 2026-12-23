@@ -1,0 +1,34 @@
+# STOC 1969
+# source: https://dblp.org/db/conf/stoc/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Context-Sensitive Immediate Constituent Analysis-Context-Free Languages Revisited | P. Stanley Peters Jr. {P. Stanley Peters Jr. Dblpgixdgjg}; Robert W. Ritchie {Robert W. Ritchie Dblpahxcffg}
+Abstract Families of Processors | Gene F. Rose {Gene F. Rose Dblpejxgcid}
+Quasi-Realtime Languages-Extended Abstract | Ronald V. Book {Ronald V. Book Dblpfixccgb}; Sheila A. Greibach {Sheila A. Greibach Dblpgxsheilaagreibach}
+The Inherent Ambiguity Partial Algorithm Problem for Context Free Languages | Joseph S. Ullian {Joseph S. Ullian Dblphhxbgje}
+Abstract Families of Deterministic Languages | W. J. Chandler {W. J. Chandler Dblpaixbgdf}
+Intercalation Theorems for Stack Languages | William F. Ogden {William F. Ogden Dblpoxwilliamfogden}
+On Effective Procedures for Speeding Up Algorithms | Manuel Blum {Manuel Blum Dblpbxmanuelblum}
+On Classes of Computable Functions | Sanat K. Basu {Sanat K. Basu Dblpeixehfg}
+On Minimal-Program Complexity Measures | Donald W. Loveland {Donald W. Loveland Dblpcdxbhgh}
+Complexity Classes of Recursive Functions and the Existence of Complexity Gaps | Allan Borodin {Allan Borodin Dblpacxfbge}
+Classes of Computable Functions Defined by Bounds on Computation: Preliminary Report | Edward M. McCreight {Edward M. McCreight Dblpfixcbhi}; Albert R. Meyer {Albert R. Meyer Dblpmxarmeyer}
+Speed-Ups by Changing the Order in Which Sets are Enumerated (Preliminary Version) | Paul R. Young {Paul R. Young Dblpdjxjaj}
+Translations on a Context Free Grammar | Alfred V. Aho {Alfred V. Aho Dblpaxavaho}; Jeffrey D. Ullman {Jeffrey D. Ullman Dblpuxjeffreydullman}
+Free Groups and Regular Expressions | Peter Johansen {Peter Johansen Dblpafxbjda}
+Transformations and Translations from the Point of View of Generalized Finite Automata Theory | James W. Thatcher {James W. Thatcher Dblphhxeiha}
+Context-Free Grammars on Trees | William C. Rounds {William C. Rounds Dblprxwcrounds}
+Computability over Arbitrary Fields | Gabor T. Herman {Gabor T. Herman Dblphxgabortherman}; Stephen D. Isard {Stephen D. Isard Dblphbxbbdh}
+Languages in General Algebras | C. D. Shepard {C. D. Shepard Dblpiixbgie}
+Properties of Deterministic Top Down Grammars | Daniel J. Rosenkrantz {Daniel J. Rosenkrantz Dblpiaxgbaf}; Richard Edwin Stearns {Richard Edwin Stearns Dblpsxrichardedwinstearns}
+Some Properties of Precedence Languages | Michael J. Fischer {Michael J. Fischer Dblpfxmichaeljfischer}
+Efficient LR(1) Processor Construction | A. J. Korenjak {A. J. Korenjak Dblpchxfcdb}
+Formalization of Properties of Recursively Defined Functions | Zohar Manna {Zohar Manna Dblpmxzoharmanna}; Amir Pnueli {Amir Pnueli Dblppxamirpnueli}
+Formal Models for Some Features of Programming Languages | H. Paul Zeiger {H. Paul Zeiger Dblpbcxcjha}
+Towards a Theory of Semantics and Compilers for Programming Languages | Edward K. Blum {Edward K. Blum Dblpbxedwardkblum}
+Variations on Pushdown Machines (Detailed Abstract) | Stephen A. Cook {Stephen A. Cook Dblpcxstephenacook}
+Pushdown Store Machines and Real-Time Computation | Stephen N. Cole {Stephen N. Cole Dblpgbxghhc}
+Deterministic Simulation of Non-Deterministic Turing Machines (Detailed Abstract) | Walter J. Savitch {Walter J. Savitch Dblpsxwalterjsavitch}
+The Logical Complexity of Geometric Properties in the Plane | Louis Hodes {Louis Hodes Dblpacxdjfe}
+On the Problem of Computational Time and Complexity of Arithmetic Functions | Algirdas Avizienis {Algirdas Avizienis Dblphexfjbd}
+A Unifying Framework for the Theory of Iterative Arrays of Machines | Serafino Amoroso {Serafino Amoroso Dblpbexfgi}; Edward Lieblein {Edward Lieblein Dblpbdxfgah}; Hisao Yamada {Hisao Yamada Dblpbaxdgfb}
+On the Computation Time of Certain Classes of Boolean Functions | Philip M. Spira {Philip M. Spira Dblpadxcbdj}

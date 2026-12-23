@@ -1,0 +1,32 @@
+# STOC 1972
+# source: https://dblp.org/db/conf/stoc/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Subrecursive Program Schemata I & II: I. Undecidable Equivalence Problems; II. Decidable Equivalence Problems | Robert L. Constable {Robert L. Constable Dblpcxrobertlconstable}; Steven S. Muchnick {Steven S. Muchnick Dblpacxgdhj}
+Characterization of Flowchartable Recursions (Short Version) | S. A. Walker {S. A. Walker Dblpgfxgdbh}; H. Raymond Strong {H. Raymond Strong Dblpaixfigd}
+Recursion Schemes with Lists | James H. Morris Jr. {James H. Morris Jr. Dblpjexcia}
+Flowchart Schemata with Counters | David A. Plaisted {David A. Plaisted Dblppxdaplaisted}
+Program Schemas with Equality | Ashok K. Chandra {Ashok K. Chandra Dblpfgxecgh}; Zohar Manna {Zohar Manna Dblpmxzoharmanna}
+On the Equivalence of Schemes | Stephen J. Garland {Stephen J. Garland Dblpgxstephenjgarland}; David C. Luckham {David C. Luckham Dblpjcxdhgd}
+Time-Bounded Random Access Machines | Stephen A. Cook {Stephen A. Cook Dblpcxstephenacook}; Robert A. Reckhow {Robert A. Reckhow Dblpchxcdbb}
+Predecessor Machines and Regressing Functions | John C. Warkentin {John C. Warkentin Dblphfxdbij}; Patrick C. Fischer {Patrick C. Fischer Dblpjcxbgga}
+Polynomial Evaluation via the Division Algorithm: The Fast Fourier Transform Revisited | Charles M. Fiduccia {Charles M. Fiduccia Dblpbaxficj}
+On the Additions Necessary to Compute Certain Functions | David G. Kirkpatrick {David G. Kirkpatrick Dblpbjxbcic}
+A Bound on the Multiplication Efficiency of Iteration | H. T. Kung {H. T. Kung Dblpkxhtkung}
+Algorithms for Rational Function Arithmetic Operations | Ellis Horowitz {Ellis Horowitz Dblphxellishorowitz}
+Linear Time Bounds for Median Computations | Manuel Blum {Manuel Blum Dblpbxmanuelblum}; Robert W. Floyd {Robert W. Floyd Dblpfxrobertffloyd}; Vaughan R. Pratt {Vaughan R. Pratt Dblppxvrpratt}; Ronald L. Rivest {Ronald L. Rivest Dblprxronaldlrivest}; Robert Endre Tarjan {Robert Endre Tarjan Dblptxrobertendretarjan}
+Rapid Identification of Repeated Patterns in Strings, Trees and Arrays | Richard M. Karp {Richard M. Karp Dblpkxrichardmkarp}; Raymond E. Miller {Raymond E. Miller Dblpmxraymondemiller}; Arnold L. Rosenberg {Arnold L. Rosenberg Dblprxarnoldlrosenberg}
+Binary Search Trees of Bounded Balance | Jürg Nievergelt {Jürg Nievergelt Dblpnxjurgnievergelt}; Edward M. Reingold {Edward M. Reingold Dblprxemreingold}
+Worst-Case Analysis of Memory Allocation Algorithms | M. R. Garey {M. R. Garey Dblpgxmrgarey}; Ronald L. Graham {Ronald L. Graham Dblpgxrlgraham}; Jeffrey D. Ullman {Jeffrey D. Ullman Dblpuxjeffreydullman}
+Maze Recognizing Automata (Extended Abstract) | Walter J. Savitch {Walter J. Savitch Dblpsxwalterjsavitch}
+Turing Machines and the Spectra of First-Order Formulas with Equality | Neil D. Jones {Neil D. Jones Dblpjxneildjones}; Alan L. Selman {Alan L. Selman Dblpsxalanlselman}
+The Process Complexity and Effective Random Tests | Claus-Peter Schnorr {Claus-Peter Schnorr Dblpsxclauspeterschnorr}
+The Computation of Finite Functions | D. M. Symes {D. M. Symes Dblpigxdhdf}
+Program Size and Economy of Descriptions: Preliminary Report | Albert R. Meyer {Albert R. Meyer Dblpmxarmeyer}; A. Bagchi {A. Bagchi Dblpefxcbbh}
+A Hierarchy for Nondeterministic Time Complexity | Stephen A. Cook {Stephen A. Cook Dblpcxstephenacook}
+A Patent Problem for Abstract Programming Languages: Machine-Independent Computations | Richard G. Hamlet {Richard G. Hamlet Dblphxrichardghamlet}
+Compositions of n Tree Transducers | William F. Ogden {William F. Ogden Dblpoxwilliamfogden}; William C. Rounds {William C. Rounds Dblprxwcrounds}
+Uniformly Erasable AFL | Sheila Carlyle-Greibach {Sheila A. Greibach Dblpgxsheilaagreibach}; Seymour Ginsburg {Seymour Ginsburg Dblpgxseymourginsburg}; Jonathan Goldstine {Jonathan Goldstine Dblpdexgfif}
+Developmental Systems and Languages | Aristid Lindenmayer {Aristid Lindenmayer Dblpbdxeaej}; Grzegorz Rozenberg {Grzegorz Rozenberg Dblprxgrzegorzrozenberg}
+Validating Register Allocations for Straight Line Programs | Ravi Sethi {Ravi Sethi Dblpdexdacg}
+Flow Graph Reducibility | Matthew S. Hecht {Matthew S. Hecht Dblpabxgfbg}; Jeffrey D. Ullman {Jeffrey D. Ullman Dblpuxjeffreydullman}
+A Technique for Speeding Up LR(k) Parsers | Alfred V. Aho {Alfred V. Aho Dblpaxavaho}; Jeffrey D. Ullman {Jeffrey D. Ullman Dblpuxjeffreydullman}

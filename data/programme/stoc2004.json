@@ -1,0 +1,616 @@
+{
+ "year": 2004,
+ "source": "https://acm-stoc.org/stoc2004/program.pdf",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited talk, June 13",
+   "chairs": [
+    "D. Sivakumar {D. Sivakumar Dblphhxfhegyb}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Quantum algorithms a decade after shor",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Invited talk, June 14",
+   "chairs": [
+    "László Babai {László Babai Dblpbxlaszlobabai}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Network games",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Invited talk, June 15",
+   "chairs": [
+    "László Babai {László Babai Dblpbxlaszlobabai}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Depth through breadth, or why should we attend talks in other areas?",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Best Student Papers",
+   "chairs": [
+    "Alexander Russell {Alexander Russell Dblprxalexanderrussell}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Spectral partitioning, eigenvalue bounds, and circle packings for graphs of bounded genus",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lower bounds for local search by quantum arguments",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 1A",
+   "chairs": [
+    "Oded Regev {Oded Regev Dblprxodedregev}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Robust pcps of proximity, shorter pcps and applications to coding",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A new PCP outer verifier with applications to homogeneous linear equations and max-bisection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Asymmetric k-center is log* n-hard to approximate",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "New hardness results for congestion minimization and machine scheduling",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 1B",
+   "chairs": [
+    "Sandy Irani {Sandy Irani Dblpixsandyirani}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On the performance of greedy algorithms in packet buffering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive routing with end-to-end feedback: distributed learning and geometric approaches",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Know thy neighbor's neighbor: the power of lookahead in randomized P2P networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The zero-one principle for switching networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2A",
+   "chairs": [
+    "Adam Klivans {Adam R. Klivans Dblpkxadamrklivans}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Approximating the cut-norm via Grothendieck's inequality",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Nearly-linear time algorithms for graph partitioning, graph sparsification, and solving linear systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2B",
+   "chairs": [
+    "Tal Malkin {Tal Malkin Dblpmxtalmalkin}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Dictionary matching and indexing with errors and don't cares",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sorting and searching in the presence of memory faults (without redundancy)",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4A",
+   "chairs": [
+    "Andris Ambainis {Andris Ambainis Dblphaxfeib}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Graph entropy and quantum sorting problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multilinear formulas and skepticism of quantum computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exponential separation of quantum and classical one-way communication complexity",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4B",
+   "chairs": [
+    "Robert Krauthgamer {Robert Krauthgamer Dblpkxrobertkrauthgamer}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Approximation algorithm for k-node connected subgraphs via critical graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Solving fractional packing problems in Oast(1/?) iterations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The all-or-nothing multicommodity flow problem",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5A",
+   "chairs": [
+    "Moses Charikar {Moses Charikar Dblpcxmosescharikar}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Approximation algorithms for deadline-TSP and vehicle routing with time-windows",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Estimating the weight of metric minimum spanning trees in sublinear-time",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A fully dynamic reachability algorithm for directed graphs with an almost linear update time",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5B",
+   "chairs": [
+    "D. Sivakumar {D. Sivakumar Dblphhxfhegyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Using nondeterminism to amplify hardness",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Visibly pushdown languages",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Linear FPT reductions and computational lower bounds",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6: Best Paper session, 5:00-5:40 PM (Continental Ballroom A-B)",
+   "chairs": [
+    "Eva Tardos {Éva Tardos Dblptxevatardos}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Expander flows, geometric embeddings and graph partitioning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7A",
+   "chairs": [
+    "Boaz Barak {Boaz Barak Dblpbxbbarak}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Bounded-concurrent secure multi-party computation with a dishonest majority",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "New notions of security: achieving universal composability without trusted setup",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Completeness in two-party secure computation: a computational view",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Batch codes and their applications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7B",
+   "chairs": [
+    "Robert Krauthgamer {Robert Krauthgamer Dblpkxrobertkrauthgamer}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Low distortion maps between point sets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bypassing the embedding: algorithms for low dimensional metrics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On coresets for k-means and k-median clustering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Isotopic implicit surface meshing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8A",
+   "chairs": [
+    "Eric Vigoda {Eric Vigoda Dblpadxegdd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Hit-and-run from a corner",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A simple polynomial-time rescaling algorithm for solving linear programs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8B",
+   "chairs": [
+    "Tal Malkin {Tal Malkin Dblpmxtalmalkin}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Collective asynchronous reading with polylogarithmic worst-case overhead",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unconditional lower bounds on the time-approximation tradeoffs for the distributed minimum spanning tree problem",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 10A",
+   "chairs": [
+    "Moses Charikar {Moses Charikar Dblpcxmosescharikar}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Typical properties of winners and losers in discrete optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Primal-dual algorithms for deterministic inventory problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-processor scheduling to minimize flow time with epsilon resource augmentation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 10B",
+   "chairs": [
+    "Irit Dinur {Irit Dinur Dblpbixdijb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Algorithms for dynamic geometric problems over data streams",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sublinear algorithms for testing monotone and unimodal distributions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The difficulty of testing for isomorphism against a graph that is given in advance",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 11A",
+   "chairs": [
+    "Sandy Irani {Sandy Irani Dblpixsandyirani}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An approximate König's theorem for edge-coloring weighted bipartite graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Finding paths and cycles of superpolylogarithmic length",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Boosted sampling: approximation algorithms for stochastic optimization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 11B",
+   "chairs": [
+    "Chris Umans {Christopher Umans Dblpuxchristopherumans}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Derandomizing homomorphism testing in general groups",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Better extractors for better codes?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A new family of Cayley expanders (?)",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 14A",
+   "chairs": [
+    "Satyanarayana V. Lokam {Satyanarayana V. Lokam Dblpfcxfjhc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Counting complexity classes for numeric computations II: algebraic and semialgebraic sets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A conjecture about polynomial time computable lattice-lattice functions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Quantum and classical query complexities of local search are polynomially related",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The quantum adiabatic optimization algorithm and local minima",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 14B",
+   "chairs": [
+    "Eva Tardos {Éva Tardos Dblptxevatardos}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Auction algorithms for market equilibrium",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The spending constraint model for market equilibrium: algorithmic, existence and uniqueness results",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "(Almost) tight bounds and existence theorems for confluent flows",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Approximate max-integral-flow/min-multicut theorems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 15A",
+   "chairs": [
+    "Vladlen Koltun {Vladlen Koltun Dblpggxfefi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Lower bounds for dynamic connectivity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lower bounds for linear degeneracy testing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 15B",
+   "chairs": [
+    "Alex Russell {Alexander Russell Dblprxalexanderrussell}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A decentralized algorithm for spectral analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using mixture models for collaborative filtering",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 17A",
+   "chairs": [
+    "Eric Vigoda {Eric Vigoda Dblpadxegdd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Sharp thresholds For monotone properties in random geometric graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The two possible values of the chromatic number of a random graph",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On sums of independent random variables with unbounded variance, and estimating the average degree in a graph",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 17B",
+   "chairs": [
+    "Eva Tardos {Éva Tardos Dblptxevatardos}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The complexity of pure Nash equilibria",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Computing Nash equilibria for scheduling on restricted parallel links",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Rational secret sharing and multiparty computation: extended abstract",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 18: Best Paper session, 3:15-3:55 PM (Continental Ballroom A-B)",
+   "chairs": [
+    "Boaz Barak {Boaz Barak Dblpbxbbarak}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Multi-linear formulas for permanent and determinant are of super-polynomial size",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblphhxfhegyb": "77/5746-1",
+  "Dblpbxlaszlobabai": "b/LaszloBabai",
+  "Dblprxalexanderrussell": "r/AlexanderRussell",
+  "Dblprxodedregev": "r/OdedRegev",
+  "Dblpixsandyirani": "i/SandyIrani",
+  "Dblpkxadamrklivans": "k/AdamRKlivans",
+  "Dblpmxtalmalkin": "m/TalMalkin",
+  "Dblphaxfeib": "70/5481",
+  "Dblpkxrobertkrauthgamer": "k/RobertKrauthgamer",
+  "Dblpcxmosescharikar": "c/MosesCharikar",
+  "Dblptxevatardos": "t/EvaTardos",
+  "Dblpbxbbarak": "b/BBarak",
+  "Dblpadxegdd": "03/4633",
+  "Dblpbixdijb": "18/3891",
+  "Dblpuxchristopherumans": "u/ChristopherUmans",
+  "Dblpfcxfjhc": "52/5972",
+  "Dblpggxfefi": "66/5458"
+ }
+}

@@ -1,0 +1,132 @@
+# STOC 2019
+# source: https://dblp.org/db/conf/stoc/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# programme: https://acm-stoc.org/stoc2019/toc.html (read 2026-12-23)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 60 papers of the proceedings placed in their sessions, 0 talks only in the programme, 53 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   The sessions are those of the table of contents, which is readable only up to "Algorithmic Statistics"; the chairs are not given there.
+Tight approximation ratio of anonymous pricing | Yaonan Jin {Yaonan Jin Dblpcbixfeda}; Pinyan Lu {Pinyan Lu Dblpadxebbc}; Qi Qi {Qi Qi Dblpiaxgeagyd}; Zhihao Gavin Tang {Zhihao Gavin Tang Dblpbgexbhhb}; Tao Xiao {Tao Xiao Dblpejxgeeb}
+Optimal (and benchmark-optimal) competition complexity for additive buyers over independent items | Hedyeh Beyhaghi {Hedyeh Beyhaghi Dblpbcfxebgc}; S. Matthew Weinberg {S. Matthew Weinberg Dblpfcxcehe}
+Near-linear time insertion-deletion codes and (1+ε)-approximating edit distance via indexing | Bernhard Haeupler {Bernhard Haeupler Dblpdjxbaed}; Aviad Rubinstein {Aviad Rubinstein Dblpbbxbadai}; Amirbehshad Shahrasbi {Amirbehshad Shahrasbi Dblpbdjxahif}
+1+ε approximation of tree edit distance in quadratic time | Mahdi Boroujeni {Mahdi Boroujeni Dblpbbixhcdd}; Mohammad Ghodsi {Mohammad Ghodsi Dblpgxmohammadghodsi}; MohammadTaghi Hajiaghayi {MohammadTaghi Hajiaghayi Dblpddexeeii}; Saeed Seddighin {Saeed Seddighin Dblpbeexcjej}
+Optimal sequence length requirements for phylogenetic tree reconstruction with indels | Arun Ganesh {Arun Ganesh Dblpcabxehdc}; Qiuyi (Richard) Zhang {Qiuyi (Richard) Zhang Dblpccexabdj}
+Computing quartet distance is equivalent to counting 4-cycles | Bartlomiej Dudek {Bartlomiej Dudek Dblpbjfxfhbb}; Pawel Gawrychowski {Pawel Gawrychowski Dblpejxdaii}
+Local decodability of the Burrows-Wheeler transform | Sandip Sinha {Sandip Sinha Dblpccfxeiee}; Omri Weinstein {Omri Weinstein Dblpifxjaga}
+String synchronizing sets: sublinear-time BWT construction and optimal LCE data structure | Dominik Kempa {Dominik Kempa Dblpfexbbchj}; Tomasz Kociumaka {Tomasz Kociumaka Dblpdixjijc}
+Approximation algorithms for distributionally-robust stochastic optimization with black-box distributions | André Linhares {André Linhares Dblpbdhxdcfc}; Chaitanya Swamy {Chaitanya Swamy Dblpjjxggc}
+Efficient profile maximum likelihood for universal symmetric property estimation | Moses Charikar {Moses Charikar Dblpcxmosescharikar}; Kirankumar Shiragur {Kirankumar Shiragur Dblpbgaxjahb}; Aaron Sidford {Aaron Sidford Dblpbcfxcdcg}
+Communication complexity of estimating correlations | Uri Hadar {Uri Hadar Dblpbixicfj}; Jingbo Liu {Jingbo Liu Dblpedxhhcg}; Yury Polyanskiy {Yury Polyanskiy Dblphexiiga}; Ofer Shayevitz {Ofer Shayevitz Dblpbhxdcja}
+Degree-푑 chow parameters robustly determine degree-푑 PTFs (and algorithmic applications) | Ilias Diakonikolas {Ilias Diakonikolas Dblpdxiliasdiakonikolas}; Daniel M. Kane {Daniel M. Kane Dblpfcxgibh}
+Capacity lower bound for the Ising perceptron | Jian Ding {Jian Ding Dblpfdxcijg}; Nike Sun {Nike Sun Dblpbexbadfi}
+Learning restricted Boltzmann machines via influence maximization | Guy Bresler {Guy Bresler Dblphbxdedg}; Frederic Koehler {Frederic Koehler Dblpbdcxbjae}; Ankur Moitra {Ankur Moitra Dblpaexjfc}
+Non-Gaussian component analysis using entropy methods | Navin Goyal {Navin Goyal Dblpcaxgchf}; Abhishek Shetty {Abhishek Shetty Dblpccdxehha}
+Private PAC learning implies finite Littlestone dimension | Noga Alon {Noga Alon Dblpaxnalon}; Roi Livni {Roi Livni Dblpfjxbbdei}; Maryanthe Malliaris {Maryanthe Malliaris Dblpbgbxeegg}; Shay Moran {Shay Moran Dblpbbjxfbbb}
+Competitively chasing convex bodies | Sébastien Bubeck {Sébastien Bubeck Dblpdfxecjc}; Yin Tat Lee {Yin Tat Lee Dblpbcfxcbef}; Yuanzhi Li {Yuanzhi Li Dblphdxdgci}; Mark Sellke {Mark Sellke Dblpcahxiddi}
+Beyond the low-degree algorithm: mixtures of subcubes and their applications | Sitan Chen {Sitan Chen Dblpbebxhgha}; Ankur Moitra {Ankur Moitra Dblpaexjfc}
+Regression from dependent observations | Constantinos Daskalakis {Constantinos Daskalakis Dblpdxconstantinosdaskalakis}; Nishanth Dikkala {Nishanth Dikkala Dblpbdixiajc}; Ioannis Panageas {Ioannis Panageas Dblpbdjxdicj}
+Memory-sample tradeoffs for linear regression with small error | Vatsal Sharan {Vatsal Sharan Dblpbcgxcfed}; Aaron Sidford {Aaron Sidford Dblpbcfxcdcg}; Gregory Valiant {Gregory Valiant Dblpiaxgaag}
+Flows in almost linear time via adaptive preconditioning | Rasmus Kyng {Rasmus Kyng Dblpbeaxhcfc}; Richard Peng {Richard Peng Dblpegxhjjh}; Sushant Sachdeva {Sushant Sachdeva Dblpcfxjccb}; Di Wang {Di Wang Dblpbixfebayf}
+Fully dynamic spectral vertex sparsifiers and applications | David Durfee {David Durfee Dblpbffxjhje}; Yu Gao {Yu Gao Dblpegxcjheyb}; Gramoz Goranci {Gramoz Goranci Dblpbhjxceae}; Richard Peng {Richard Peng Dblpegxhjjh}
+Spectral methods from tensor networks | Ankur Moitra {Ankur Moitra Dblpaexjfc}; Alexander S. Wein {Alexander S. Wein Dblpbggxbfbh}
+Solving linear programs in the current matrix multiplication time | Michael B. Cohen {Michael B. Cohen Dblpbeaxhbfi}; Yin Tat Lee {Yin Tat Lee Dblpbcfxcbef}; Zhao Song {Zhao Song Dblphgxeafbyc}
+Approximating APSP without scaling: equivalence of approximate min-plus and exact min-max | Karl Bringmann {Karl Bringmann Dblpjgxcged}; Marvin Künnemann {Marvin Künnemann Dblpfcxhdf}; Karol Wegrzycki {Karol Wegrzycki Dblpbicxgjej}
+Optimal succinct rank data structure via approximate nonnegative tensor decomposition | Huacheng Yu {Huacheng Yu Dblpiexjafj}
+Static data structure lower bounds imply rigidity | Zeev Dvir {Zeev Dvir Dblpdcxdjhh}; Alexander Golovnev {Alexander Golovnev Dblpdbxbbagc}; Omri Weinstein {Omri Weinstein Dblpifxjaga}
+An exponential lower bound on the sub-packetization of MSR codes | Omar Alrabiah {Omar Alrabiah Dblpcdexhhba}; Venkatesan Guruswami {Venkatesan Guruswami Dblpgxvenkatesanguruswami}
+Why extension-based proofs fail | Dan Alistarh {Dan Alistarh Dblpdgxdcfb}; James Aspnes {James Aspnes Dblpaxjamesaspnes}; Faith Ellen {Faith E. Fich Dblpfxfefich}; Rati Gelashvili {Rati Gelashvili Dblpigxhefd}; Leqi Zhu {Leqi Zhu Dblpbibxagic}
+Lower bounds for external memory integer sorting via network coding | Alireza Farhadi {Alireza Farhadi Dblpcjxfeddyb}; MohammadTaghi Hajiaghayi {MohammadTaghi Hajiaghayi Dblpddexeeii}; Kasper Green Larsen {Kasper Green Larsen Dblpahxgcec}; Elaine Shi {Elaine Shi Dblpiaxefia}
+Algorithmic Pirogov-Sinai theory | Tyler Helmuth {Tyler Helmuth Dblpccexbjed}; Will Perkins {Will Perkins Dblpgfxiiga}; Guus Regts {Guus Regts Dblpajxbageh}
+On approximating the covering radius and finding dense lattice subspaces | Daniel Dadush {Daniel Dadush Dblpahxdhgf}
+Performance of Johnson-Lindenstrauss transform for k-means and k-medians clustering | Konstantin Makarychev {Konstantin Makarychev Dblpdhxbabb}; Yury Makarychev {Yury Makarychev Dblpaixeeaa}; Ilya P. Razenshteyn {Ilya P. Razenshteyn Dblpbaxhgbb}
+Oblivious dimension reduction for k-means: beyond subspaces and the Johnson-Lindenstrauss lemma | Luca Becchetti {Luca Becchetti Dblpbxlucabecchetti}; Marc Bury {Marc Bury Dblphbxijhg}; Vincent Cohen-Addad {Vincent Cohen-Addad Dblpbdgxfibe}; Fabrizio Grandoni {Fabrizio Grandoni Dblpgxfgrandoni}; Chris Schwiegelshohn {Chris Schwiegelshohn Dblpeixhbid}
+A universal sampling method for reconstructing signals with simple Fourier transforms | Haim Avron {Haim Avron Dblpccxdhcj}; Michael Kapralov {Michael Kapralov Dblphgxgeah}; Cameron Musco {Cameron Musco Dblpbejxcdch}; Christopher Musco {Christopher Musco Dblpbejxcced}; Ameya Velingker {Ameya Velingker Dblpbbhxdggg}; Amir Zandieh {Amir Zandieh Dblpbfexgeje}
+Optimal terminal dimensionality reduction in Euclidean space | Shyam Narayanan {Shyam Narayanan Dblpcccxciaf}; Jelani Nelson {Jelani Nelson Dblpgixdcjg}
+Dynamic sampling from graphical models | Weiming Feng {Weiming Feng Dblpbdcxaiiiyb}; Nisheeth K. Vishnoi {Nisheeth K. Vishnoi Dblpacxcccj}; Yitong Yin {Yitong Yin Dblpdaxdci}
+Fiat-Shamir: from practice to theory | Ran Canetti {Ran Canetti Dblpcxrancanetti}; Yilei Chen {Yilei Chen Dblpbgbxgdbbyb}; Justin Holmgren {Justin Holmgren Dblpbdfxbgbg}; Alex Lombardi {Alex Lombardi Dblpbjixidhg}; Guy N. Rothblum {Guy N. Rothblum Dblpaaxgcdc}; Ron D. Rothblum {Ron D. Rothblum Dblpdcxbfbf}; Daniel Wichs {Daniel Wichs Dblpcexcdfj}
+Weak zero-knowledge beyond the black-box barrier | Nir Bitansky {Nir Bitansky Dblpfdxideb}; Dakshita Khurana {Dakshita Khurana Dblpeaxbabcf}; Omer Paneth {Omer Paneth Dblpbexbadai}
+Finding a Nash equilibrium is no easier than breaking Fiat-Shamir | Arka Rai Choudhuri {Arka Rai Choudhuri Dblpbgaxigfa}; Pavel Hubácek {Pavel Hubácek Dblpbddxccbb}; Chethan Kamath {Chethan Kamath Dblpbcbxjfih}; Krzysztof Pietrzak {Krzysztof Pietrzak Dblpbcxfaca}; Alon Rosen {Alon Rosen Dblprxalonrosen}; Guy N. Rothblum {Guy N. Rothblum Dblpaaxgcdc}
+How to delegate computations publicly | Yael Tauman Kalai {Yael Tauman Kalai Dblpkxyaeltaumankalai}; Omer Paneth {Omer Paneth Dblpbexbadai}; Lisa Yang {Lisa Yang Dblpcbbxafadyb}
+On a generalization of iterated and randomized rounding | Nikhil Bansal {Nikhil Bansal Dblpgjxfgab}
+The online k-taxi problem | Christian Coester {Christian Coester Dblpbjfxfija}; Elias Koutsoupias {Elias Koutsoupias Dblpdfxeebb}
+Achieving optimal backlog in multi-processor cup games | Michael A. Bender {Michael A. Bender Dblpbxmichaelabender}; Martin Farach-Colton {Martin Farach Dblpfxmartinfarachcolton}; William Kuszmaul {William Kuszmaul Dblpbeaxbbai}
+Planar point sets determine many pairwise crossing segments | János Pach {János Pach Dblpbixcbbj}; Natan Rubin {Natan Rubin Dblpbhxcgca}; Gábor Tardos {Gábor Tardos Dblptxgabortardos}
+Graph pattern detection: hardness for all induced patterns and faster non-induced cycles | Mina Dalirrooyfard {Mina Dalirrooyfard Dblpcajxfifb}; Thuy-Duong Vuong {Thuy-Duong Vuong Dblpcgdxjjae}; Virginia Vassilevska Williams {Virginia Vassilevska Williams Dblpgdxidbj}
+New polynomial delay bounds for maximal subgraph enumeration by proximity search | Alessio Conte {Alessio Conte Dblpbgexfiej}; Takeaki Uno {Takeaki Uno Dblphcxdifg}
+Explicit N-vertex graphs with maximum degree K and diameter [1+o(1)] logK-1 N for each K-1 a prime power | Michael Capalbo {Michael Capalbo Dblpgdxbbach}
+Sylvester-Gallai type theorems for quadratic polynomials | Amir Shpilka {Amir Shpilka Dblpbbxdibg}
+Weak lower bounds on resource-bounded compression imply strong separations of complexity classes | Dylan M. McKay {Dylan M. McKay Dblpcdcxieeh}; Cody D. Murray {Cody D. Murray Dblpbddxcbja}; R. Ryan Williams {Ryan Williams Dblpwxryanwilliams}
+Mean-field approximation, convex hierarchies, and the optimality of correlation rounding: a unified perspective | Vishesh Jain {Vishesh Jain Dblpcaexadig}; Frederic Koehler {Frederic Koehler Dblpbdcxbjae}; Andrej Risteski {Andrej Risteski Dblpgdxbbbed}
+Canonical form for graphs in quasipolynomial time: preliminary report | László Babai {László Babai Dblpbxlaszlobabai}
+A unifying method for the design of algorithms canonizing combinatorial objects | Pascal Schweitzer {Pascal Schweitzer Dblpacxehec}; Daniel Wiebking {Daniel Wiebking Dblpcbhxccdf}
+@session Award Papers and More | 
+Log-concave polynomials II: high-dimensional walks and an FPRAS for counting bases of a matroid | Nima Anari {Nima Anari Dblpgaxiicb}; Kuikui Liu {Kuikui Liu Dblpcdaxdgbj}; Shayan Oveis Gharan {Shayan Oveis Gharan Dblpgbxdjf}; Cynthia Vinzant {Cynthia Vinzant Dblpebxhici}
+Oracle separation of BQP and PH | Ran Raz {Ran Raz Dblpjbxfjbc}; Avishay Tal {Avishay Tal Dblpjdxihch}
+The reachability problem for Petri nets is not elementary | Wojciech Czerwinski {Wojciech Czerwinski Dblpfgxhcha}; Slawomir Lasota {Slawomir Lasota Dblpjhxdiad}; Ranko Lazic {Ranko Lazic Dblplxrankolazic}; Jérôme Leroux {Jérôme Leroux Dblpfaxdbge}; Filip Mazowiecki {Filip Mazowiecki Dblpbcjxbgdd}
+Bootstrapping results for threshold circuits "just beyond" known lower bounds | Lijie Chen {Lijie Chen Dblpbbgxajeiyb}; Roei Tell {Roei Tell Dblpbedxcced}
+The log-approximate-rank conjecture is false | Arkadev Chattopadhyay {Arkadev Chattopadhyay Dblpfexdgbf}; Nikhil S. Mande {Nikhil S. Mande Dblpbicxbeda}; Suhail Sherif {Suhail Sherif Dblpccjxdhgj}
+A strongly polynomial algorithm for linear exchange markets | Jugal Garg {Jugal Garg Dblpaexhigh}; László A. Végh {László A. Végh Dblpbcxcgia}
+@session Discrete Optimization | 
+An optimal approximation for submodular maximization under a matroid constraint in the adaptive complexity model | Eric Balkanski {Eric Balkanski Dblpbdcxbjjh}; Aviad Rubinstein {Aviad Rubinstein Dblpbbxbadai}; Yaron Singer {Yaron Singer Dblpicxehaj}
+Parallelizing greedy for submodular set function maximization in matroids and beyond | Chandra Chekuri {Chandra Chekuri Dblpicxdcbc}; Kent Quanrud {Kent Quanrud Dblpbfhxidfb}
+Submodular maximization with matroid and packing constraints in parallel | Alina Ene {Alina Ene Dblpgjxbhdc}; Huy L. Nguyen {Huy L. Nguyen Dblpgcxdhjg}; Adrian Vladu {Adrian Vladu Dblpeixjafg}
+Unconstrained submodular maximization with constant adaptive complexity | Lin Chen {Lin Chen Dblpbdxdehjyd}; Moran Feldman {Moran Feldman Dblpebxhhb}; Amin Karbasi {Amin Karbasi Dblpejxhebb}
+Dynamic set cover: improved algorithms and lower bounds | Amir Abboud {Amir Abboud Dblpbcjxbgfe}; Raghavendra Addanki {Raghavendra Addanki Dblpcbixffhj}; Fabrizio Grandoni {Fabrizio Grandoni Dblpgxfgrandoni}; Debmalya Panigrahi {Debmalya Panigrahi Dblpibxgfeh}; Barna Saha {Barna Saha Dblpggxdach}
+Approximation algorithms for minimum norm and ordered optimization problems | Deeparnab Chakrabarty {Deeparnab Chakrabarty Dblpiaxfdfi}; Chaitanya Swamy {Chaitanya Swamy Dblpjjxggc}
+@session Planar Graphs Algorithms | 
+Almost optimal distance oracles for planar graphs | Panagiotis Charalampopoulos {Panagiotis Charalampopoulos Dblpbiexafii}; Pawel Gawrychowski {Pawel Gawrychowski Dblpejxdaii}; Shay Mozes {Shay Mozes Dblpdfxgfhj}; Oren Weimann {Oren Weimann Dblpjdxcdeg}
+Planar diameter via metric compression | Jason Li {Jason Li Dblpbcxjhfyg}; Merav Parter {Merav Parter Dblpbgxjdgf}
+Polylogarithmic approximation for Euler genus on bounded degree graphs | Ken-ichi Kawarabayashi {Ken-ichi Kawarabayashi Dblpefxgieg}; Anastasios Sidiropoulos {Anastasios Sidiropoulos Dblpjjxgifa}
+Planar graphs of bounded degree have bounded queue number | Michael A. Bekos {Michael A. Bekos Dblpagxbefh}; Henry Förster {Henry Förster Dblpbiaxgeca}; Martin Gronemann {Martin Gronemann Dblpbcfxifii}; Tamara Mchedlidze {Tamara Mchedlidze Dblpdcxedjg}; Fabrizio Montecchiani {Fabrizio Montecchiani Dblpegxbacgh}; Chrysanthi N. Raftopoulou {Chrysanthi N. Raftopoulou Dblpbcfxifjg}; Torsten Ueckerdt {Torsten Ueckerdt Dblpihxccad}
+@session Quantum Computing I | 
+The parallel repetition of non-signaling games: counterexamples and dichotomy | Justin Holmgren {Justin Holmgren Dblpbdfxbgbg}; Lisa Yang {Lisa Yang Dblpcbbxafadyb}
+Quantum singular value transformation and beyond: exponential improvements for quantum matrix arithmetics | András Gilyén {András Gilyén Dblpbjixfaif}; Yuan Su {Yuan Su Dblpahxcddi}; Guang Hao Low {Guang Hao Low Dblpbecxcfee}; Nathan Wiebe {Nathan Wiebe Dblpcaxgbgi}
+Quantum weak coin flipping | Atul Singh Arora {Atul Singh Arora Dblpcdaxedga}; Jérémie Roland {Jérémie Roland Dblpbbxhbih}; Stephan Weis {Stephan Weis Dblpghxcbbi}
+A quantum-inspired classical algorithm for recommendation systems | Ewin Tang {Ewin Tang Dblpccdxcjid}
+@session Graph Algorithms I | 
+The number of minimum k-cuts: improving the Karger-Stein bound | Anupam Gupta {Anupam Gupta Dblpchxcjdb}; Euiwoong Lee {Euiwoong Lee Dblpbcjxfgce}; Jason Li {Jason Li Dblpbcxjhfyg}
+Breaking quadratic time for small vertex connectivity and an approximation scheme | Danupon Nanongkai {Danupon Nanongkai Dblpgbxcecb}; Thatchaphol Saranurak {Thatchaphol Saranurak Dblpbcdxegje}; Sorrachai Yingchareonthawornchai {Sorrachai Yingchareonthawornchai Dblpbeaxjfdi}
+O(log2 k / log log k)-approximation algorithm for directed Steiner tree: a tight quasi-polynomial-time algorithm | Fabrizio Grandoni {Fabrizio Grandoni Dblpgxfgrandoni}; Bundit Laekhanukit {Bundit Laekhanukit Dblpfgxbeih}; Shi Li {Shi Li Dblpdbxefabyb}
+@session Streaming | 
+Polynomial pass lower bounds for graph streaming algorithms | Sepehr Assadi {Sepehr Assadi Dblpbcfxcjad}; Yu Chen {Yu Chen Dblpihxbcfeydj}; Sanjeev Khanna {Sanjeev Khanna Dblpkxsanjeevkhanna}
+An optimal space lower bound for approximating MAX-CUT | Michael Kapralov {Michael Kapralov Dblphgxgeah}; Dmitry Krachun {Dmitry Krachun Dblpcdaxhjha}
+Stronger l2/l2 compressed sensing; without iterating | Vasileios Nakos {Vasileios Nakos Dblpbfbxadej}; Zhao Song {Zhao Song Dblphgxeafbyc}
+@session Privacy | 
+Private selection from private candidates | Jingcheng Liu {Jingcheng Liu Dblpbdfxgdhjyb}; Kunal Talwar {Kunal Talwar Dblpagxdgjg}
+The structure of optimal private tests for simple hypotheses | Clément L. Canonne {Clément L. Canonne Dblpcixjieal}; Gautam Kamath {Gautam Kamath Dblphdxbbbea}; Audra McMillan {Audra McMillan Dblpbhjxcgcg}; Adam D. Smith {Adam D. Smith Dblpaexfahc}; Jonathan R. Ullman {Jonathan R. Ullman Dblpbgixihhi}
+Gentle measurement of quantum states and differential privacy | Scott Aaronson {Scott Aaronson Dblpfgxbdfi}; Guy N. Rothblum {Guy N. Rothblum Dblpaaxgcdc}
+@session Graph Algorithms II Distributed/Dynamic | 
+Distributed exact weighted all-pairs shortest paths in near-linear time | Aaron Bernstein {Aaron Bernstein Dblpacxeafj}; Danupon Nanongkai {Danupon Nanongkai Dblpgbxcecb}
+Distributed edge connectivity in sublinear time | Mohit Daga {Mohit Daga Dblpbecxaajh}; Monika Henzinger {Monika Henzinger Dblphxmonikarauchhenzinger}; Danupon Nanongkai {Danupon Nanongkai Dblpgbxcecb}; Thatchaphol Saranurak {Thatchaphol Saranurak Dblpbcdxegje}
+Towards the locality of Vizing's theorem | Hsin-Hao Su {Hsin-Hao Su Dblpgjxcfhe}; Hoa T. Vu {Hoa T. Vu Dblpbgcxabaa}
+Decremental strongly-connected components and single-source reachability in near-linear time | Aaron Bernstein {Aaron Bernstein Dblpacxeafj}; Maximilian Probst {Maximilian Probst Gutenberg Dblpccdxeejg}; Christian Wulff-Nilsen {Christian Wulff-Nilsen Dblphjxbgdc}
+Dynamic low-stretch trees via dynamic low-diameter decompositions | Sebastian Forster {Sebastian Krinninger Dblpddxjbde}; Gramoz Goranci {Gramoz Goranci Dblpbhjxceae}
+A new algorithm for decremental single-source shortest paths with applications to vertex-capacitated flow and cut problems | Julia Chuzhoy {Julia Chuzhoy Dblpjjxddig}; Sanjeev Khanna {Sanjeev Khanna Dblpkxsanjeevkhanna}
+@session Complexity Theory I Circuits | 
+Near-optimal lower bounds on the threshold degree and sign-rank of AC0 | Alexander A. Sherstov {Alexander A. Sherstov Dblpjdxcfj}; Pei Wu {Pei Wu Dblpiaxeaicyb}
+Reconstruction of non-degenerate homogeneous depth three circuits | Neeraj Kayal {Neeraj Kayal Dblpahxedie}; Chandan Saha {Chandan Saha Dblpcdxfhgh}
+Separating monotone VP and VNP | Amir Yehudayoff {Amir Yehudayoff Dblphhxffjj}
+On the approximation resistance of balanced linear threshold functions | Aaron Potechin {Aaron Potechin Dblpgfxdbcc}
+A fixed-depth size-hierarchy theorem for AC0[⊕] via the coin problem | Nutan Limaye {Nutan Limaye Dblpbbxbgej}; Karteek Sreenivasaiah {Karteek Sreenivasaiah Dblpbgxjjga}; Srikanth Srinivasan {Srikanth Srinivasan Dblpafxgdac}; Utkarsh Tripathi {Utkarsh Tripathi Dblpcchxchhd}; S. Venkitesh {S. Venkitesh Dblpcchxdcgj}
+DNF sparsification beyond sunflowers | Shachar Lovett {Shachar Lovett Dblphhxeecc}; Jiapeng Zhang {Jiapeng Zhang Dblpdixjegb}
+@session Quantum Computation II | 
+Quantum Lovász local lemma: Shearer's bound is tight | Kun He {Kun He Dblpfjxbaciybb}; Qian Li {Qian Li Dblpgjxfjacybc}; Xiaoming Sun {Xiaoming Sun Dblpihxcifyb}; Jiapeng Zhang {Jiapeng Zhang Dblpdixjegb}
+Quantum proof systems for iterated exponential time, and beyond | Joseph F. Fitzsimons {Joseph F. Fitzsimons Dblpiexehhb}; Zhengfeng Ji {Zhengfeng Ji Dblpdaxcfhf}; Thomas Vidick {Thomas Vidick Dblpjexgbhd}; Henry Yuen {Henry Yuen Dblpbhxijaj}
+Good approximate quantum LDPC codes from spacetime circuit Hamiltonians | Thomas C. Bohdanowicz {Thomas C. Bohdanowicz Dblpcedxceca}; Elizabeth Crosson {Elizabeth Crosson Dblpbhfxbhee}; Chinmay Nirkhe {Chinmay Nirkhe Dblpcbhxdehi}; Henry Yuen {Henry Yuen Dblpbhxijaj}
+Hamiltonian simulation with nearly optimal dependence on spectral norm | Guang Hao Low {Guang Hao Low Dblpbecxcfee}
+Quantum state certification | Costin Badescu {Costin Badescu Dblpbhcxaihh}; Ryan O'Donnell {Ryan O'Donnell Dblpdexfjgf}; John Wright {John Wright Dblpbaxdaehye}
+Exponential separation between shallow quantum circuits and unbounded fan-in shallow classical circuits | Adam Bene Watts {Adam Bene Watts Dblpbfexgebg}; Robin Kothari {Robin Kothari Dblphhxihhe}; Luke Schaeffer {Luke Schaeffer Dblpbixjdgh}; Avishay Tal {Avishay Tal Dblpjdxihch}
+@session Property Testing | 
+Testing graphs in vertex-distribution-free models | Oded Goldreich {Oded Goldreich Dblpgxodedgoldreich}
+Testing graphs against an unknown distribution | Lior Gishboliner {Lior Gishboliner Dblpbcjxgfde}; Asaf Shapira {Asaf Shapira Dblpgixgbf}
+Testing unateness nearly optimally | Xi Chen {Xi Chen Dblpbgxdcidyb}; Erik Waingarten {Erik Waingarten Dblpbegxabfd}
+Random walks and forbidden minors II: a poly(d ε-1)-query tester for minor-closed properties of bounded degree graphs | Akash Kumar {Akash Kumar Dblpbeaxjfghyd}; C. Seshadhri {C. Seshadhri Dblpgaxecba}; Andrew Stolman {Andrew Stolman Dblpcaixeiif}
+@session Constraint Satisfaction | 
+Bridging between 0/1 and linear programming via random walks | Joshua Brakensiek {Joshua Brakensiek Dblpbcfxcdbd}; Venkatesan Guruswami {Venkatesan Guruswami Dblpgxvenkatesanguruswami}
+Faster k-SAT algorithms using biased-PPSZ | Thomas Dueholm Hansen {Thomas Dueholm Hansen Dblpagxcbbg}; Haim Kaplan {Haim Kaplan Dblpeixdjfa}; Or Zamir {Or Zamir Dblpbfhxgaej}; Uri Zwick {Uri Zwick Dblpzxurizwick}
+CSPs with global modular constraints: algorithms and hardness via polynomial representations | Joshua Brakensiek {Joshua Brakensiek Dblpbcfxcdbd}; Sivakanth Gopi {Sivakanth Gopi Dblpbcdxhiad}; Venkatesan Guruswami {Venkatesan Guruswami Dblpgxvenkatesanguruswami}
+Algebraic approach to promise constraint satisfaction | Jakub Bulín {Jakub Bulín Dblpbdaxeaca}; Andrei A. Krokhin {Andrei A. Krokhin Dblpkxaakrokhin}; Jakub Oprsal {Jakub Oprsal Dblpbehxejbg}
+@session Pseudorandomness / Algorithmic Game Theory | 
+Fooling polytopes | Ryan O'Donnell {Ryan O'Donnell Dblpdexfjgf}; Rocco A. Servedio {Rocco A. Servedio Dblpsxraservedio}; Li-Yang Tan {Li-Yang Tan Dblpihxfade}
+Pseudorandom generators for width-3 branching programs | Raghu Meka {Raghu Meka Dblphgxbjag}; Omer Reingold {Omer Reingold Dblprxomerreingold}; Avishay Tal {Avishay Tal Dblpjdxihch}
+The complexity of splitting necklaces and bisecting ham sandwiches | Aris Filos-Ratsikas {Aris Filos-Ratsikas Dblpcjxbafdh}; Paul W. Goldberg {Paul W. Goldberg Dblpibxhga}
+The communication complexity of local search | Yakov Babichenko {Yakov Babichenko Dblpcexjida}; Shahar Dobzinski {Shahar Dobzinski Dblpdexjbh}; Noam Nisan {Noam Nisan Dblpnxnoamnisan}
+@session EC Joint Session (truncated) | 
+Settling the sample complexity of single-parameter revenue maximization | Chenghao Guo {Chenghao Guo Dblpbjhxbged}; Zhiyi Huang {Zhiyi Huang Dblpbdxgccfyc}; Xinzhi Zhang {Xinzhi Zhang Dblpbfjxbfbdyc}

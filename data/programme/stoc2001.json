@@ -1,0 +1,637 @@
+{
+ "year": 2001,
+ "source": "https://acm-stoc.org/stoc2001/program2.txt",
+ "read": "2026-12-23",
+ "note": "The last day was joint with ICALP 2001.",
+ "sessions": [
+  {
+   "title": "Turing Award Lecture",
+   "chairs": [
+    "Mihalis Yannakakis {Mihalis Yannakakis Dblpyxmihalisyannakakis}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Some perspective on computational complexity (abstract)",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Joint STOC-ICALP invited talks",
+   "chairs": [
+    "Paul Spirakis {Paul G. Spirakis Dblpsxpaulgspirakis}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Algorithms, games, and the internet",
+     "authors": []
+    },
+    {
+     "kind": "invited",
+     "title": "Automata, circuits and hybrids: facets of continuous time",
+     "authors": []
+    },
+    {
+     "kind": "invited",
+     "title": "Reflections on the PCP theorem and its consequences (Gödel Award Lecture)",
+     "authors": [
+      "Uriel Feige {Uriel Feige Dblpfxurielfeige}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 1A",
+   "chairs": [
+    "Mihalis Yannakakis {Mihalis Yannakakis Dblpyxmihalisyannakakis}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Clustering to minimize the sum of cluster diameters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Approximating min-sum k-clustering in metric spaces",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Local search heuristic for k-median and facility location problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Profit-earning facility location",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 1B",
+   "chairs": [
+    "Noam Nisan {Noam Nisan Dblpnxnoamnisan}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "One-dimensional quantum walks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Quantum walks on graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Quantum algorithms for solvable groups",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Quantum mechanical algorithms for the nonabelian hidden subgroup problem",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2A",
+   "chairs": [
+    "Paul Spirakis {Paul G. Spirakis Dblpsxpaulgspirakis}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Minimax parametric optimization problems and multi-dimensional parametric searching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Algorithms for minimizing weighted flow time",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Non-clairvoyant scheduling to minimize the average flow time on single and parallel machines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Stackelberg scheduling strategies",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2B",
+   "chairs": [
+    "Noam Nisan {Noam Nisan Dblpnxnoamnisan}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Quantum computers that can be simulated classically in polynomial time",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Interaction in quantum communication and the complexity of set disjointness",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A new protocol and lower bounds for quantum coin flipping",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Loss-less condensers, unbalanced expanders, and extractors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3A",
+   "chairs": [
+    "Elias Koutsoupias {Elias Koutsoupias Dblpdfxeebb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Conditions on input vectors for consensus solvability in asynchronous distributed systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Spatial gossip and resource location protocols",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "(1+epsilon, beta)-spanner constructions for general graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Approximate distance oracles",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3B",
+   "chairs": [
+    "Russel Impagliazzo {Russell Impagliazzo Dblpixrimpagliazzo}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Extractor codes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Excellent codes from modular curves",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sparse polynomial approximation in finite fields",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Randomness efficient identity testing of multivariate polynomials",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4A",
+   "chairs": [
+    "Elias Koutsoupias {Elias Koutsoupias Dblpdfxeebb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fully-dynamic min-cut",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Computing crossing numbers in quadratic time",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Euler paths in series parallel graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Decidability of string graphs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4B",
+   "chairs": [
+    "Sampath Kannan {Sampath Kannan Dblpigxfecf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Learning mixtures of arbitrary gaussians",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning DNF in time 2Õ(n1/3)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sampling algorithms: lower bounds and applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Testing metric properties",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Testing of matrix properties",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5A",
+   "chairs": [
+    "Kurt Mehlhorn {Kurt Mehlhorn Dblpmxkurtmehlhorn}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Smoothed analysis of algorithms: why the simplex algorithm usually takes polynomial time",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "One line and n points",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A tight bound for the complexity of voroni diagrams under polyhedral convex distance functions in 3D",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lower bounds for intersection searching and fractional cascading in higher dimension",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5B",
+   "chairs": [
+    "Ronald Fagin {Ronald Fagin Dblpfxronaldfagin}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Sharp threshold and scaling window for the integer partitioning problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A sharp threshold in proof complexity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Regular resolution lower bounds for the weak pigeonhole principle",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The complexity of analytic tableaux",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6A",
+   "chairs": [
+    "Kurt Mehlhorn {Kurt Mehlhorn Dblpmxkurtmehlhorn}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Applications of approximation algorithms to cooperative games",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Approximation algorithms for constrained for constrained node weighted steiner tree problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A constant factor approximation for the single sink edge installation problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Provisioning a virtual private network: a network design problem for multicommodity flow",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6B",
+   "chairs": [
+    "Ronald Fagin {Ronald Fagin Dblpfxronaldfagin}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Explicit lower bound of 4.5n - o(n) for boolena circuits",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lower bounds for matrix product, in bounded depth circuits with arbitrary gates",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A read-once branching program lower bound of Omega(2n/4) for integer multiplication using universal",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the cell probe complexity of membership and perfect hashing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7A",
+   "chairs": [
+    "Chandra Chekuri {Chandra Chekuri Dblpicxdcbc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On the integrality ratio of semidefinite relaxations of MAX CUT",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Approximation algorithms for MAX-3-CUT and other problems via complex semidefinite programming",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Non-approximability results for optimization problems on bounded degree instances",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Colouring graphs when the number of colours is nearly the maximum degree",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7B",
+   "chairs": [
+    "S. Muthukrishnan {S. Muthukrishnan Dblpmxsmuthukrishnan}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Data-streams and histograms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal static range reporting in one dimension",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Biased dictionaries with fast insert/deletes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Anti-presistence: history independent data structures",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8A",
+   "chairs": [
+    "Christos Papadimitriou {Christos H. Papadimitriou Dblppxchpapadimitriou}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Dynamic TCP acknowledgement and other stories about e/(e-1)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The price of selfish routing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Buffer overflow management in QoS switches",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Almost optimal permutation routing on hypercubes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Online server allocation in a server farm via benefit task systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8B",
+   "chairs": [
+    "Joan Feigenbaum {Joan Feigenbaum Dblpfxjoanfeigenbaum}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Private approximation of NP-hard functions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Concurrent and resettable zero-knowledge in poly-loalgorithm rounds",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Black-box concurrent zero-knowledge requires Omega~(log n) rounds",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The round complexity of verifiable secret sharing and secure multicast",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Communication preserving protocols for secure function evaluation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 10A",
+   "chairs": [
+    "Prabhakar Raghavan {Prabhakar Raghavan Dblprxpraghavan}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A sieve algorithm for the shortest lattice vector problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast computation of low rank matrix",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Spectral analysis of data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal outlier removal in high-dimensional",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Estimating true evolutionary distances between genomes",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 10B",
+   "chairs": [
+    "Sampath Kannan {Sampath Kannan Dblpigxfecf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On optimal slicing of parallel programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "When is the evaluation of conjunctive queries tractable?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The complexity of maximal constraint languages",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Quantitative solution of omega-regular games",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distribution functions of probabilistic automata",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 11A",
+   "chairs": [
+    "Prabhakar Raghavan {Prabhakar Raghavan Dblprxpraghavan}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Compatible sequences and a slow Winkler percolation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Edge isoperimetry and rapid mixing on matroids and geometric Markov chains",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A polynomial-time approximation algorithm for the permanent of a matrix with non-negative entries",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 11B",
+   "chairs": [
+    "S. Muthukrishnan {S. Muthukrishnan Dblpmxsmuthukrishnan}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Computing with continuous-time Liapunov systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Complex tilings",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Running time and program size for self-assembled squares",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpyxmihalisyannakakis": "y/MihalisYannakakis",
+  "Dblpfxurielfeige": "f/UrielFeige",
+  "Dblpsxpaulgspirakis": "s/PaulGSpirakis",
+  "Dblpnxnoamnisan": "n/NoamNisan",
+  "Dblpdfxeebb": "35/4411",
+  "Dblpixrimpagliazzo": "i/RImpagliazzo",
+  "Dblpigxfecf": "86/5425",
+  "Dblpmxkurtmehlhorn": "m/KurtMehlhorn",
+  "Dblpfxronaldfagin": "f/RonaldFagin",
+  "Dblpicxdcbc": "82/3212",
+  "Dblpmxsmuthukrishnan": "m/SMuthukrishnan",
+  "Dblppxchpapadimitriou": "p/CHPapadimitriou",
+  "Dblpfxjoanfeigenbaum": "f/JoanFeigenbaum",
+  "Dblprxpraghavan": "r/PRaghavan"
+ }
+}

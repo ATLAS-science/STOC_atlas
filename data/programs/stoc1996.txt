@@ -1,0 +1,76 @@
+# STOC 1996
+# source: https://dblp.org/db/conf/stoc/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+The Linear-Array Conjecture in Communication Complexity is False | Eyal Kushilevitz {Eyal Kushilevitz Dblpkxeyalkushilevitz}; Nathan Linial {Nathan Linial Dblplxnathanlinial}; Rafail Ostrovsky {Rafail Ostrovsky Dblpoxrafailostrovsky}
+Testing of the Long Code and Hardness for Clique | Johan Håstad {Johan Håstad Dblpehxdbff}
+The Space Complexity of Approximating the Frequency Moments | Noga Alon {Noga Alon Dblpaxnalon}; Yossi Matias {Yossi Matias Dblpmxyossimatias}; Mario Szegedy {Mario Szegedy Dblpcbxdcdi}
+Deterministic Restrictions in Circuit Complexity | Shiva Chaudhuri {Shiva Chaudhuri Dblpifxejhi}; Jaikumar Radhakrishnan {Jaikumar Radhakrishnan Dblpijxfehg}
+Fast Algorithms for k-Shredders and k-Node Connectivity Augmentation (Extended Abstract) | Joseph Cheriyan {Joseph Cheriyan Dblpihxfgfe}; Ramakrishna Thurimella {Ramakrishna Thurimella Dblptxrthurimella}
+Approximating s-t Minimum Cuts in Õ(n2) Time | András A. Benczúr {András A. Benczúr Dblpggxffcf}; David R. Karger {David R. Karger Dblpkxdavidrkarger}
+Minimum Cuts in Near-Linear Time | David R. Karger {David R. Karger Dblpkxdavidrkarger}
+Deterministic Õ(nm) Time Edge-Splitting in Undirected Graphs | Hiroshi Nagamochi {Hiroshi Nagamochi Dblpehxgeif}; Toshihide Ibaraki {Toshihide Ibaraki Dblphcxdfga}
+Evaluation May Be Easier Than Generation (Extended Abstract) | Moni Naor {Moni Naor Dblpnxmoninaor}
+The PL Hierarchy Collapses | Mitsunori Ogihara {Mitsunori Ogihara Dblpoxmitsunoriogihara}
+Convergence Complexity of Optimistic Rate Based Flow Control Algorithms (Extended Abstract) | Yehuda Afek {Yehuda Afek Dblpaxyafek}; Yishay Mansour {Yishay Mansour Dblpmxyishaymansour}; Zvi Ostfeld {Zvi Ostfeld Dblpfbxfejb}
+Generating Hard Instances of Lattice Problems (Extended Abstract) | Miklós Ajtai {Miklós Ajtai Dblpjaxgjeh}
+Translational Polygon Containment and Minimal Enclosure using Linear Programming Based Restriction | Victor Milenkovic {Victor Milenkovic Dblpmxvictorjmilenkovic}
+Pushing Disks Together - The Continuous-Motion Case | Marshall W. Bern {Marshall W. Bern Dblpbxmwbern}; Amit Sahai {Amit Sahai Dblpsxamitsahai}
+Learning Sat-k-DNF Formulas from Membership Queries | Francesco Bergadano {Francesco Bergadano Dblpdhxbiaa}; Dario Catalano {Dario Catalano Dblpdhxdbii}; Stefano Varricchio {Stefano Varricchio Dblpgbxgej}
+Towards the Learnability of DNF Formulae | Nader H. Bshouty {Nader H. Bshouty Dblpbxnaderhbshouty}
+Noise-Tolerant Learning Near the Information-Theoretic Bound | Nicolò Cesa-Bianchi {Nicolò Cesa-Bianchi Dblpcxnicolocesabianchi}; Eli Dichterman {Eli Dichterman Dblpafxcijd}; Paul Fischer {Paul Fischer Dblpfaxdahj}; Hans Ulrich Simon {Hans Ulrich Simon Dblpfexehej}
+Noise-Tolerant Distribution-Free Learning of General Geometric Concepts | Nader H. Bshouty {Nader H. Bshouty Dblpbxnaderhbshouty}; Sally A. Goldman {Sally A. Goldman Dblpfixgdei}; H. David Mathias {H. David Mathias Dblpjjxdacf}; Subhash Suri {Subhash Suri Dblpsxsubhashsuri}; Hisao Tamaki {Hisao Tamaki Dblpcjxefie}
+The Complexity of Matrix Rank and Feasible Systems of Linear Equations (Extended Abstract) | Eric Allender {Eric Allender Dblpaxeallender}; Robert Beals {Robert Beals Dblpgdxbcbg}; Mitsunori Ogihara {Mitsunori Ogihara Dblpoxmitsunoriogihara}
+Computing Roadmaps of Semi-Algebraic Sets (Extended Abstract) | Saugata Basu {Saugata Basu Dblpicxfigb}; Richard Pollack {Richard Pollack Dblpdjxdaaj}; Marie-Françoise Roy {Marie-Françoise Roy Dblpiexgbc}
+Using the Groebner Basis Algorithm to Find Proofs of Unsatisfiability | Matthew Clegg {Matthew Clegg Dblpiaxbaed}; Jeff Edmonds {Jeff Edmonds Dblpexjeffedmonds}; Russell Impagliazzo {Russell Impagliazzo Dblpixrimpagliazzo}
+Sparsity Considerations in Dixon Resultants | Deepak Kapur {Deepak Kapur Dblpkxdeepakkapur}; Tushar Saxena {Tushar Saxena Dblpifxehh}
+Efficient 3-D Range Searching in External Memory | Darren Erik Vengroff {Darren Erik Vengroff Dblpfaxcdji}; Jeffrey Scott Vitter {Jeffrey Scott Vitter Dblpvxjeffreyscottvitter}
+Purely Functional Representations of Catenable Sorted Lists | Haim Kaplan {Haim Kaplan Dblpeixdjfa}; Robert Endre Tarjan {Robert Endre Tarjan Dblptxrobertendretarjan}
+A Fast Quantum Mechanical Algorithm for Database Search | Lov K. Grover {Lov K. Grover Dblpgixbfeb}
+Constructing Evolutionary Trees in the Presence of Polymorphic Characters | Maria Luisa Bonet {Maria Luisa Bonet Dblpcaxcifh}; Cynthia A. Phillips {Cynthia A. Phillips Dblpbixbiah}; Tandy J. Warnow {Tandy J. Warnow Dblpwxtandywarnow}; Shibu Yooseph {Shibu Yooseph Dblphjxghca}
+Efficient Algorithms for Inverting Evolution | Martin Farach {Martin Farach Dblpfxmartinfarachcolton}; Sampath Kannan {Sampath Kannan Dblpigxfecf}
+Modular Competitiveness for Distributed Algorithms | James Aspnes {James Aspnes Dblpaxjamesaspnes}; Orli Waarts {Orli Waarts Dblpfcxgdgh}
+Communication-Efficient Parallel Sorting (Preliminary Version) | Michael T. Goodrich {Michael T. Goodrich Dblpgxmichaeltgoodrich}
+Automatic Methods for Hiding Latency in High Bandwidth Networks (Extended Abstract) | Matthew Andrews {Matthew Andrews Dblpaxmatthewandrews}; Frank Thomson Leighton {Frank Thomson Leighton Dblplxfrankthomsonleighton}; Panagiotis Takis Metaxas {Panagiotis Takis Metaxas Dblpmxptmetaxas}; Lisa Zhang {Lisa Zhang Dblpzxlisazhangyb}
+An O(n log n)-Size Fault-Tolerant Sorting Network (Extended Abstract) | Yuan Ma {Yuan Ma Dblpgcxgjej}
+On Extracting Randomness From Weak Random Sources (Extended Abstract) | Amnon Ta-Shma {Amnon Ta-Shma Dblptxamnontashma}
+Randomness-Optimal Sampling, Extractors, and Constructive Leader Election | David Zuckerman {David Zuckerman Dblpzxdzuckerman}
+Generating Random Spanning Trees More Quickly than the Cover Time | David Bruce Wilson {David Bruce Wilson Dblpwxdavidbrucewilson}
+Towards an Analysis of Local Optimization Algorithms | Tassos Dimitriou {Tassos Dimitriou Dblpbixefca}; Russell Impagliazzo {Russell Impagliazzo Dblpixrimpagliazzo}
+A Threshold of ln n for Approximating Set Cover (Preliminary Version) | Uriel Feige {Uriel Feige Dblpfxurielfeige}
+Fast Algorithms for Parametric Scheduling Come from Extensions to Parametric Maximum Flow | S. Thomas McCormick {S. Thomas McCormick Dblpigxgaej}
+Towards a Syntactic Characterization of PTAS | Sanjeev Khanna {Sanjeev Khanna Dblpkxsanjeevkhanna}; Rajeev Motwani {Rajeev Motwani Dblpmxrajeevmotwani}
+Efficient Approximation Algorithms for Semidefinite Programs Arising from MAX CUT and COLORING | Philip N. Klein {Philip N. Klein Dblpkxphilipnklein}; Hsueh-I Lu {Hsueh-I Lu Dblplxhsuehilu}
+Dynamic Deflection Routing on Arrays (Preliminary Version) | Andrei Z. Broder {Andrei Z. Broder Dblpajxedab}; Eli Upfal {Eli Upfal Dblpuxeliupfal}
+Universal Algorithms for Store-and-Forward and Wormhole Routing | Robert Cypher {Robert Cypher Dblpccxeebj}; Friedhelm Meyer auf der Heide {Friedhelm Meyer auf der Heide Dblphxfmaufderheide}; Christian Scheideler {Christian Scheideler Dblpsxchristianscheideler}; Berthold Vöcking {Berthold Vöcking Dblpvxbertholdvocking}
+Distributed Packet Switching in Arbitrary Networks | Yuval Rabani {Yuval Rabani Dblprxyrabani}; Éva Tardos {Éva Tardos Dblptxevatardos}
+Adversarial Queueing Theory | Allan Borodin {Allan Borodin Dblpacxfbge}; Jon M. Kleinberg {Jon M. Kleinberg Dblpkxjonmkleinberg}; Prabhakar Raghavan {Prabhakar Raghavan Dblprxpraghavan}; Madhu Sudan {Madhu Sudan Dblpsxmadhusudan}; David P. Williamson {David P. Williamson Dblpwxdavidpwilliamson}
+Computing Betti Numbers via Combinatorial Laplacians | Joel Friedman {Joel Friedman Dblpgfxeej}
+Embedding Graphs in an Arbitrary Surface in Linear Time | Bojan Mohar {Bojan Mohar Dblpaixddic}
+Algorithms for Manifolds and Simplicial Complexes in Euclidean 3-Space (Preliminary Version) | Tamal K. Dey {Tamal K. Dey Dblpdxtamalkdey}; Sumanta Guha {Sumanta Guha Dblpgxsumantaguha}
+On Bounding the Betti Numbers and Computing the Euler Characteristic of Semi-Algebraic Sets | Saugata Basu {Saugata Basu Dblpicxfigb}
+Approximability and Nonapproximability Results for Minimizing Total Flow Time on a Single Machine | Hans Kellerer {Hans Kellerer Dblpjixfeje}; Thomas Tautenhahn {Thomas Tautenhahn Dblpdjxecfc}; Gerhard J. Woeginger {Gerhard J. Woeginger Dblpwxgjwoeginger}
+How Good is the Goemans-Williamson MAX CUT Algorithm? | Howard J. Karloff {Howard J. Karloff Dblpeexfbig}
+A Tight Analysis of the Greedy Algorithm for Set Cover | Petr Slavík {Petr Slavík Dblpdjxbaab}
+A Constant-factor Approximation Algorithm for the k MST Problem (Extended Abstract) | Avrim Blum {Avrim Blum Dblpbxavrimblum}; R. Ravi {R. Ravi Dblprxrraviyb}; Santosh S. Vempala {Santosh S. Vempala Dblpvxsantoshvempala}
+Reconstructing a Three-Dimensional Model with Arbitrary Errors | Bonnie Berger {Bonnie Berger Dblpbxbonnieberger}; Jon M. Kleinberg {Jon M. Kleinberg Dblpkxjonmkleinberg}; Frank Thomson Leighton {Frank Thomson Leighton Dblplxfrankthomsonleighton}
+On the Boosting Ability of Top-Down Decision Tree Learning Algorithms | Michael J. Kearns {Michael J. Kearns Dblphixgifi}; Yishay Mansour {Yishay Mansour Dblpmxyishaymansour}
+Robot Navigation with Range Queries | Dana Angluin {Dana Angluin Dblpbexcgh}; Jeffery R. Westbrook {Jeffery R. Westbrook Dblpdaxcabh}; Wenhong Zhu {Wenhong Zhu Dblpecxcaea}
+Correlated Pseudorandomness and the Complexity of Private Computations | Donald Beaver {Donald Beaver Dblpafxceb}
+Digital Signets: Self-Enforcing Protection of Digital Information (Preliminary Version) | Cynthia Dwork {Cynthia Dwork Dblpidxggbg}; Jeffrey B. Lotspiech {Jeffrey B. Lotspiech Dblplxjeffreyblotspiech}; Moni Naor {Moni Naor Dblpnxmoninaor}
+Witness-Based Cryptographic Program Checking and Robust Function Sharing | Yair Frankel {Yair Frankel Dblpgfxgeff}; Peter Gemmell {Peter Gemmell Dblpjbxdccc}; Moti Yung {Moti Yung Dblpyxmotiyung}
+Non-Expansive Hashing | Nathan Linial {Nathan Linial Dblplxnathanlinial}; Ori Sasson {Ori Sasson Dblpcdxgdhd}
+Making Commitments in the Face of Uncertainty: How to Pick a Winner Almost Every Time (Extended Abstract) | Baruch Awerbuch {Baruch Awerbuch Dblpaxbaruchawerbuch}; Yossi Azar {Yossi Azar Dblpaxyazar}; Amos Fiat {Amos Fiat Dblpagxije}; Frank Thomson Leighton {Frank Thomson Leighton Dblplxfrankthomsonleighton}
+Lower Bounds for On-line Graph Problems with Application to On-line Circuit and Optical Routing | Yair Bartal {Yair Bartal Dblpjgxbadg}; Amos Fiat {Amos Fiat Dblpagxije}; Stefano Leonardi {Stefano Leonardi Dblplxstefanoleonardi}
+Characterizing Linear Size Circuits in Terms of Privacy | Eyal Kushilevitz {Eyal Kushilevitz Dblpkxeyalkushilevitz}; Rafail Ostrovsky {Rafail Ostrovsky Dblpoxrafailostrovsky}; Adi Rosén {Adi Rosén Dblprxadirosen}
+Nondeterministic Communication with a Limited Number of Advice Bits | Juraj Hromkovic {Juraj Hromkovic Dblphxjurajhromkovic}; Georg Schnitger {Georg Schnitger Dblpadxdfie}
+Public vs. Private Coin Flips in One Round Communication Games (Extended Abstract) | Ilan Newman {Ilan Newman Dblpnxilannewman}; Mario Szegedy {Mario Szegedy Dblpcbxdcdi}
+Efficiently Four-Coloring Planar Graphs | Neil Robertson {Neil Robertson Dblpaexfgch}; Daniel P. Sanders {Daniel P. Sanders Dblpsxdanielpsanders}; Paul D. Seymour {Paul D. Seymour Dblpfcxbbdf}; Robin Thomas {Robin Thomas Dblpabxcafe}
+Faster Isomorphism Testing of Strongly Regular Graphs | Daniel A. Spielman {Daniel A. Spielman Dblpsxdanielaspielman}
+Node-Disjoint Paths on the Mesh and a New Trade-Off in VLSI Layout | Alok Aggarwal {Alok Aggarwal Dblphfxdafa}; Jon M. Kleinberg {Jon M. Kleinberg Dblpkxjonmkleinberg}; David P. Williamson {David P. Williamson Dblpwxdavidpwilliamson}
+Modular Coloring Formulas Are Hard for Cutting Planes Proofs | Xudong Fu {Xudong Fu Dblpbdxgace}
+Extremal Bipartite Graphs and Superpolynomial Lower Bounds for Monotone Span Programs | László Babai {László Babai Dblpbxlaszlobabai}; Anna Gál {Anna Gál Dblpiaxeifj}; János Kollár {János Kollár Dblpdgxhci}; Lajos Rónyai {Lajos Rónyai Dblpddxfbfg}; Tibor Szabó {Tibor Szabó Dblpfixdaeb}; Avi Wigderson {Avi Wigderson Dblpwxaviwigderson}
+A Lower Bound for Randomized Algebraic Decision Trees | Dima Grigoriev {Dima Grigoriev Dblpgxdimagrigoriev}; Marek Karpinski {Marek Karpinski Dblpkxmarekkarpinski}; Friedhelm Meyer auf der Heide {Friedhelm Meyer auf der Heide Dblphxfmaufderheide}; Roman Smolensky {Roman Smolensky Dblpbaxhcc}
+Lower Bounds for Noisy Boolean Decision Trees | William S. Evans {William S. Evans Dblpexwsevans}; Nicholas Pippenger {Nicholas Pippenger Dblppxnicholaspippenger}
+Adaptive Zero Knowledge and Computational Equivocation (Extended Abstract) | Donald Beaver {Donald Beaver Dblpafxceb}
+Adaptively Secure Multi-Party Computation | Ran Canetti {Ran Canetti Dblpcxrancanetti}; Uriel Feige {Uriel Feige Dblpfxurielfeige}; Oded Goldreich {Oded Goldreich Dblpgxodedgoldreich}; Moni Naor {Moni Naor Dblpnxmoninaor}
+On Relationships between Statistical Zero-Knowledge Proofs | Tatsuaki Okamoto {Tatsuaki Okamoto Dblpgjxfc}

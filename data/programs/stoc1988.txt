@@ -1,0 +1,56 @@
+# STOC 1988
+# source: https://dblp.org/db/conf/stoc/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Completeness Theorems for Non-Cryptographic Fault-Tolerant Distributed Computation (Extended Abstract) | Michael Ben-Or {Michael Ben-Or Dblpccxgebg}; Shafi Goldwasser {Shafi Goldwasser Dblpgxshafigoldwasser}; Avi Wigderson {Avi Wigderson Dblpwxaviwigderson}
+Multiparty Unconditionally Secure Protocols (Extended Abstract) | David Chaum {David Chaum Dblpcxdavidchaum}; Claude Crépeau {Claude Crépeau Dblpcxccrepeau}; Ivan Damgård {Ivan Damgård Dblpdxivandamgaard}
+Founding Cryptography on Oblivious Transfer | Joe Kilian {Joe Kilian Dblpicxecdi}
+How to Sign Given Any Trapdoor Function (Extended Abstract) | Mihir Bellare {Mihir Bellare Dblpbxmbellare}; Silvio Micali {Silvio Micali Dblpejxfggb}
+A Tradeoff between Space and Efficiency for Routing Tables (Extended Abstract) | David Peleg {David Peleg Dblppxdavidpeleg}; Eli Upfal {Eli Upfal Dblpuxeliupfal}
+Reasoning about Knowledge and Time in Asynchronous Systems | Joseph Y. Halpern {Joseph Y. Halpern Dblphxjosephyhalpern}; Moshe Y. Vardi {Moshe Y. Vardi Dblpvxmosheyvardi}
+Investigations of Fault-Tolerant Networks of Computers (Preliminary Version) | Piotr Berman {Piotr Berman Dblpdgxdhha}; Janos Simon {Janos Simon Dblpgjxdhdc}
+Toward a Non-Atomic Era: \ell-Exclusion as a Test Case | Danny Dolev {Danny Dolev Dblpdxdannydolev}; Eli Gafni {Eli Gafni Dblpgxeligafni}; Nir Shavit {Nir Shavit Dblpsxnirshavit}
+A Time-Randomness Tradeoff for Oblivious Routing (Extended Abstract) | Danny Krizanc {Danny Krizanc Dblpkxdannykrizanc}; David Peleg {David Peleg Dblppxdavidpeleg}; Eli Upfal {Eli Upfal Dblpuxeliupfal}
+Non-Interactive Zero-Knowledge and Its Applications (Extended Abstract) | Manuel Blum {Manuel Blum Dblpbxmanuelblum}; Paul Feldman {Paul Feldman Dblpdhxgjdb}; Silvio Micali {Silvio Micali Dblpejxfggb}
+Multi-Prover Interactive Proofs: How to Remove Intractability Assumptions | Michael Ben-Or {Michael Ben-Or Dblpccxgebg}; Shafi Goldwasser {Shafi Goldwasser Dblpgxshafigoldwasser}; Joe Kilian {Joe Kilian Dblpicxecdi}; Avi Wigderson {Avi Wigderson Dblpwxaviwigderson}
+A Knowledge-Based Analysis of Zero Knowledge (Preliminary Report) | Joseph Y. Halpern {Joseph Y. Halpern Dblphxjosephyhalpern}; Yoram Moses {Yoram Moses Dblpibxej}; Mark R. Tuttle {Mark R. Tuttle Dblptxmarkrtuttle}
+Optimal Algorithms for Byzantine Agreement | Paul Feldman {Paul Feldman Dblpdhxgjdb}; Silvio Micali {Silvio Micali Dblpejxfggb}
+On Different Modes of Communication (Extended Abstract) | Bernd Halstenberg {Bernd Halstenberg Dblpejxcghj}; Rüdiger Reischuk {Rüdiger Reischuk Dblprxrreischuk}
+Virtual Memory Algorithms (Preliminary Version) | Alok Aggarwal {Alok Aggarwal Dblphfxdafa}; Ashok K. Chandra {Ashok K. Chandra Dblpfgxecgh}
+On the Communication Complexity of Graph Properties | András Hajnal {András Hajnal Dblpfaxbaeg}; Wolfgang Maass {Wolfgang Maass Dblpmxwolfgangmaass}; György Turán {György Turán Dblpfaxehab}
+Optimal Simulations by Butterfly Networks (Preliminary Version) | Sandeep N. Bhatt {Sandeep N. Bhatt Dblpfdxebhb}; Fan R. K. Chung {Fan R. K. Chung Dblpcxfrkchung}; Jia-Wei Hong {Jia-Wei Hong Dblpbgxdjji}; Frank Thomson Leighton {Frank Thomson Leighton Dblplxfrankthomsonleighton}; Arnold L. Rosenberg {Arnold L. Rosenberg Dblprxarnoldlrosenberg}
+Energy Consumption in VLSI Circuits (Preliminary Version) | Alok Aggarwal {Alok Aggarwal Dblphfxdafa}; Ashok K. Chandra {Ashok K. Chandra Dblpfgxecgh}; Prabhakar Raghavan {Prabhakar Raghavan Dblprxpraghavan}
+Random Instances of a Graph Coloring Problem Are Hard | Ramarathnam Venkatesan {Ramarathnam Venkatesan Dblpvxramarathnamvenkatesan}; Leonid A. Levin {Leonid A. Levin Dblplxleonidalevin}
+Expressing Combinatorial Optimization Problems by Linear Programs (Extended Abstract) | Mihalis Yannakakis {Mihalis Yannakakis Dblpyxmihalisyannakakis}
+Optimization, Approximation, and Complexity Classes (Extended Abstract) | Christos H. Papadimitriou {Christos H. Papadimitriou Dblppxchpapadimitriou}; Mihalis Yannakakis {Mihalis Yannakakis Dblpyxmihalisyannakakis}
+Conductance and the Rapid Mixing Property for Markov Chains: the Approximation of the Permanent Resolved (Preliminary Version) | Mark Jerrum {Mark Jerrum Dblpjxmarkjerrum}; Alistair Sinclair {Alistair Sinclair Dblpsxalistairsinclair}
+Relativized Polynominal Time Hierarchies Having Exactly K Levels | Ker-I Ko {Ker-I Ko Dblpefxchah}
+Computing Algebraic Formulas Using a Constant Number of Registers | Michael Ben-Or {Michael Ben-Or Dblpccxgebg}; Richard Cleve {Richard Cleve Dblphcxgjbg}
+On the Power of White Pebbles (Extended Abstract) | Bala Kalyanasundaram {Bala Kalyanasundaram Dblpkxbkalyanasundaram}; Georg Schnitger {Georg Schnitger Dblpadxdfie}
+Learning in the Presence of Malicious Errors (Extended Abstract) | Michael J. Kearns {Michael J. Kearns Dblphixgifi}; Ming Li {Ming Li Dblplxminglib}
+Nondeterministic Linear-Time Tasks May Require Substantially Nonlinear Deterministic Time in the Case of Sublinear Work Space | Yuri Gurevich {Yuri Gurevich Dblpgxyurigurevich}; Saharon Shelah {Saharon Shelah Dblpsxsaharonshelah}
+A Randomized Parallel Branch-and-Bound Procedure | Richard M. Karp {Richard M. Karp Dblpkxrichardmkarp}; Yanjun Zhang {Yanjun Zhang Dblpcexgfeh}
+A Deterministic Algorithm for Sparse Multivariate Polynominal Interpolation (Extended Abstract) | Michael Ben-Or {Michael Ben-Or Dblpccxgebg}; Prasoon Tiwari {Prasoon Tiwari Dblpgbxfehg}
+Randomized Algorithms and Pseudorandom Numbers | Howard J. Karloff {Howard J. Karloff Dblpeexfbig}; Prabhakar Raghavan {Prabhakar Raghavan Dblprxpraghavan}
+Competitive Algorithms for On-line Problems | Mark S. Manasse {Mark S. Manasse Dblpmxmarksmanasse}; Lyle A. McGeoch {Lyle A. McGeoch Dblpmxlyleamcgeoch}; Daniel Dominic Sleator {Daniel Dominic Sleator Dblpsxdanieldominicsleator}
+Implicit Representation of Graphs | Sampath Kannan {Sampath Kannan Dblpigxfecf}; Moni Naor {Moni Naor Dblpnxmoninaor}; Steven Rudich {Steven Rudich Dblprxsrudich}
+Storing and Searching a Multikey Table (Extended Abstract) | Amos Fiat {Amos Fiat Dblpagxije}; Moni Naor {Moni Naor Dblpnxmoninaor}; Alejandro A. Schäffer {Alejandro A. Schäffer Dblpgixeihf}; Jeanette P. Schmidt {Jeanette P. Schmidt Dblpedxggjf}; Alan Siegel {Alan Siegel Dblpjjxcjdc}
+More Analysis of Double Hashing | George S. Lueker {George S. Lueker Dblplxgslueker}; Mariko Molodowitch {Mariko Molodowitch Dblpfhxgfjb}
+Linearity and Unprovability of Set Union Problem Strategies | Martin Loebl {Martin Loebl Dblpbixgjeh}; Jaroslav Nesetril {Jaroslav Nesetril Dblpnxjaroslavnesetril}
+Non-Oblivious Hashing (Extended Abstract) | Amos Fiat {Amos Fiat Dblpagxije}; Moni Naor {Moni Naor Dblpnxmoninaor}; Jeanette P. Schmidt {Jeanette P. Schmidt Dblpedxggjf}; Alan Siegel {Alan Siegel Dblpjjxcjdc}
+A Faster Strongly Polynominal Minimum Cost Flow Algorithm | James B. Orlin {James B. Orlin Dblpoxjamesborlin}
+Finding Minimum-Cost Circulations by Canceling Negative Cycles | Andrew V. Goldberg {Andrew V. Goldberg Dblpgxandrewvgoldberg}; Robert Endre Tarjan {Robert Endre Tarjan Dblptxrobertendretarjan}
+Detecting Cycles in Dynamic Graphs in Polynomial Time (Preliminary Version) | S. Rao Kosaraju {S. Rao Kosaraju Dblpkxsraokosaraju}; Gregory F. Sullivan {Gregory F. Sullivan Dblpchxfbgh}
+Forests, Frames and Games: Algorithms for Matroid Sums and Applications | Harold N. Gabow {Harold N. Gabow Dblpgxharoldngabow}; Herbert H. Westermann {Herbert H. Westermann Dblpcjxdcjb}
+Geometry Helps in Matching (Extended Abstract) | Pravin M. Vaidya {Pravin M. Vaidya Dblpcaxfdgc}
+Small Sets Supporting Fáry Embeddings of Planar Graphs | Hubert de Fraysseix {Hubert de Fraysseix Dblpccxcajf}; János Pach {János Pach Dblpbixcbbj}; Richard Pollack {Richard Pollack Dblpdjxdaaj}
+Optimal Algorithms for Approximate Clustering | Tomás Feder {Tomás Feder Dblpfxtomasfeder}; Daniel H. Greene {Daniel H. Greene Dblpfixghhj}
+Planning Constrained Motion | Steven Fortune {Steven Fortune Dblpfxstevenfortune}; Gordon T. Wilfong {Gordon T. Wilfong Dblpjexbega}
+Some Algebraic and Geometric Computations in PSPACE | John F. Canny {John F. Canny Dblpcxjohnfcanny}
+Lower Bounds on the Complexity of Graph Properties | Valerie King {Valerie King Dblpkxvalerieking}
+Decidable Optimization Problems for Database Logic Programs (Preliminary Report) | Stavros S. Cosmadakis {Stavros S. Cosmadakis Dblpebxcagd}; Haim Gaifman {Haim Gaifman Dblpjbxejib}; Paris C. Kanellakis {Paris C. Kanellakis Dblpkxparisckanellakis}; Moshe Y. Vardi {Moshe Y. Vardi Dblpvxmosheyvardi}
+Polynomial Universal Traversing Sequences for Cycles Are Constructible (Extended Abstract) | Sorin Istrail {Sorin Istrail Dblpfjxega}
+Two Infinite Sets of Primes with Fast Primality Tests | Janos Pintz {Janos Pintz Dblpfexcieg}; William L. Steiger {William L. Steiger Dblpajxfcie}; Endre Szemerédi {Endre Szemerédi Dblpjexbgbb}
+Towards an Architecture-Independent Analysis of Parallel Algorithms (Extended Abstract) | Christos H. Papadimitriou {Christos H. Papadimitriou Dblppxchpapadimitriou}; Mihalis Yannakakis {Mihalis Yannakakis Dblpyxmihalisyannakakis}
+Almost-Optimum Speed-ups of Algorithms for Bipartite Matching and Related Problems | Harold N. Gabow {Harold N. Gabow Dblpgxharoldngabow}; Robert Endre Tarjan {Robert Endre Tarjan Dblptxrobertendretarjan}
+Using Smoothness to Achieve Parallelism | Leonard M. Adleman {Leonard M. Adleman Dblpaxleonardmadleman}; Kireeti Kompella {Kireeti Kompella Dblpgjxchch}
+Monotone Circuits for Connectivity Require Super-logarithmic Depth | Mauricio Karchmer {Mauricio Karchmer Dblpdexgdaa}; Avi Wigderson {Avi Wigderson Dblpwxaviwigderson}

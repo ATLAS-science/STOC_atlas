@@ -1,0 +1,30 @@
+# STOC 1970
+# source: https://dblp.org/db/conf/stoc/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+On the Size of Programs in Subrecursive Formalisms | Robert L. Constable {Robert L. Constable Dblpcxrobertlconstable}
+The Degree Hierarchy of Undecidable Problems of Formal Grammars | Dennis F. Cudia {Dennis F. Cudia Dblpebxciah}
+Unsolvability Considerations in Computational Complexity | Forbes D. Lewis {Forbes D. Lewis Dblplxforbesdlewis}
+Recursive Properties of Abstract Complexity Classes (Preliminary Version) | Lawrence H. Landweber {Lawrence H. Landweber Dblpjixgef}; Edward L. Robertson {Edward L. Robertson Dblprxelrobertson}
+Hierarchies Based on Computational Complexity and Irregularities of Class Determining Measured Sets (Preliminary Report) | Leonard J. Bass {Leonard J. Bass Dblpbxleonardjbass}; Paul R. Young {Paul R. Young Dblpdjxjaj}
+On Bounds on the Number of Steps to Compute Functions | Giorgio Ausiello {Giorgio Ausiello Dblpaxgiorgioausiello}
+Data Graphs and Addressing Schemes: Extended Abstract | Arnold L. Rosenberg {Arnold L. Rosenberg Dblprxarnoldlrosenberg}
+Complexity Problems in Real Time Computation | Walter A. Burkhard {Walter A. Burkhard Dblpbxwaburkhard}
+Path Systems and Language Recognition | Stephen A. Cook {Stephen A. Cook Dblpcxstephenacook}
+A Result on the Relationship between Simple Precedence Languages and Reducing Transition Languages | James B. Morris {James B. Morris Dblpejxdcci}
+The Design of Parsers for Incremental Language Processors | Gary Lindstrom {Gary Lindstrom Dblplxgarylindstrom}
+Tape- and Time-Bounded Turing Acceptors and AFLs: Extended Abstract | Ronald V. Book {Ronald V. Book Dblpfixccgb}; Sheila A. Greibach {Sheila A. Greibach Dblpgxsheilaagreibach}; Ben Wegbreit {Ben Wegbreit Dblpdbxffca}
+Closure of Families of Languages under Substitution Operators | David J. Lewis {David J. Lewis Dblpahxcaba}
+Tree-Oriented Proofs of Some Theorems on Context-Free and Indexed Languages | William C. Rounds {William C. Rounds Dblprxwcrounds}
+Tree-Manipulating Systems and Church-Rosser Theorems | Barry K. Rosen {Barry K. Rosen Dblpffxegba}
+On Syntax-Directed Transduction and Tree Transducers | David F. Martin {David F. Martin Dblpeixgcdc}; Steven A. Vere {Steven A. Vere Dblphcxehhh}
+Transformations on Straight Line Programs-Preliminary Version | Alfred V. Aho {Alfred V. Aho Dblpaxavaho}; Jeffrey D. Ullman {Jeffrey D. Ullman Dblpuxjeffreydullman}
+The Correctness of a Modified SECD Machine | Clement L. McGowan {Clement L. McGowan Dblpbgxega}
+Second-Order Mathematical Theory of Computation | Zohar Manna {Zohar Manna Dblpmxzoharmanna}
+An Interpretation Oriented Theorem Prover over Integers | James C. King {James C. King Dblpjcxbhad}; Robert W. Floyd {Robert W. Floyd Dblpfxrobertffloyd}
+The Predicate Elimination Strategy in Theorem Proving | Raymond Reiter {Raymond Reiter Dblprxraymondreiter}
+Translating Recursion Equations into Flow Charts | H. R. Strong Jr. {H. R. Strong Jr. Dblpifxbcfi}
+Probabilistic Tree Automata | Clarence A. Ellis {Clarence A. Ellis Dblpexclarenceaellis}
+The Analysis of Two-Dimensional Patterns using Picture Processing Grammars | Shi-Kuo Chang {Shi-Kuo Chang Dblpcxshikuochang}
+On The Relationship between Finite Automata, Finite Monoids, and Prefix Codes | Jean-François Perrot {Jean-François Perrot Dblphjxeafb}
+On Some Families of Languages Related to the Dyck Language | Maurice Nivat {Maurice Nivat Dblpafxghjf}
+Three Theorems on Abstract Families of Languages | Joseph S. Ullian {Joseph S. Ullian Dblphhxbgje}

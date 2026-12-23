@@ -1,0 +1,680 @@
+{
+ "year": 2002,
+ "source": "https://acm-stoc.org/stoc2002/program.html",
+ "read": "2026-12-23",
+ "note": "The last day was joint with the conference Complexity 2002. The Knuth Prize talk of 2002 is printed on the page without speaker and title.",
+ "sessions": [
+  {
+   "title": "Plenary talk",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "The Joy of Theory",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 1A",
+   "chairs": [
+    "Rao Kosaraju {S. Rao Kosaraju Dblpkxsraokosaraju}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Recognizing string graphs in NP",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic subgraph connectivity with geometric applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "New results on monotone dualization and generating hypergraph transversals",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 1B",
+   "chairs": [
+    "Michael Mitzenmacher {Michael Mitzenmacher Dblphexidi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The importance of being biased",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the advantage over a random assignment",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The complexity of choosing an H-colouring (nearly) uniformly at random",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Random sampling in residual graphs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2A",
+   "chairs": [
+    "John Reif {John H. Reif Dblprxjohnhreif}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On the complexity of equilibria",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Competitive generalized auctions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Competitive recommendation systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2B",
+   "chairs": [
+    "Paul Spirakis {Paul G. Spirakis Dblpsxpaulgspirakis}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The Glauber dynamics on colourings of a graph with high girth and maximum degree",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Clairvoyant scheduling of random walks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Solving convex programs by random walks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3A",
+   "chairs": [
+    "Michael Mitzenmacher {Michael Mitzenmacher Dblphexidi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Improved decremental algorithms for maintaining transitive closure and all-pairs shortest paths",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lower bounds & competitive algorithms for online scheduling of unit-size tasks to related machines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On randomized online scheduling",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3B",
+   "chairs": [
+    "Alan Borodin {Allan Borodin Dblpacxfbge}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On the complexity of matrix product",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Near-optimal sparse fourier representations via sampling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fitting algebraic curves to noisy data",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4A",
+   "chairs": [
+    "Gary Miller {Gary L. Miller Dblpmxgarylmiller}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A new average case analysis for completion time scheduling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A unified analysis of hot video schedulers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal rate-based scheduling on multiprocessors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4B",
+   "chairs": [
+    "Paul Spirakis {Paul G. Spirakis Dblpsxpaulgspirakis}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Almost all graphs with average degree 4 are 3-colorable",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Models and thresholds for random constraint satisfaction problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reimer's inequality and tardos' conjecture",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5A",
+   "chairs": [
+    "Alan Borodin {Allan Borodin Dblpacxfbge}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Clifford algebras and approximating the permanent",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Random sampling and approximation of MAX-CSP problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A polynomial-time algorithm to approximately count contingency tables when the number of rows is constant",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Approximate clustering via core-sets",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5B",
+   "chairs": [
+    "Michael Mitzenmacher {Michael Mitzenmacher Dblphexidi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On paging with locality of reference",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cache-oblivious priority queue and graph algorithm applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Average case analysis for batched disk scheduling and increasing subsequences",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Selfish traffic allocation for server farms",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6A",
+   "chairs": [
+    "Satish Rao {Satish Rao Dblprxsrao}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Approximation schemes for preemptive weighted flow time",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Approximation algorithms for minimum-cost k-vertex connected subgraphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Equitable cost allocations via primal-dual-type algorithms",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6B",
+   "chairs": [
+    "Sam Buss {Samuel R. Buss Dblpbxsamuelrbuss}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "2-round zero knowledge and proof auditors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Concurrent zero-knowledge with timing, revisited",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tight security proofs for the bounded-storage model",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7A",
+   "chairs": [
+    "Mikkel Thorup {Mikkel Thorup Dblptxmikkelthorup}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Hardness results for approximate hypergraph coloring",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Space lower bounds for distance approximation in the data stream model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Approximate counting of inversions in a data stream",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Similarity estimation techniques from rounding algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast, small-space algorithms for approximate histogram maintenance",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7B",
+   "chairs": [
+    "Gary Miller {Gary L. Miller Dblpmxgarylmiller}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Stability of load balancing algorithms in dynamic adversarial systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tradeoffs in probabilistic packet marking for IP traceback",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Crawling on web graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The price of anarchy is independent of the network topology",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Combinatorial logarithmic approximation algorithm for directed telephone broadcast problem",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8A",
+   "chairs": [
+    "Sam Buss {Samuel R. Buss Dblpbxsamuelrbuss}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An exponential separation between regular and general resolution",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Size space tradeoffs for resolution",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exact learning of DNF formulas using DNF hypotheses",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Monotonicity testing over general poset domains",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Combinatorial optimization problems in self-assembly",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8B",
+   "chairs": [
+    "Pankaj Agarwal {Pankaj K. Agarwal Dblpaxpankajkagarwal}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Strict polynomial-time in simulation and extraction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Universally composable two-party and multi-party secure computation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The invasiveness of off-line memory checking",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the composition of authenticated byzantine agreement",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Wait-free consensus with infinite arrivals",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 9A",
+   "chairs": [
+    "Sam Buss {Samuel R. Buss Dblpbxsamuelrbuss}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Relations between average case complexity and approximation complexity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Vertex cover on 4-regular hyper-graphs is hard to approximate within 2-epsilon",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Resolution lower bounds for the weak pigeonhole principle",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hard examples for bounded depth frege",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 9B",
+   "chairs": [
+    "Mikkel Thorup {Mikkel Thorup Dblptxmikkelthorup}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Meldable heaps and boolean union-find",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal finger search trees in the pointer machine",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Verifying candidate matches in sparse and wildcard matching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deterministic sorting in O(nlog log n) time and linear space",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 10A",
+   "chairs": [
+    "Anne Condon {Anne Condon Dblpcxannecondon}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Improved cryptographic hash functions with worst-case/average-case connection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Algorithmic derandomization via complexity theory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Pseudo-random generators for all hardnesses",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 10B",
+   "chairs": [
+    "John Reif {John H. Reif Dblprxjohnhreif}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Quantum lower bound for the collision problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Secure multi-party quantum computation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Polynomial-time quantum algorithms for Pell's equation and the principal ideal problem",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 11A",
+   "chairs": [
+    "Michael Saks {Michael E. Saks Dblpsxmichaelesaks}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Randomness conductors and constant-degree lossless expanders",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Expanders from symmetric codes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The complexity of approximating entropy",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Time-space tradeoffs, multiparty communication complexity, and nearest-neighbor problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On communication over an entanglement-assisted quantum channel",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 11B",
+   "chairs": [
+    "Pankaj Agarwal {Pankaj K. Agarwal Dblpaxpankajkagarwal}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Girth and euclidean distortion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Computing the betti numbers of arrangements",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Space-efficient approximate Voronoi diagrams",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A new greedy approach for facility location problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Finding nearest neighbors in growth-restricted metrics",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 12A",
+   "chairs": [
+    "Sam Buss {Samuel R. Buss Dblpbxsamuelrbuss}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Hardness amplification within NP",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the power of unique 2-prover 1-round games",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learnability beyond AC0",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "3-manifold knot genus is NP-complet",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 12B",
+   "chairs": [
+    "Rao Kosaraju {S. Rao Kosaraju Dblpkxsraokosaraju}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Huffman coding with unequal letter costs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Approximating the smallest grammar: Kolmogorov complexity in natural models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Limits to list decodability of linear codes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Near-optimal linear-time codes for unique decoding and new list-decodable codes over smaller alphabets",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpkxsraokosaraju": "k/SRaoKosaraju",
+  "Dblphexidi": "74/838",
+  "Dblprxjohnhreif": "r/JohnHReif",
+  "Dblpsxpaulgspirakis": "s/PaulGSpirakis",
+  "Dblpacxfbge": "02/5164",
+  "Dblpmxgarylmiller": "m/GaryLMiller",
+  "Dblprxsrao": "r/SRao",
+  "Dblpbxsamuelrbuss": "b/SamuelRBuss",
+  "Dblptxmikkelthorup": "t/MikkelThorup",
+  "Dblpaxpankajkagarwal": "a/PankajKAgarwal",
+  "Dblpcxannecondon": "c/AnneCondon",
+  "Dblpsxmichaelesaks": "s/MichaelESaks"
+ }
+}

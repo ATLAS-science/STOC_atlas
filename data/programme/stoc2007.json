@@ -1,0 +1,628 @@
+{
+ "year": 2007,
+ "source": "https://acm-stoc.org/stoc2007/stocprog07.pdf",
+ "read": "2026-12-23",
+ "note": "The plenary talks of the Federated Computing Research Conference (FCRC), common to all its meetings, are not listed here. The Knuth Prize Lecture of Nancy Lynch is printed in the proceedings; the talk itself was moved to FOCS 2007. The chairs are those of the preliminary programme.",
+ "sessions": [
+  {
+   "title": "Turing Award Lecture",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Turing Award Lecture",
+     "authors": [
+      "Frances E. Allen {Frances E. Allen Dblpaxfeallen}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Knuth Prize Lecture",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Distributed computing theory: algorithms, impossibility results, models, and proofs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 1A: Crypto",
+   "chairs": [
+    "Russell Impagliazzo {Russell Impagliazzo Dblpixrimpagliazzo}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Statistically-hiding commitment from any one-way function",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On achieving the \"best of both worlds\" in secure multiparty computation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Zero-knowledge from secure multiparty computation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 1B: Geometry",
+   "chairs": [
+    "Vijaya Ramachandran {Vijaya Ramachandran Dblpajxfbbd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Voronoi diagrams in n·2osqrt(lg lg n) time",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lower bounds for 2-dimensional range counting",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Combinatorial complexity in O-minimal geometry",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2A: Fourier algorithms",
+   "chairs": [
+    "Uriel Feige {Uriel Feige Dblpfxurielfeige}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Faster integer multiplication",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fourier meets möbius: fast subset convolution",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2B: Privacy",
+   "chairs": [
+    "Valerie King {Valerie King Dblpkxvalerieking}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Smooth sensitivity and sampling in private data analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The price of privacy and the limits of LP decoding",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3A: Approximation algorithms",
+   "chairs": [
+    "Milena Mihail {Milena Mihail Dblpcbxbdbj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "How to rank with few errors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Approximation algorithms for budgeted learning problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An approximation algorithm for max-min fair allocation of indivisible goods",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Simple deterministic approximation algorithms for counting matchings",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3B: Networks and distributed algorithms",
+   "chairs": [
+    "Michel Goemans {Michel X. Goemans Dblpgxmichelxgoemans}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On the submodularity of influence in social networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "First to market is not everything: an analysis of preferential attachment with fitness",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Stability of the max-weight routing and scheduling protocol in dynamic networks and at critical loads",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tight bounds for asynchronous randomized consensus",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4A: Hardness of approximation",
+   "chairs": [
+    "Ryan O'Donnell {Ryan O'Donnell Dblpdexfjgf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Hardness of routing with congestion in directed graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Polynomial flow-cut gaps and hardness of directed cut problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Balanced max 2-sat might not be the hardest",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 3-query PCP over integers",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4B: Systems of equations",
+   "chairs": [
+    "Robert Kleinberg {Robert Kleinberg Dblpkxrdkleinberg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Iteratively constructing preconditioners via the conjugate gradient method",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the convergence of Newton's method for monotone systems of polynomial equations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A combinatorial, primal-dual approach to semidefinite programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "One sketch for all: fast algorithms for compressed sensing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6A",
+   "chairs": [
+    "Leonard Schulman {Leonard J. Schulman Dblpfdxehef}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The condition number of a randomly perturbed matrix",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Balanced allocations: the weighted case",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards 3-query locally decodable codes of subexponential length",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6B: Circuit complexity",
+   "chairs": [
+    "Eric Allender {Eric Allender Dblpaxeallender}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Circuit lower bounds for Merlin-Arthur classes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Interpolation of depth-3 arithmetic circuits with two multiplication gates",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Separating AC0 from depth-2 majority circuits",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7A: Lovasz-Schrijver relaxations",
+   "chairs": [
+    "Martin Grohe {Martin Grohe Dblpgxmgrohe}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Tight integrality gaps for Lovasz-Schrijver LP relaxations of vertex cover and max cut",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Rank complexity gap for Lovász-Schrijver and Sherali-Adams proof systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7B: Data structures",
+   "chairs": [
+    "Vijaya Ramachandran {Vijaya Ramachandran Dblpajxfbbd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Linear probing with constant independence",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal suffix selection",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8A: Game theory",
+   "chairs": [
+    "Robert Kleinberg {Robert Kleinberg Dblpkxrdkleinberg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Limitations of VCG-based mechanisms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The communication complexity of uncoupled nash equilibrium procedures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Proportional response dynamics leads to market equilibrium",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Eisenberg-Gale markets: algorithms and structural properties",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8B: Exact algorithms",
+   "chairs": [
+    "Chandra Chekuri {Chandra Chekuri Dblpicxdcbc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Interval completion with few edges",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Computing crossing number in linear time",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Terminal backup, 3D matching, and covering cubic graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Holographic algorithms: from art to science",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 9A: Probabilistic proof systems",
+   "chairs": [
+    "Salil Vadhan {Salil P. Vadhan Dblpvxspvadhan}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Parallel repetition: simplifications and the no-signaling case",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An efficient parallel repetition theorem for Arthur-Merlin games",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Verifying and decoding in constant depth",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Low-end uniform hardness vs. randomness tradeoffs for AM",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 9B: Approximate counting + lattices",
+   "chairs": [
+    "Milena Mihail {Milena Mihail Dblpcbxbdbj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Randomly coloring planar graphs with fewer colors than the maximum degree",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Inapproximability of the Tutte polynomial",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tensor-based hardness of the shortest vector problem to within almost polynomial factors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lattices that admit logarithmic worst-case to average-case connection factors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 10A: Property testing",
+   "chairs": [
+    "Santosh Vempala {Santosh S. Vempala Dblpvxsantoshvempala}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Property testing in hypergraphs and the removal lemma",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Testing k-wise and almost k-wise independence",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Low-degree tests at large distances",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 10B: Quantum computing",
+   "chairs": [
+    "Andris Ambainis {Andris Ambainis Dblphaxfeib}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Exponential separations for one-way quantum communication complexity, with applications to cryptography",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Negative weights make adversaries stronger",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the impossibility of a quantum sieve algorithm for graph isomorphism",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 11A: Online-related algorithms",
+   "chairs": [
+    "Valerie King {Valerie King Dblpkxvalerieking}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Playing games with approximation algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reordering buffers for general metric spaces",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 11B: Quantum computing",
+   "chairs": [
+    "Leonard Schulman {Leonard J. Schulman Dblpfdxehef}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Toward a general theory of quantum games",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Search via quantum walk",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 12A: Exact algorithms",
+   "chairs": [
+    "Michel Goemans {Michel X. Goemans Dblpgxmichelxgoemans}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "All-pairs bottleneck paths for general graphs in truly sub-cubic time",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "More algorithms for all-pairs shortest paths in weighted graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Some new results on node-capacitated packing of A-paths",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Õ(mn) Gomory-Hu tree construction algorithm for unweighted graphs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 12B: Metric embeddings",
+   "chairs": [
+    "Ryan O'Donnell {Ryan O'Donnell Dblpdexfjgf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Uncertainty principles, extractors, and explicit embeddings of l2 into l1",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Vertex cuts, random walks, and dimension reduction in series-parallel graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Local embeddings of metric spaces",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sampling-based dimension reduction for subspace approximation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 13A: Approximation algorithms",
+   "chairs": [
+    "Robert Krauthgamer {Robert Krauthgamer Dblpkxrobertkrauthgamer}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Survivable network design with degree or order constraints",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Approximating minimum bounded degree spanning trees to within one of optimal",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improved approximation for directed cut problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Degree-constrained network flows",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 13B: Lower bounds",
+   "chairs": [
+    "Martin Grohe {Martin Grohe Dblpgxmgrohe}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Lower bounds for randomized read/write stream algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lower bounds in communication complexity based on factorization norms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Constructing non-computable Julia sets",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpaxfeallen": "a/FEAllen",
+  "Dblpixrimpagliazzo": "i/RImpagliazzo",
+  "Dblpajxfbbd": "09/5113",
+  "Dblpfxurielfeige": "f/UrielFeige",
+  "Dblpkxvalerieking": "k/ValerieKing",
+  "Dblpcbxbdbj": "21/1319",
+  "Dblpgxmichelxgoemans": "g/MichelXGoemans",
+  "Dblpdexfjgf": "34/5965",
+  "Dblpkxrdkleinberg": "k/RDKleinberg",
+  "Dblpfdxehef": "53/4745",
+  "Dblpaxeallender": "a/EAllender",
+  "Dblpgxmgrohe": "g/MGrohe",
+  "Dblpicxdcbc": "82/3212",
+  "Dblpvxspvadhan": "v/SPVadhan",
+  "Dblpvxsantoshvempala": "v/SantoshVempala",
+  "Dblphaxfeib": "70/5481",
+  "Dblpkxrobertkrauthgamer": "k/RobertKrauthgamer"
+ }
+}

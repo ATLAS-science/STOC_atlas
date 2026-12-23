@@ -1,0 +1,57 @@
+# STOC 1983
+# source: https://dblp.org/db/conf/stoc/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+An O(n log n) Sorting Network | Miklós Ajtai {Miklós Ajtai Dblpjaxgjeh}; János Komlós {János Komlós Dblpjcxgjff}; Endre Szemerédi {Endre Szemerédi Dblpjexbgbb}
+A Logarithmic Time Sort for Linear Size Networks | John H. Reif {John H. Reif Dblprxjohnhreif}; Leslie G. Valiant {Leslie G. Valiant Dblpvxlesliegvaliant}
+Parallel algorithms for algebraic problems | Joachim von zur Gathen {Joachim von zur Gathen Dblpgxjvzgathen}
+Topological Matching | Quentin F. Stout {Quentin F. Stout Dblpsxquentinfstout}
+Reliable Computation with Cellular Automata | Péter Gács {Péter Gács Dblpgxpgacs}
+Superconcentrators, Generalizers and Generalized Connectors with Limited Depth (Preliminary Version) | Danny Dolev {Danny Dolev Dblpdxdannydolev}; Cynthia Dwork {Cynthia Dwork Dblpidxggbg}; Nicholas Pippenger {Nicholas Pippenger Dblppxnicholaspippenger}; Avi Wigderson {Avi Wigderson Dblpwxaviwigderson}
+Unbounded Fan-in Circuits and Associative Functions | Ashok K. Chandra {Ashok K. Chandra Dblpfgxecgh}; Steven Fortune {Steven Fortune Dblpfxstevenfortune}; Richard J. Lipton {Richard J. Lipton Dblplxrichardjlipton}
+Borel Sets and Circuit Complexity | Michael Sipser {Michael Sipser Dblpsxmichaelsipser}
+A Polynomial Linear Search Algorithm for the N-Dimensional Knapsack Problem | Friedhelm Meyer auf der Heide {Friedhelm Meyer auf der Heide Dblphxfmaufderheide}
+Lower Bounds for Algebraic Computation Trees (Preliminary Report) | Michael Ben-Or {Michael Ben-Or Dblpccxgebg}
+Bounds for Width Two Branching Programs | Allan Borodin {Allan Borodin Dblpacxfbge}; Danny Dolev {Danny Dolev Dblpdxdannydolev}; Faith E. Fich {Faith E. Fich Dblpfxfefich}; Wolfgang J. Paul {Wolfgang J. Paul Dblpbfxbfhc}
+Multi-Party Protocols | Ashok K. Chandra {Ashok K. Chandra Dblpfgxecgh}; Merrick L. Furst {Merrick L. Furst Dblpifxcfjd}; Richard J. Lipton {Richard J. Lipton Dblplxrichardjlipton}
+New Bounds for Parallel Prefix Circuits | Faith E. Fich {Faith E. Fich Dblpfxfefich}
+Exponential Lower Bounds for Restricted Monotone Circuits | Leslie G. Valiant {Leslie G. Valiant Dblpvxlesliegvaliant}
+The Complexity of Approximate Counting (Preliminary Version) | Larry J. Stockmeyer {Larry J. Stockmeyer Dblpeaxiaf}
+Two Nonlinear Lower Bounds | Pavol Duris {Pavol Duris Dblpagxebcj}; Zvi Galil {Zvi Galil Dblpgxzvigalil}; Wolfgang J. Paul {Wolfgang J. Paul Dblpbfxbfhc}; Rüdiger Reischuk {Rüdiger Reischuk Dblprxrreischuk}
+On Notions of Information Transfer in VLSI Circuits | Alfred V. Aho {Alfred V. Aho Dblpaxavaho}; Jeffrey D. Ullman {Jeffrey D. Ullman Dblpuxjeffreydullman}; Mihalis Yannakakis {Mihalis Yannakakis Dblpyxmihalisyannakakis}
+Solvability by Radicals is in Polynomial Time | Susan Landau {Susan Landau Dblpeexgjgf}; Gary L. Miller {Gary L. Miller Dblpmxgarylmiller}
+On the Diameter of Permutation Groups | James R. Driscoll {James R. Driscoll Dblphaxeghb}; Merrick L. Furst {Merrick L. Furst Dblpifxcfjd}
+Normal Forms for Trivalent Graphs and Graphs of Bounded Valence | Martin Fürer {Martin Fürer Dblpabxfbhg}; Walter Schnyder {Walter Schnyder Dblpcfxcecc}; Ernst Specker {Ernst Specker Dblpjexbcaj}
+Canonical Labeling of Graphs | László Babai {László Babai Dblpbxlaszlobabai}; Eugene M. Luks {Eugene M. Luks Dblpccxgfhf}
+How to Generate Random Integers with Known Factorization | Eric Bach {Eric Bach Dblpbxericbach}
+Factoring Multivariate Polynomials over Finite Fields (Extended Abstract) | Arjen K. Lenstra {Arjen K. Lenstra Dblpfixbfjb}
+Improved Algorithms for Integer Programming and Related Lattice Problems | Ravi Kannan {Ravi Kannan Dblpkxravikannan}
+Retraction: A New Approach to Motion-Planning (Extended Abstract) | Colm Ó'Dúnlaing {Colm Ó'Dúnlaing Dblpaixgdie}; Micha Sharir {Micha Sharir Dblpsxmichasharir}; Chee-Keng Yap {Chee-Keng Yap Dblpyxcheekengyap}
+Primitives for the Manipulation of General Subdivisions and the Computation of Voronoi Diagrams | Leonidas J. Guibas {Leonidas J. Guibas Dblpgxleonidasjguibas}; Jorge Stolfi {Jorge Stolfi Dblpcaxfbdj}
+Self-Adjusting Binary Trees | Daniel Dominic Sleator {Daniel Dominic Sleator Dblpsxdanieldominicsleator}; Robert Endre Tarjan {Robert Endre Tarjan Dblptxrobertendretarjan}
+A Linear-Time Algorithm for a Special Case of Disjoint Set Union | Harold N. Gabow {Harold N. Gabow Dblpgxharoldngabow}; Robert Endre Tarjan {Robert Endre Tarjan Dblptxrobertendretarjan}
+Data Structures for On-Line Updating of Minimum Spanning Trees (Preliminary Version) | Greg N. Frederickson {Greg N. Frederickson Dblpfxgregnfrederickson}
+A 3-Space Partition and Its Applications (Extended Abstract) | F. Frances Yao {F. Frances Yao Dblpyxffyao}
+Unary Inclusion Dependencies have Polynomial Time Inference Problems (Extended Abstract) | Paris C. Kanellakis {Paris C. Kanellakis Dblpkxparisckanellakis}; Stavros S. Cosmadakis {Stavros S. Cosmadakis Dblpebxcagd}; Moshe Y. Vardi {Moshe Y. Vardi Dblpvxmosheyvardi}
+On the Extremely Fair Treatment of Probabilistic Algorithms | Amir Pnueli {Amir Pnueli Dblppxamirpnueli}
+A Probabilistic PDL | Dexter Kozen {Dexter Kozen Dblpkxdexterkozen}
+A Decidable Propositional Probabilistic Dynamic Logic | Yishai A. Feldman {Yishai A. Feldman Dblpcbxfhbe}
+A Logic to Reason about Likelihood | Joseph Y. Halpern {Joseph Y. Halpern Dblphxjosephyhalpern}; Michael O. Rabin {Michael O. Rabin Dblprxmorabin}
+A Characterization of Hoare's Logic for Programs with Pascal-like Procedures | Ernst-Rüdiger Olderog {Ernst-Rüdiger Olderog Dblpoxernstrudigerolderog}
+A Complexity Theoretic Approach to Randomness | Michael Sipser {Michael Sipser Dblpsxmichaelsipser}
+Speedups of Deterministic Machines by Synchronous Parallel Machines | Patrick W. Dymond {Patrick W. Dymond Dblpigxhabh}; Martin Tompa {Martin Tompa Dblptxmartintompa}
+Alternation and the Power of Nondeterminism | Ravi Kannan {Ravi Kannan Dblpkxravikannan}
+Languages Which Capture Complexity Classes (Preliminary Report) | Neil Immerman {Neil Immerman Dblpixneilimmerman}
+The Random Access Hierarchy (Preliminary Report) | Dale Myers {Dale Myers Dblpfaxeceh}
+Iterated Pushdown Automata and Complexity Classes | Joost Engelfriet {Joost Engelfriet Dblpexjoostengelfriet}
+Unique Decomposability of Shuffled Strings: A Formal Treatment of Asynchronous Time-Multiplexed Communication | Kazuo Iwama {Kazuo Iwama Dblpgfxegid}
+Sparse Sets in NP-P: EXPTIME versus NEXPTIME | Juris Hartmanis {Juris Hartmanis Dblpiexfgfg}; Vivian Sewelson {Vivian Sewelson Dblphdxefg}; Neil Immerman {Neil Immerman Dblpixneilimmerman}
+Some Structural Properties of Polynomial Reducibilities and Sets in NP | Paul Young {Paul Young Dblpajxfefa}
+On Breaking Generalized Knapsack Public Key Cryptosystems | Leonard M. Adleman {Leonard M. Adleman Dblpaxleonardmadleman}
+How Discreet is the Discrete Log? | Douglas L. Long {Douglas L. Long Dblpfixdhbc}; Avi Wigderson {Avi Wigderson Dblpwxaviwigderson}
+On the Cryptographic Security of Single RSA Bits | Michael Ben-Or {Michael Ben-Or Dblpccxgebg}; Benny Chor {Benny Chor Dblphexdega}; Adi Shamir {Adi Shamir Dblpsxadishamir}
+Strong Signature Schemes | Shafi Goldwasser {Shafi Goldwasser Dblpgxshafigoldwasser}; Silvio Micali {Silvio Micali Dblpejxfggb}; Andrew Chi-Chih Yao {Andrew Chi-Chih Yao Dblpyxandrewchichihyao}
+How to Exchange (Secret) Keys (Extended Abstract) | Manuel Blum {Manuel Blum Dblpbxmanuelblum}
+An Efficient Reduction Technique for Degree-Constrained Subgraph and Bidirected Network Flow Problems | Harold N. Gabow {Harold N. Gabow Dblpgxharoldngabow}
+Transitive Orientation in O(n²) Time | Jeremy P. Spinrad {Jeremy P. Spinrad Dblpsxjeremyspinrad}
+Probabilistic Analysis of Bandwidth Minimization Algorithms | Jonathan S. Turner {Jonathan S. Turner Dblptxjonathansturner}
+An Approximation Algorithm for Manhattan Routing (Extended Abstract) | Brenda S. Baker {Brenda S. Baker Dblpebxgahg}; Sandeep N. Bhatt {Sandeep N. Bhatt Dblpfdxebhb}; Frank Thomson Leighton {Frank Thomson Leighton Dblplxfrankthomsonleighton}

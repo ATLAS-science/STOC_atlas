@@ -1,0 +1,34 @@
+# STOC 1977
+# source: https://dblp.org/db/conf/stoc/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Finding a Minimum Circuit in a Graph | Alon Itai {Alon Itai Dblpchxdjbe}
+An Omega(n^2 log n) Lower Bound to the Shortest Paths Problem | Andrew Chi-Chih Yao {Andrew Chi-Chih Yao Dblpyxandrewchichihyao}; David Avis {David Avis Dblpaxdavidavis}; Ronald L. Rivest {Ronald L. Rivest Dblprxronaldlrivest}
+Reference Machines Require Non-linear Time to Maintain Disjoint Sets | Robert Endre Tarjan {Robert Endre Tarjan Dblptxrobertendretarjan}
+Fast Probabilistic Algorithms for Hamiltonian Circuits and Matchings | Dana Angluin {Dana Angluin Dblpbexcgh}; Leslie G. Valiant {Leslie G. Valiant Dblpvxlesliegvaliant}
+The Complexity of Priority Queue Maintenance | Mark R. Brown {Mark R. Brown Dblpiexejac}
+A New Representation for Linear Lists | Leonidas J. Guibas {Leonidas J. Guibas Dblpgxleonidasjguibas}; Edward M. McCreight {Edward M. McCreight Dblpfixcbhi}; Michael F. Plass {Michael F. Plass Dblpdfxchad}; Janet R. Roberts {Janet R. Roberts Dblpjexcfif}
+The Decidability of the Reachability Problem for Vector Addition Systems (Preliminary Version) | George S. Sacerdote {George S. Sacerdote Dblpeixdagg}; Richard L. Tenney {Richard L. Tenney Dblpffxjae}
+Optimal Implementation of Conjunctive Queries in Relational Data Bases | Ashok K. Chandra {Ashok K. Chandra Dblpfgxecgh}; Philip M. Merlin {Philip M. Merlin Dblpdgxdcec}
+Economical Solutions for the Critical Section Problem in a Distributed System (Extended Abstract) | Gary L. Peterson {Gary L. Peterson Dblpfgxcgbb}; Michael J. Fischer {Michael J. Fischer Dblpfxmichaeljfischer}
+Nonserial Dynamic Programming Is Optimal | Arnie Rosenthal {Arnie Rosenthal Dblprxarnonrosenthal}
+Universal Classes of Hash Functions (Extended Abstract) | Larry Carter {Larry Carter Dblpcxlarrycarter}; Mark N. Wegman {Mark N. Wegman Dblpjjxjf}
+The Analysis of an Improved Hashing Technique | Gaston H. Gonnet {Gaston H. Gonnet Dblpgxgastonhgonnet}; J. Ian Munro {J. Ian Munro Dblpmxjianmunro}
+Iteration Theorems for LL(k) Languages | John C. Beatty {John C. Beatty Dblpbxjohncbeatty}
+A Comparison of Instruction Sets for Stack Machines | Bhaskaram Prabhala {Bhaskaram Prabhala Dblpcaxcifg}; Ravi Sethi {Ravi Sethi Dblpdexdacg}
+Graph Isomorphism, General Remarks | Gary L. Miller {Gary L. Miller Dblpmxgarylmiller}
+Reducibility, Randomness, and Intractability | Leonard M. Adleman {Leonard M. Adleman Dblpaxleonardmadleman}; Kenneth L. Manders {Kenneth L. Manders Dblpidxfiej}
+Complexity of Finitely Presented Algebras | Dexter Kozen {Dexter Kozen Dblpkxdexterkozen}
+Computations with a Restricted Number of Nondeterministic Steps (Extended Abstract) | Chandra M. R. Kintala {Chandra M. R. Kintala Dblpdfxdiii}; Patrick C. Fischer {Patrick C. Fischer Dblpjcxbgga}
+Polynomial Reducibilities and Upward Diagonalizations | István Simon {István Simon Dblphbxfgfh}; John Gill {John Gill Dblpgfxddfd}
+On Feasible Numbers (Preliminary Version) | Janos Simon {Janos Simon Dblpgjxdhdc}
+Separating Tape Bounded Auxiliary Pushdown Automata Classes | Ivan Hal Sudborough {Ivan Hal Sudborough Dblpsxihsudborough}
+On Time Hierarchies | Wolfgang J. Paul {Wolfgang J. Paul Dblpbfxbfhc}
+Relations Between Diagonalization, Proof Systems, and Complexity Gaps (Preliminary Version) | Juris Hartmanis {Juris Hartmanis Dblpiexfgfg}
+Efficient Reducibility Between Programming Systems: Preliminary Report | Nancy A. Lynch {Nancy A. Lynch Dblplxnancyalynch}; Edward K. Blum {Edward K. Blum Dblpbxedwardkblum}
+New Real-Time Simulations of Multihead Tape Units | Benton L. Leong {Benton L. Leong Dblpabxegbb}; Joel I. Seiferas {Joel I. Seiferas Dblpsxjoeliseiferas}
+A Complete Axiomatic System for Proving Deductions about Recursive Programs | David Harel {David Harel Dblphxdavidharel}; Amir Pnueli {Amir Pnueli Dblppxamirpnueli}; Jonathan Stavi {Jonathan Stavi Dblphcxeffi}
+Computability and Completeness in Logics of Programs (Preliminary Report) | David Harel {David Harel Dblphxdavidharel}; Albert R. Meyer {Albert R. Meyer Dblpmxarmeyer}; Vaughan R. Pratt {Vaughan R. Pratt Dblppxvrpratt}
+On the Theory of Programming Logics | Robert L. Constable {Robert L. Constable Dblpcxrobertlconstable}
+Propositional Modal Logic of Programs (Extended Abstract) | Michael J. Fischer {Michael J. Fischer Dblpfxmichaeljfischer}; Richard E. Ladner {Richard E. Ladner Dblplxreladner}
+Subtree Replacement Systems: A Unifying Theory for Recursive Equations, LISP, Lucid and Combinatory Logic | Mike O'Donnell {Mike O'Donnell Dblpehxdad}
+Parameter-Passing Mechanisms and Nondeterminism | Matthew Hennessy {Matthew Hennessy Dblphxmatthewhennessy}; Edward A. Ashcroft {Edward A. Ashcroft Dblpigxgadj}

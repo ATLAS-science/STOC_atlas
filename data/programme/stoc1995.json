@@ -1,0 +1,633 @@
+{
+ "year": 1995,
+ "source": "https://acm-stoc.org/stoc1995/program.pdf",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Invited talk I",
+   "chairs": [
+    "Richard Karp {Richard M. Karp Dblpkxrichardmkarp}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "What do we know about the Metropolis algorithm?",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Invited talk II",
+   "chairs": [
+    "Allan Borodin {Allan Borodin Dblpacxfbge}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Two Steiner tree packing problems (Extended Abstract)",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Panel of the Theory of Computer Science Working Group",
+   "chairs": [
+    "Richard Karp {Richard M. Karp Dblpkxrichardmkarp}"
+   ],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Theory of Computer Science Working Group panel discussion",
+     "authors": [
+      "Richard Karp {Richard M. Karp Dblpkxrichardmkarp} [moderator]"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 1A",
+   "chairs": [
+    "Madhu Sudan {Madhu Sudan Dblpsxmadhusudan}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Improved approximation algorithms for uniform connectivity problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A randomized fully polynomial time approximation scheme for the all terminal network reliability problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adding multiple cost constraints to combinatorial optimization problems, with applications to multicommodity flows",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Approximations for the disjoint paths problem in high-diameter planar networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 1B",
+   "chairs": [
+    "Michael Ben Or {Michael Ben-Or Dblpccxgebg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Secure hypergraphs: privacy from partial broadcast (Extended Abstract)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Incremental cryptography and application to virus protection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Provably secure session key distribution: the three party case",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Security of quantum protocols against coherent measurements",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2A",
+   "chairs": [
+    "Andrei Broder {Andrei Z. Broder Dblpajxedab}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient stopping rules for Markov chains",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A computational view of population genetics",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2B",
+   "chairs": [
+    "Hal Gabow {Harold N. Gabow Dblpgxharoldngabow}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Persistent lists with catenation via recursive slow-down",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On data structures and asymmetric communication complexity",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3A",
+   "chairs": [
+    "Neil Immerman {Neil Immerman Dblpixneilimmerman}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A lower bound for integer multiplication with read-once branching programs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Symmetric logspace is closed under complement",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A nearly optimal time-space lower bound for directed st-connectivity on the NNJAG model",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3B",
+   "chairs": [
+    "Hal Gabow {Harold N. Gabow Dblpgxharoldngabow}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fast protein folding in the hydrophobic-hydrophilic model within three-eights of optimal (Extended Abstract)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Large-scale assembly of DNA strings and space-efficient construction of suffix trees",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Transforming cabbage into turnip: polynomial algorithm for sorting signed permutations by reversals",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4A",
+   "chairs": [
+    "Michael Ben Or {Michael Ben-Or Dblpccxgebg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "How many queries are needed to learn?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Polynomial bounds for VC dimension of sigmoidal neural networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Additive versus exponentiated gradient updates for linear prediction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Fourier spectrum of monotone functions (Extended Abstract)",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4B",
+   "chairs": [
+    "Andrei Broder {Andrei Z. Broder Dblpajxedab}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Stochastic contention resolution with short delays",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel randomized load balancing (Preliminary Version)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bounding delays in packet-routing networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Many-to-one packet routing on grids (Extended Abstract)",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5A",
+   "chairs": [
+    "Christos Papadimitriou {Christos H. Papadimitriou Dblppxchpapadimitriou}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Improved approximations of packing and covering problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improved approximation guarantees for minimum-weight k-trees and prize-collecting salesmen",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Polynomial time approximation schemes for dense instances of NP-hard problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A constant-factor approximation for the k-MST problem in the plane",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5B",
+   "chairs": [
+    "Moshe Vardi {Moshe Y. Vardi Dblpvxmosheyvardi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The relative complexity of NP search problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Descriptive complexity theory over the real numbers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Average-case completeness of a word problem for groups",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On real Turing machines that toss coins",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6A",
+   "chairs": [
+    "Christos Papadimitriou {Christos H. Papadimitriou Dblppxchpapadimitriou}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Motion planning for a steering-constrained robot through moderate obstacles",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Randomized query processing in robot path planning (Extended Abstract)",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6B",
+   "chairs": [
+    "Moshe Vardi {Moshe Y. Vardi Dblpvxmosheyvardi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Distinguishing tests for nondeterministic and probabilistic machines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "What's decidable about hybrid automata?",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7A",
+   "chairs": [
+    "Michael Ben Or {Michael Ben-Or Dblpccxgebg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Linear-time encodable and decodable error-correcting codes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Subquadratic-time factoring of polynomials over finite fields",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Testing multivariate linear functions: overcoming the generator bottleneck",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 7B",
+   "chairs": [
+    "Ketan Mulmuley {Ketan Mulmuley Dblpebxcbjg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A tight lower bound for searching a sorted array",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sorting in linear time?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lower bounds for sorting networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8A",
+   "chairs": [
+    "Madhu Sudan {Madhu Sudan Dblpsxmadhusudan}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A parallel repetition theorem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Impossibility results for recycling random bits in two-prover proof systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Knowledge on the average-perfect, statistical and logarithmic",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Explicit dispersers with polylog degree",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 8B",
+   "chairs": [
+    "Hal Gabow {Harold N. Gabow Dblpgxharoldngabow}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Euclidean spanners: short, thin, and lanky",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Short length versions of Menger's theorem (Extended Abstract)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A 2-level cactus model for the system of minimum and minimum+1 edge-cuts in a graph and its incremental maintenance",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Randomized dynamic graph algorithms with polylogarithmic time per operation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 9A",
+   "chairs": [
+    "Andrei Broder {Andrei Z. Broder Dblpajxedab}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Bubbles: adaptive routing scheme for high-speed dynamic networks (Extended Abstract)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Wait-free made fast (Extended Abstract)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tight analyses of two local load balancing algorithms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Log-space polynomial end-to-end communication",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 9B",
+   "chairs": [
+    "Neil Immerman {Neil Immerman Dblpixneilimmerman}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Monotone circuits for connectivity have depth (log n)2-o(1) (Extended Abstract)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lower bounds for cutting planes proofs with small coefficients",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "More on the complexity of negation-limited circuits",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On randomized one-round communication complexity",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 10A",
+   "chairs": [
+    "Allan Borodin {Allan Borodin Dblpacxfbge}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Bounding the power of preemption in randomized scheduling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bandwidth allocation with preemption",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Randomized and multipointer paging with locality of reference",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 10B",
+   "chairs": [
+    "Christos Papadimitriou {Christos H. Papadimitriou Dblppxchpapadimitriou}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Randomized graph products, chromatic numbers, and Lovasz theta-function",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The k-Steiner ratio in graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Recognition of graphs with threshold dimension two",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 11A",
+   "chairs": [
+    "Ketan Mulmuley {Ketan Mulmuley Dblpebxcbjg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Geometric lower bounds for parametric matroid optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Computing faces in segment and simplex arrangements (Preliminary Version)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Delaunay based numerical method for three dimensions: generation, formulation, and partition",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 11B",
+   "chairs": [
+    "Richard Karp {Richard M. Karp Dblpkxrichardmkarp}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A fully-dynamic data structure for external substring search (Extended Abstract)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "String matching in Lempel-Ziv compressed strings",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Work-time-optimal parallel algorithms for string problems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 12A",
+   "chairs": [
+    "Allan Borodin {Allan Borodin Dblpacxfbge}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On the complexity of bilinear forms: dedicated to the memory of Jacques Morgenstern",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lower bounds for off-line range searching",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 12B",
+   "chairs": [
+    "Madhu Sudan {Madhu Sudan Dblpsxmadhusudan}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Optimal (up to polylog factors) sequential and parallel algorithms for approximating complex polynomial zeros",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Work efficient parallel solution of Toeplitz systems and polynomial GCD",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpkxrichardmkarp": "k/RichardMKarp",
+  "Dblpacxfbge": "02/5164",
+  "Dblpsxmadhusudan": "s/MadhuSudan",
+  "Dblpccxgebg": "22/6416",
+  "Dblpajxedab": "09/4301",
+  "Dblpgxharoldngabow": "g/HaroldNGabow",
+  "Dblpixneilimmerman": "i/NeilImmerman",
+  "Dblppxchpapadimitriou": "p/CHPapadimitriou",
+  "Dblpvxmosheyvardi": "v/MosheYVardi",
+  "Dblpebxcbjg": "41/2196"
+ }
+}

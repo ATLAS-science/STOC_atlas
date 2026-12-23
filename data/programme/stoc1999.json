@@ -1,0 +1,561 @@
+{
+ "year": 1999,
+ "source": "https://acm-stoc.org/stoc1999/schedule.txt",
+ "read": "2026-12-23",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Plenary talk",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Testing Global Properties using Random, Local Data: the Paleontologist approach to computer science",
+     "authors": [
+      "Shafi Goldwasser {Shafi Goldwasser Dblpgxshafigoldwasser}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Session 1A",
+   "chairs": [
+    "Lenore Cowen {Lenore Cowen Dblpcxlenorecowen}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Constant-Factor Approximation Algorithm for the k-Median Problem (Extended Abstract)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Polynomial Combinatorial Algorithm for Generalized Minimum Cost Flow",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Near-Optimal Hardness Results and Approximation Algorithms for Edge-Disjoint Paths and Related Problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "All Pairs Lightest Shortest Paths",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unique Maximum Matching Algorithms",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 1B",
+   "chairs": [
+    "Sorin Istrail {Sorin Istrail Dblpfjxega}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "PCP Characterizations of NP: Towards a Polynomially-Small Error-Probability",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast Approximate PCPs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Approximate Testing with Relative Error",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improved Upper Bounds on Information-Theoretic Private Information Retrieval (Extended Abstract)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "One-Way Functions Are Essential for Single-Server Private Information Retrieval",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2A",
+   "chairs": [
+    "Ronald Fagin {Ronald Fagin Dblpfxronaldfagin}",
+    "Jon Kleinberg {Jon M. Kleinberg Dblpkxjonmkleinberg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On targeting Markov segments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploiting Regularities in Web Traffic Patterns for Cache Replacement",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal Buy-and-Hold Strategies for Financial Markets with Bounded Daily Returns",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Algorithmic Mechanism Design (Extended Abstract)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scheduling in the Dark",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scheduling Data Transfers in a Network and the Set Scheduling Problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Minimizing the Flow Time Without Migration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Stability of Adaptive and Non-Adaptive Packet Routing Policies in Adversarial Queueing Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "From Static to Dynamic Routing: Efficient Transformations of Store-and-Forward Protocols",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 2B",
+   "chairs": [
+    "Amos Fiat {Amos Fiat Dblpagxije}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Construction of Extractors Using Pseudo-Random Generators (Extended Abstract)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Extracting all the Randomness and Reducing the Error in Trevisan's Extractors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On Recycling the Randomness of States in Space Bounded Computation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Security-Preserving Hardness-Amplification for Any Regular One-Way Function",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Chinese Remaindering with Errors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Displacement Approach to Efficient Decoding of Algebraic-Geometric Codes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Oblivious Transfer and Polynomial Evaluation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Secure Computation with Honest-Looking Parties: What If Nobody Is Truly Honest? (Extended Abstract)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bit Complexity of Breaking and Achieving Symmetry in Chains and Rings (Extended Abstract)",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3A",
+   "chairs": [
+    "Jon Kleinberg {Jon M. Kleinberg Dblpkxjonmkleinberg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Lifting Markov Chains to Speed up Mixing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Faster Mixing via Average Conductance",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Majorizing Estimators and the Approximation of #P-Complete Problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Molecular Scale Heat Engines and Scalable Quantum Computation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Quantum Fourier Sampling Simplified",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 3B",
+   "chairs": [
+    "Shang-Hua Teng {Shang-Hua Teng Dblptxshanghuateng}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Optimal Bounds for the Predecessor Problem",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Lower Bound on the Complexity of Approximate Nearest-Neighbor Searching on the Hamming Cube",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lower Bounds for High Dimensional Nearest Neighbor Search and Related Problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lower Bounds for Leader Election and Collective Coin-Flipping in the Perfect Information Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Theorem on Sensitivity and Applications in Private Computation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4A",
+   "chairs": [
+    "Shang-Hua Teng {Shang-Hua Teng Dblptxshanghuateng}",
+    "Lenore Cowen {Lenore Cowen Dblpcxlenorecowen}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Exponential Separation of Quantum and Classical Communication Complexity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Undecidability on Quantum Finite Automata",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dense Quantum Coding and a Lower Bound for 1-Way Quantum Automata",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Quantum Query Complexity of Approximating the Median and Related Statistics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sublinear Time Algorithms for Metric Space Problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Subquadratic Approximation Algorithms for Clustering Problems in High Dimensional Spaces",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Covering Rectilinear Polygons with Axis-Parallel Rectangles",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Compact Grid Layouts of Multi-Level Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Complexity of Graph Partition Problems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 4B",
+   "chairs": [
+    "Phil Gibbons {Phillip B. Gibbons Dblpgxphillipbgibbons}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Makespan Minimization in Job Shops: A Polynomial Time Approximation Scheme",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A PTAS for Minimizing the Weighted Sum of Job Completion Times on Parallel Machines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improved Approximation Schemes for Scheduling Unrelated Parallel Machines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Polynomial Time Approximation Scheme for General Multiprocessor Job Scheduling (Extended Abstract)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Finding Similar Regions in Many Strings",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-Method Dispatching: A Geometric Approach With Applications to String Matching Problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Fully Dynamic Algorithm for Maintaining the Transitive Closure",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Worst-Case and Amortised Optimality in Union-Find (Extended Abstract)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Complexity of the Matrix Eigenproblem",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5A",
+   "chairs": [
+    "Joan Feigenbaum {Joan Feigenbaum Dblpfxjoanfeigenbaum}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Short Proofs are Narrow - Resolution Made Simple",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Complexity of Diophantine Geometry in Low Dimensions (Extended Abstract)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Pseudorandom Generators Without the XOR Lemma (Extended Abstract)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Linear Gaps Between Degrees for the Polynomial Calculus Modulo Distinct Primes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Graph Ramsey Theory and the Polynomial Hierarchy",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Communication Complexity of Pointer Chasing: Applications of Entropy and Sampling",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 5B",
+   "chairs": [
+    "Burkhard Monien {Burkhard Monien Dblpmxburkhardmonien}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Packet Routing with Arbitrary End-to-End Delay Requirements",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Static and Dynamic Evaluation of QoS Properties",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Recovery from Power Outage (Extended Abstract)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Nonmonotonic Phenomena in Packet Routing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Connection Caching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Approximating the Throughput of Multiple Machines Under Real-Time Scheduling",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6A",
+   "chairs": [
+    "Ronald Fagin {Ronald Fagin Dblpfxronaldfagin}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Determinism versus Non-Determinism for Linear Time RAMs (Extended Abstract)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Robust Logics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hypergraph Isomorphism and Structural Equivalence of Boolean Functions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Graph Nonisomorphism has Subexponential Size Proofs Unless the Polynomial-Time Hierarchy Collapses",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Computational Sample Complexity and Attribute-Efficient Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Complexity of Computing Short Linearly Independent Vectors and Short Bases in a Lattice",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Satisfiability of Word Equations with Constants is in NEXPTIME",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hardness and Hierarchy Theorems for Probabilistic Quasi-Polynomial Time",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Inerpolation of Symmetric Functions and a New Type of Combinatorial Design",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Session 6B",
+   "chairs": [
+    "Sorin Istrail {Sorin Istrail Dblpfjxega}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Rounding Algorithms for a Geometric Embedding of Minimum Multiway Cut",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Outward Rotations: A Tool for Rounding Solutions of Semidefinite Programming Relaxations, with Applications to MAX CUT and Other Problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Approximation Schemes for Minimum Latency Problems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Embedding Tree Metrics Into Low Dimensional Euclidean Spaces",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Small Universal Graphs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design Networks with Bounded Pairwise Distance",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Random Sampling of Large Planar Maps and Convex Polyhedra",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Computation of Geodesic Shortest Paths",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Backing Up in Singly Linked Lists",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpgxshafigoldwasser": "g/ShafiGoldwasser",
+  "Dblpcxlenorecowen": "c/LenoreCowen",
+  "Dblpfjxega": "59/460",
+  "Dblpfxronaldfagin": "f/RonaldFagin",
+  "Dblpkxjonmkleinberg": "k/JonMKleinberg",
+  "Dblpagxije": "06/894",
+  "Dblptxshanghuateng": "t/ShangHuaTeng",
+  "Dblpgxphillipbgibbons": "g/PhillipBGibbons",
+  "Dblpfxjoanfeigenbaum": "f/JoanFeigenbaum",
+  "Dblpmxburkhardmonien": "m/BurkhardMonien"
+ }
+}
