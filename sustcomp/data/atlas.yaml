@@ -1,11 +1,11 @@
-# Settings of the Computational Sustainability atlas. It has no repository of its own: it lives in the folder compsust/ of the STOC atlas,
-# and its page is docs/compsust/ (build: ATLAS_SUB=compsust).
-id: compsust
+# Settings of the Computational Sustainability atlas. It has no repository of its own: it lives in the folder sustcomp/ of the STOC atlas,
+# and its page is docs/sustcomp/ (build: ATLAS_SUB=sustcomp).
+id: sustcomp
 short: "Computational Sustainability"
 name: "Workshop on Computational Sustainability"
 edition_word: workshop
 repo: https://github.com/ATLAS-science/STOC_atlas
-site: https://atlas-science.github.io/STOC_atlas/compsust/
+site: https://atlas-science.github.io/STOC_atlas/sustcomp/
 intro: >-
   Every circle is a person who took part in Computational Sustainability, the Workshop on Computational Sustainability:
   a workshop on computing that helps to save nature and energy.
