@@ -1,0 +1,10 @@
+# Nash Welfare 2019 (1st Nash Welfare), held with STOC 2019
+# source: https://acm-stoc.org/stoc2019/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Nima Anari {Nima Anari Dblpgaxiicb} [organizer]; Jugal Garg {Jugal Garg Dblpaexhigh} [organizer]; Vasilis Gkatzelis {Vasilis Gkatzelis Dblphcxhgaj} [organizer]
+@session Programme | 
+@talk Approximating the Nash Social Welfare with Indivisible Items | Vasilis Gkatzelis {Vasilis Gkatzelis Dblphcxhgaj}
+@talk Nash Social Welfare Beyond Symmetric Agents with Additive Valuations | Jugal Garg {Jugal Garg Dblpaexhigh}
+@talk Nash Social Welfare and Stable Polynomials | Nima Anari {Nima Anari Dblpgaxiicb}

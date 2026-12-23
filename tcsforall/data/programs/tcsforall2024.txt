@@ -1,0 +1,11 @@
+# TCS for All 2024 (7th TCS for All), held with STOC 2024
+# source: https://sigact.org/tcsforall/7th-tcs-for-all-meeting/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Debarati Das {Debarati Das Dblpbefxacejyb} [organizer]; Sumegha Garg {Sumegha Garg Dblpbidxgfee} [organizer]; Elena Grigorescu {Elena Grigorescu Dblpahxbfgc} [organizer]; Barna Saha {Barna Saha Dblpggxdach} [organizer]; Virginia Vassilevska Williams {Virginia Vassilevska Williams Dblpgdxidbj} [organizer]
+@session Programme | 
+@invited Talk prepared by Luca Trevisan, given by Pravesh Kothari and Salil Vadhan | Luca Trevisan {Luca Trevisan Dblptxlucatrevisan}; Pravesh K. Kothari {Pravesh K. Kothari Dblpehxhjde}; Salil P. Vadhan {Salil P. Vadhan Dblpvxspvadhan}
+@talk High Dimensional Expansion and Applications to Direct Product Testing | Mitali Bafna {Mitali Bafna Dblpbiexiefa}
+@talk Rising star talk without a printed title | Shunhua Jiang {Shunhua Jiang Dblpbjixagff}
+@talk On Computing Optimal Representations of Finite Groups | Dhara Thakkar {Dhara Thakkar Dblpdbfxejde}

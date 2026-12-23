@@ -1,0 +1,17 @@
+# Dynamic Algorithms 2022 (1st Dynamic Algorithms), held with STOC 2022
+# source: https://sites.google.com/view/stoc22-dynamic-workshop/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Sayan Bhattacharya {Sayan Bhattacharya Dblpfhxdjah} [organizer]; Thatchaphol Saranurak {Thatchaphol Saranurak Dblpbcdxegje} [organizer]
+@session Programme | 
+@talk Invitation to dynamic algorithms | Sayan Bhattacharya {Sayan Bhattacharya Dblpfhxdjah}; Thatchaphol Saranurak {Thatchaphol Saranurak Dblpbcdxegje}
+@talk Dynamic algorithms and optimization | Richard Peng {Richard Peng Dblpegxhjjh}
+@panel Future directions for dynamic algorithms | Amir Abboud {Amir Abboud Dblpbcjxbgfe}; Sayan Bhattacharya {Sayan Bhattacharya Dblpfhxdjah}; Anupam Gupta {Anupam Gupta Dblpchxcjdb}; Valerie King {Valerie King Dblpkxvalerieking}; Aaron Sidford {Aaron Sidford Dblpbcfxcdcg}
+@talk Dynamic matching algorithms and dynamic matching sparsifiers | David Wajc {David Wajc Dblpjcxbafce}
+@talk Dynamic algebraic algorithms for linear programs | Jan van den Brand {Jan van den Brand Dblpbjgxdhgc}
+@talk Vertex sparsification in dynamic algorithms and beyond | Gramoz Goranci {Gramoz Goranci Dblpbhjxceae}
+@talk Using expanders for dynamic graph algorithms: a survey of tools | Thatchaphol Saranurak {Thatchaphol Saranurak Dblpbcdxegje}
+@talk Dynamic Data Structures in Machine Learning | Omri Weinstein {Omri Weinstein Dblpifxjaga}
+@talk The Lazy-Greedy Path to Efficient Amortised Dynamic Algorithms | Eva Rotenberg {Eva Rotenberg Dblpbdbxgjbb}
+@talk Recent advances in dynamic string algorithms | Tomasz Kociumaka {Tomasz Kociumaka Dblpdixjijc}

@@ -1,0 +1,9 @@
+# One row per programme item of Randomness Extractors. Read by tools/import_items.py.
+year	kind	title	people	source
+2018	session	Organizers		https://acm-stoc.org/stoc2018/
+2018	talk	Organizing committee	Eshan Chattopadhyay [organizer]#117/3135;Gil Cohen [organizer]#25/8727;Xin Li [organizer]#09/1365-6	https://acm-stoc.org/stoc2018/
+2018	session	Programme		https://acm-stoc.org/stoc2018/
+2018	talk	Randomness Extractors: An Introduction	David Zuckerman#z/DZuckerman	https://acm-stoc.org/stoc2018/
+2018	talk	Mergers and Kakeya sets	Zeev Dvir#32/3977	https://acm-stoc.org/stoc2018/
+2018	talk	Quantum-proof extractors	Thomas Vidick#94/6173	https://acm-stoc.org/stoc2018/
+2018	talk	A trio talk: under the hood of new extractor constructions	Eshan Chattopadhyay#117/3135;Gil Cohen#25/8727;Xin Li#09/1365-6	https://acm-stoc.org/stoc2018/

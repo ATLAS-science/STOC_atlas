@@ -1,0 +1,15 @@
+# TCS for All 2020 (3rd TCS for All), held with STOC 2020
+# source: https://sigact.org/tcsforall/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Sofya Raskhodnikova {Sofya Raskhodnikova Dblpbexdgfe} [organizer]; Barna Saha {Barna Saha Dblpggxdach} [organizer]; Virginia Vassilevska Williams {Virginia Vassilevska Williams Dblpgdxidbj} [organizer]
+@session Programme | 
+@invited From Basic Research to Impact | Shafi Goldwasser {Shafi Goldwasser Dblpgxshafigoldwasser}
+@talk Composable Core-sets for the Determinant Maximization Problem | Sepideh Mahabadi {Sepideh Mahabadi Dblpbdaxadii}
+@talk Approximately Counting and Sampling Subgraphs in Sublinear-Time | Talya Eden {Talya Eden Dblpbgbxdjjj}
+@talk Computing Optimal Strategies of Blotto games | Mahsa Derakhshan {Mahsa Derakhshan Dblpbjcxbiah}
+@talk Interdimensional Mechanism Design | Kira Goldner {Kira Goldner Dblpbehxifcj}
+@talk Algorithms and Hardness for Approximating Distance Parameters in Graphs | Nicole Wein {Nicole Wein Dblpcbixfigb}
+@talk Parameterized Guarding of Polygons via CSP | Akanksha Agrawal {Akanksha Agrawal Dblpbeexhiab}
+@talk Finding Algebraic Proofs is NP-Hard | Susanna F. de Rezende {Susanna F. de Rezende Dblpbbhxgaae}

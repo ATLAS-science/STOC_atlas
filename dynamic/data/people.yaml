@@ -1,0 +1,25 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_items.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_items.py (do not edit by hand below this line)
+  - {id: name:aaron-sidford-dblpbcfxcdcg, dblp: "125/2326"}
+  - {id: name:amir-abboud-dblpbcjxbgfe, dblp: "129/1654"}
+  - {id: name:anupam-gupta-dblpchxcjdb, dblp: "27/2931"}
+  - {id: name:david-wajc-dblpjcxbafce, dblp: "92/10524"}
+  - {id: name:eva-rotenberg-dblpbdbxgjbb, dblp: "131/6911"}
+  - {id: name:gramoz-goranci-dblpbhjxceae, dblp: "179/2404"}
+  - {id: name:jan-van-den-brand-dblpbjgxdhgc, dblp: "196/3762"}
+  - {id: name:omri-weinstein-dblpifxjaga, dblp: "85/9060"}
+  - {id: name:richard-peng-dblpegxhjjh, dblp: "46/7997"}
+  - {id: name:sayan-bhattacharya-dblpfhxdjah, dblp: "57/3907"}
+  - {id: name:thatchaphol-saranurak-dblpbcdxegje, dblp: "123/4694"}
+  - {id: name:tomasz-kociumaka-dblpdixjijc, dblp: "38/9892"}
+  - {id: name:valerie-king-dblpkxvalerieking, dblp: "k/ValerieKing"}

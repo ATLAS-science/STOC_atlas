@@ -1,0 +1,9 @@
+# One row per programme item of Computational Thresholds. Read by tools/import_items.py.
+year	kind	title	people	source
+2018	session	Organizers		https://acm-stoc.org/stoc2018/
+2018	talk	Organizing committee	Samuel B. Hopkins [organizer]#130/9053-1;Andrea Montanari [organizer]#83/5094;David Steurer [organizer]#59/254	https://acm-stoc.org/stoc2018/
+2018	session	Programme		https://acm-stoc.org/stoc2018/
+2018	talk	Statistics-vs-information gaps for a selection of problems	Florent Krzakala#25/1282	https://acm-stoc.org/stoc2018/
+2018	talk	Phase transitions in random CSPs	Nike Sun#14/10358	https://acm-stoc.org/stoc2018/
+2018	talk	Complexity of learning in partially specified and semirandom models	Jacob Steinhardt#35/10625	https://acm-stoc.org/stoc2018/
+2018	talk	Sum of squares proofs, bounded (almost) independence, and thresholds for planted problems	Samuel B. Hopkins#130/9053-1	https://acm-stoc.org/stoc2018/

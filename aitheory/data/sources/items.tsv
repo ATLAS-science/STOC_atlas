@@ -1,0 +1,12 @@
+# One row per programme item of Can AI do Theory?. Read by tools/import_items.py.
+year	kind	title	people	source
+2026	session	Organizers		https://pritishkamath.github.io/ai-tcs-stoc-2026/
+2026	talk	Organizing committee	Pritish Kamath [organizer]#83/10084;Pravesh K. Kothari [organizer]#47/7934;Mariana Raykova [organizer]#07/5590-1;Abhradeep Thakurta [organizer]#31/8315;Nikhil Vyas [organizer]#176/1074	https://pritishkamath.github.io/ai-tcs-stoc-2026/
+2026	session	Programme		https://pritishkamath.github.io/ai-tcs-stoc-2026/
+2026	talk	Are We Cooked?	Scott Aaronson#56/1358	https://pritishkamath.github.io/ai-tcs-stoc-2026/
+2026	talk	Some early successes and learnings in LLM-assisted Math and Theory	Prabhakar Raghavan#r/PRaghavan	https://pritishkamath.github.io/ai-tcs-stoc-2026/
+2026	talk	Probability, combinatorics & optimization from GPT-5 to GPT-5.5	Sébastien Bubeck#35/4292	https://pritishkamath.github.io/ai-tcs-stoc-2026/
+2026	talk	The AI Review Process and Beyond	David P. Woodruff#w/DPWoodruff	https://pritishkamath.github.io/ai-tcs-stoc-2026/
+2026	talk	Disproof of the Unit Distance Conjecture	Mark Sellke#207/8338	https://pritishkamath.github.io/ai-tcs-stoc-2026/
+2026	talk	Frontiers of AI for Math and Lean Formalization	Carina Hong#288/1422	https://pritishkamath.github.io/ai-tcs-stoc-2026/
+2026	panel	Panel discussion	Mohammed Abouzaid#429/6888;Yael Tauman Kalai#k/YaelTaumanKalai;Jon M. Kleinberg#k/JonMKleinberg;Raghu Meka#76/1906	https://pritishkamath.github.io/ai-tcs-stoc-2026/

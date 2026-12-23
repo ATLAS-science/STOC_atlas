@@ -1,0 +1,13 @@
+# TCS for All 2022 (5th TCS for All), held with STOC 2022
+# source: https://sigact.org/tcsforall/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Programme | 
+@invited Expansion, PCPs, and high dimensional expansion | Irit Dinur {Irit Dinur Dblpbixdijb}
+@talk On Robust Factorizations of Tensor Graphs | Sami Davies {Sami Davies Dblpccdxfhai}
+@talk Differentially Private Sublinear Algorithms | Tamalika Mukherjee {Tamalika Mukherjee Dblpbifxfgjb}
+@talk Dynamic Matching in Weighted Graphs | Aditi Dudeja {Aditi Dudeja Dblpbhcxdijc}
+@talk Approximate Counting: The Potts and Ising Models | Charlie Carlson {Charlie Carlson Dblpdafxdgdc}
+@talk Deterministic Dynamic Distance Approximation | Yasamin Nazari {Yasamin Nazari Dblpbidxjehc}
+@talk Reproducibility in Learning | Jessica Sorrell {Jessica Sorrell Dblpcccxdchb}
+@panel Panel | Sumegha Garg {Sumegha Garg Dblpbidxgfee}; Noga Ron-Zewi {Noga Ron-Zewi Dblpfexihch}; Sandy Irani {Sandy Irani Dblpixsandyirani}; Shubhangi Saraf {Shubhangi Saraf Dblphfxhcej}; Sepideh Mahabadi {Sepideh Mahabadi Dblpbdaxadii}

@@ -3,14 +3,14 @@
  "workshops_with_programme": 58,
  "papers": 4513,
  "posters": 0,
- "talks": 121,
+ "talks": 122,
  "talks_by_kind": {
   "keynote": 27,
   "invited": 73,
-  "talk": 19,
+  "talk": 20,
   "panel": 2
  },
- "sessions": 890,
+ "sessions": 891,
  "sessions_with_chairs": 849,
  "authors": 4000,
  "people_without_paper": 38,

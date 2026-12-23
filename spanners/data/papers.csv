@@ -1,0 +1,12 @@
+edition,year,kind,title,people,session,track,programme
+1,2016,session,Organizers,,,,spanners2016.txt
+1,2016,talk,Organizing committee,Shiri Chechik (organizer); Michael Dinitz (organizer); Virginia Vassilevska Williams (organizer),Organizers,,spanners2016.txt
+1,2016,session,Programme,,,,spanners2016.txt
+1,2016,talk,A non-geometric approach to geometric spanners,Shay Solomon,Programme,,spanners2016.txt
+1,2016,talk,New Fault-Tolerant Preservers and Spanners,Fabrizio Grandoni,Programme,,spanners2016.txt
+1,2016,talk,On spanning properties of various Delaunay graphs,Prosenjit Bose,Programme,,spanners2016.txt
+1,2016,talk,Near-Optimal Light Spanners,Shiri Chechik,Programme,,spanners2016.txt
+1,2016,talk,Spanners via p-gon distance Delaunay triangulations,Ljubomir Perkovic,Programme,,spanners2016.txt
+1,2016,talk,Understanding Additive Spanners via Distance Preservers,Greg Bodwin,Programme,,spanners2016.txt
+1,2016,talk,Efficient Spanner Construction for Directed Transmission Graphs,Wolfgang Mulzer,Programme,,spanners2016.txt
+1,2016,talk,Approximating Spanners,Michael Dinitz,Programme,,spanners2016.txt

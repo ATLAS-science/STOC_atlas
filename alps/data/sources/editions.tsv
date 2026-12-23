@@ -1,0 +1,4 @@
+# One row per edition of Algorithms with Predictions. Read by tools/import_items.py. own_number 0 = not known.
+n	year	own_number	host	dates	place	web
+1	2020	1	stoc	June 26, 2020	online (planned in Chicago)	https://www.mit.edu/~vakilian/stoc-workshop.html
+2	2022	2	stoc	June 21-24, 2022	Rome, Italy	https://people.csail.mit.edu/indyk/alps.html

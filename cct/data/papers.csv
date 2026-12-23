@@ -1,0 +1,12 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,session,Organizers,,,,cct2025.txt
+1,2025,talk,Organizing committee,Marco Carmosino (organizer); Stefan Grosser (organizer); Neil Thapen (organizer); Iddo Tzameret (organizer),Organizers,,cct2025.txt
+1,2025,session,Programme,,,,cct2025.txt
+1,2025,talk,Introduction: Formulating Complexity Theory as a Collection of Computational Problems,Marco Carmosino,Programme,,cct2025.txt
+1,2025,talk,Introduction: Bounded Arithmetic (with Examples in Formalizing Classical Algorithms),Jiatu Li,Programme,,cct2025.txt
+1,2025,talk,Introduction: Witnessing Theorems - Converting Proofs into Algorithms,Samuel R. Buss,Programme,,cct2025.txt
+1,2025,talk,Introduction: Approximate Counting in Bounded Arithmetic,Emil Jeřábek,Programme,,cct2025.txt
+1,2025,talk,The Proof Analysis Problem,Noel Arteche,Programme,,cct2025.txt
+1,2025,talk,Prime Factorization in Models of PV_1,Ondřej Ježil,Programme,,cct2025.txt
+1,2025,talk,Algorithmic Formulations,R. Ryan Williams,Programme,,cct2025.txt
+1,2025,panel,Future of Constructive Complexity and Logical Foundations,Marco Carmosino (moderator); Samuel R. Buss; Ján Pich; Pavel Pudlák; Iddo Tzameret,Programme,,cct2025.txt

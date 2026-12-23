@@ -1,0 +1,23 @@
+# Settings of the TCS for All (TCS Women) atlas. It has no repository of its own: it lives in the folder tcsforall/ of the STOC atlas,
+# and its page is docs/tcsforall/ (build: ATLAS_SUB=tcsforall).
+id: tcsforall
+short: "TCS for All (TCS Women)"
+name: "TCS for All meeting"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/STOC_atlas
+site: https://atlas-science.github.io/STOC_atlas/tcsforall/
+intro: >-
+  Every circle is a person who took part in TCS for All (TCS Women), the TCS for All meeting:
+  a meeting that supports people who are new in theoretical computer science (TCS) or are few in it, first of all women: young "rising stars" show their results, and known scientists give advice.
+  It has met with STOC every year since 2018; until 2022 it was called TCS Women. Its smaller events at FOCS are not here.
+  The programme has talks only, no written papers, so a line joins people who organized the workshop or gave a talk together.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the programme comes from the pages of the workshop (https://sigact.org/tcsforall/, https://sigact.org/tcsforall/6th-tcs-for-all-meeting/, https://sigact.org/tcsforall/7th-tcs-for-all-meeting/, https://sigact.org/tcsforall/8th-tcs-for-all-meeting/, https://sigact.org/tcsforall/9th-tcs-for-all-meeting/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the organizers of 2022 and the panel moderators.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

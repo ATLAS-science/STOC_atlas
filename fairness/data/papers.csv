@@ -1,0 +1,8 @@
+edition,year,kind,title,people,session,track,programme
+1,2018,session,Organizers,,,,fairness2018.txt
+1,2018,talk,Organizing committee,Cynthia Dwork (organizer); Guy N. Rothblum (organizer),Organizers,,fairness2018.txt
+1,2018,session,Programme,,,,fairness2018.txt
+1,2018,talk,Fundamentals,Cynthia Dwork,Programme,,fairness2018.txt
+1,2018,talk,Composition results for group fairness,Cynthia Dwork,Programme,,fairness2018.txt
+1,2018,talk,Algorithms and hardness results,Michael J. Kearns,Programme,,fairness2018.txt
+1,2018,talk,Fairness in machine learning,Toniann Pitassi,Programme,,fairness2018.txt

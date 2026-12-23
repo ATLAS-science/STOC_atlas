@@ -1,0 +1,9 @@
+# One row per programme item of Clustering. Read by tools/import_items.py.
+year	kind	title	people	source
+2021	session	Organizers		https://sites.google.com/view/clustering-workshop/home
+2021	talk	Organizing committee	Vincent Cohen-Addad [organizer]#136/5814;Frederik Mallmann-Trenn [organizer]#119/4801;Chris Schwiegelshohn [organizer]#48/7183	https://sites.google.com/view/clustering-workshop/home
+2021	session	Programme		https://sites.google.com/view/clustering-workshop/home
+2021	talk	Coresets for Clustering Problems	Melanie Schmidt#67/7224-1	https://sites.google.com/view/clustering-workshop/home
+2021	talk	Hardness of Approximation for Metric Clustering	Karthik C. S.#70/9222	https://sites.google.com/view/clustering-workshop/home
+2021	talk	On Fair Clustering	Sara Ahmadian#31/9507	https://sites.google.com/view/clustering-workshop/home
+2021	talk	Hierarchical Clustering of Graphs	Vaggos Chatziafratis#193/9727	https://sites.google.com/view/clustering-workshop/home

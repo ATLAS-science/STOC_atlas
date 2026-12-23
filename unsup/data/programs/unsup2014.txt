@@ -1,0 +1,13 @@
+# Unsupervised Machine Learning 2014 (1st Unsupervised Machine Learning), held with STOC 2014
+# source: https://acm-stoc.org/stoc2014/tutorials.shtml (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Sanjeev Arora {Sanjeev Arora Dblpaxsarora} [organizer]; Rong Ge {Rong Ge Dblpijxgigjyb} [organizer]; Ankur Moitra {Ankur Moitra Dblpaexjfc} [organizer]
+@session Programme | 
+@talk Intractable problems in unsupervised learning: a new frontier for theoretical CS | Sanjeev Arora {Sanjeev Arora Dblpaxsarora}
+@talk Nonconvex optimization techniques in ML (including deep learning) and their surprising power | Yann LeCun {Yann LeCun Dblplxyannlecun}
+@talk Lower bounds on the performance of polynomial-time algorithms for sparse linear regression | Michael I. Jordan {Michael I. Jordan Dblpjxmichaelijordan}
+@talk Tensor-decomposition based approaches for model fitting | Daniel Hsu {Daniel Hsu Dblphxdanielhsu}
+@talk Provable algorithms for dictionary learning/sparse coding (and analysis of nonconvex heuristics) | Ankur Moitra {Ankur Moitra Dblpaexjfc}
+@talk Provable algorithms for learning some deep nets | Rong Ge {Rong Ge Dblpijxgigjyb}

@@ -1,0 +1,3 @@
+# One row per edition of Online Resource Allocation. Read by tools/import_items.py. own_number 0 = not known.
+n	year	own_number	host	dates	place	web
+1	2024	1	stoc	June 26-28, 2024	Vancouver, Canada	https://sites.google.com/view/online-res-allocation-stoc24

@@ -1,0 +1,5 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:boaz-barak-dblpbxbbarak,Boaz Barak,,0,0,0,0,0,2,0,2017,2017,2017,0,-1,medium,"speaker or session chair only, known by name"
+name:pablo-a-parrilo-dblpajxefg,Pablo A. Parrilo,,0,0,0,0,0,2,0,2017,2017,2017,0,-1,medium,"speaker or session chair only, known by name"
+name:tselil-schramm-dblpbdgxgaij,Tselil Schramm,,0,0,0,0,0,2,0,2017,2017,2017,0,-1,medium,"speaker or session chair only, known by name"
+name:samuel-b-hopkins-dblpbdaxjafdyb,Samuel B. Hopkins,,0,0,0,0,0,1,0,2017,2017,2017,0,-1,medium,"speaker or session chair only, known by name"

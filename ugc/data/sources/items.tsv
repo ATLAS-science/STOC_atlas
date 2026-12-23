@@ -1,0 +1,4 @@
+# One row per programme item of Unique Games Conjecture. Read by tools/import_items.py.
+year	kind	title	people	source
+2012	session	Organizers		https://acm-stoc.org/stoc2012/program.htm
+2012	talk	Organizing committee	Sanjeev Arora [organizer]#a/SArora;Moses Charikar [organizer]#c/MosesCharikar	https://acm-stoc.org/stoc2012/program.htm

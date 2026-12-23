@@ -1,0 +1,3 @@
+# One row per edition of New Challenges in Machine Learning. Read by tools/import_items.py. own_number 0 = not known.
+n	year	own_number	host	dates	place	web
+1	2013	1	stoc	June 1, 2013	Palo Alto, CA, USA	http://www.phillong.info/stoc13/index.html

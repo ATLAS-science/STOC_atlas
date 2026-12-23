@@ -1,0 +1,13 @@
+# Data Science Through a Geometric Lens 2019 (1st Data Science Through a Geometric Lens), held with STOC 2019
+# source: https://acm-stoc.org/stoc2019/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Sanjoy Dasgupta {Sanjoy Dasgupta Dblpdexfjgh} [organizer]; Cyrus Rashtchian {Cyrus Rashtchian Dblpgjxigba} [organizer]; Ilya P. Razenshteyn {Ilya P. Razenshteyn Dblpbaxhgbb} [organizer]
+@session Programme | 
+@talk Strong Coresets for k-Median and Subspace Approximation, Goodbye Dimension | David P. Woodruff {David P. Woodruff Dblpwxdpwoodruff}
+@talk Characterizing Implicit Bias in Terms of Optimization Geometry | Suriya Gunasekar {Suriya Gunasekar Dblpbbixhccb}
+@talk Low Algebraic Dimension Matrix Completion | Rebecca Willett {Rebecca Willett Dblpwxrebeccawillett}
+@talk From Non-parametric to Parametric: Manifold Coordinates with Physical Meaning | Hanyu Zhang {Hanyu Zhang Dblpggxbaha}
+@talk Kernel Sketching yields Kernel JL | Samory Kpotufe {Samory Kpotufe Dblpaexjdcb}
+@talk Data Driven Clustering | Maria-Florina Balcan {Maria-Florina Balcan Dblpbxmariaflorinabalcan}

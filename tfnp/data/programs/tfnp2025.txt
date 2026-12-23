@@ -1,0 +1,15 @@
+# Total Search Problems 2025 (1st Total Search Problems), held with STOC 2025
+# source: https://sites.google.com/view/totalsearch2025/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Mika Göös {Mika Göös Dblpcfxhfij} [organizer]; Alexandros Hollender {Alexandros Hollender Dblpbfgxadeb} [organizer]; Siddhartha Jain {Siddhartha Jain Dblpibxicbcyc} [organizer]; Jiawei Li {Jiawei Li Dblpbcxdcecybe} [organizer]
+@session Programme | 
+@talk Introduction to total search problems and their classification | Paul W. Goldberg {Paul W. Goldberg Dblpibxhga}
+@talk Total Search Problems, Logic, and Proof Complexity | Robert Robere {Robert Robere Dblpbccxchbe}
+@talk An unholy trinity: TFNP, polynomial systems, and the quantum satisfiability problem | Sevag Gharibian {Sevag Gharibian Dblpdixbgaf}
+@talk TFNP and Cryptography: An Interplanetary Tour of Impagliazzo's Worlds | Daniel Mitropolsky {Daniel Mitropolsky Dblpchgxeijh}
+@talk The more the merrier! On total coding and lattice problems and the complexity of finding multicollisions | Noah Stephens-Davidowitz {Noah Stephens-Davidowitz Dblpbedxeeic}
+@talk How to fit large complexity classes into TFNP | Neil Thapen {Neil Thapen Dblpeexbgbc}
+@talk Connections Between Total Search, Circuit Lower Bounds and Derandomization | Oliver Korten {Oliver Korten Dblpcfexbehg}
+@talk Metamathematics of Resolution Lower Bounds: A TFNP Perspective | Yuhao Li {Yuhao Li Dblpbfexeaeayc}

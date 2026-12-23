@@ -1,0 +1,8 @@
+edition,year,kind,title,people,session,track,programme
+1,2018,session,Organizers,,,,extractors2018.txt
+1,2018,talk,Organizing committee,Eshan Chattopadhyay (organizer); Gil Cohen (organizer); Xin Li (organizer),Organizers,,extractors2018.txt
+1,2018,session,Programme,,,,extractors2018.txt
+1,2018,talk,Randomness Extractors: An Introduction,David Zuckerman,Programme,,extractors2018.txt
+1,2018,talk,Mergers and Kakeya sets,Zeev Dvir,Programme,,extractors2018.txt
+1,2018,talk,Quantum-proof extractors,Thomas Vidick,Programme,,extractors2018.txt
+1,2018,talk,A trio talk: under the hood of new extractor constructions,Eshan Chattopadhyay; Gil Cohen; Xin Li,Programme,,extractors2018.txt

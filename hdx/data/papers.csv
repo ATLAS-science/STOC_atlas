@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,session,Organizers,,,,hdx2025.txt
+1,2025,talk,Organizing committee,Mitali Bafna (organizer); Yotam Dikstein (organizer); Max Hopkins (organizer); Dor Minzer (organizer),Organizers,,hdx2025.txt
+1,2025,session,Programme,,,,hdx2025.txt
+1,2025,talk,HDX and the 'Local-to-Global' Method,Max Hopkins,Programme,,hdx2025.txt
+1,2025,talk,"Approximate Sampling via HDX, with connections to Log-concave Polynomials",Jonathan Leake,Programme,,hdx2025.txt
+1,2025,talk,Explicit Lossless Vertex Expanders,Rachel Yun Zhang,Programme,,hdx2025.txt
+1,2025,talk,Bounded-Degree HDX Constructions (for the Working Computer Scientist),Yotam Dikstein,Programme,,hdx2025.txt
+1,2025,talk,Coboundary Expansion and Applications to Property Testing,Mitali Bafna,Programme,,hdx2025.txt
+1,2025,talk,The impact of HDX on quantum coding theory,Chinmay Nirkhe,Programme,,hdx2025.txt

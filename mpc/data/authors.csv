@@ -1,0 +1,4 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:ashish-goel-dblpgxashishgoel,Ashish Goel,,0,0,0,0,0,1,0,2015,2015,2015,0,-1,medium,"speaker or session chair only, known by name"
+name:grigory-yaroslavtsev-dblpdbxhbdh,Grigory Yaroslavtsev,,0,0,0,0,0,1,0,2015,2015,2015,0,-1,medium,"speaker or session chair only, known by name"
+name:sergei-vassilvitskii-dblpdbxgife,Sergei Vassilvitskii,,0,0,0,0,0,1,0,2015,2015,2015,0,-1,medium,"speaker or session chair only, known by name"

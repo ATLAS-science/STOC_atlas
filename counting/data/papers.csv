@@ -1,0 +1,8 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,session,Organizers,,,,counting2020.txt
+1,2020,talk,Organizing committee,Heng Guo (organizer); Jingcheng Liu (organizer),Organizers,,counting2020.txt
+1,2020,session,Programme,,,,counting2020.txt
+1,2020,talk,New tools for analysis of Markov chains via high-dimensional expansion,Kuikui Liu,Programme,,counting2020.txt
+1,2020,talk,Dynamic and distributed algorithms for sampling from Gibbs distributions,Yitong Yin,Programme,,counting2020.txt
+1,2020,talk,Counting and sampling algorithms at low temperature,Will Perkins,Programme,,counting2020.txt
+1,2020,talk,A Happy Marriage Between Approximate Counting and the Algorithmic Local Lemma,Ankur Moitra,Programme,,counting2020.txt

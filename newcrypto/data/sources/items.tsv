@@ -1,0 +1,11 @@
+# One row per programme item of New Foundations for Cryptography. Read by tools/import_items.py.
+year	kind	title	people	source
+2026	session	Organizers		https://amitsahai.github.io/STOC2026-New-Foundations/
+2026	talk	Organizing committee	Aayush Jain [organizer]#126/6084;Amit Sahai [organizer]#s/AmitSahai	https://amitsahai.github.io/STOC2026-New-Foundations/
+2026	session	Programme		https://amitsahai.github.io/STOC2026-New-Foundations/
+2026	talk	The Research Agenda (tutorial, part 1)	Amit Sahai#s/AmitSahai	https://amitsahai.github.io/STOC2026-New-Foundations/
+2026	talk	Public Key Encryption from High-Corruption Constraint Satisfaction Problems (tutorial, part 2)	Isaac Hair#372/4323	https://amitsahai.github.io/STOC2026-New-Foundations/
+2026	talk	Talk without a printed title	Ryan O'Donnell#34/5965	https://amitsahai.github.io/STOC2026-New-Foundations/
+2026	talk	(When) are new average-case problems truly hard?	Pravesh K. Kothari#47/7934	https://amitsahai.github.io/STOC2026-New-Foundations/
+2026	talk	Seeking advantage with decoded quantum interferometry	Noah Shutty#227/2278	https://amitsahai.github.io/STOC2026-New-Foundations/
+2026	panel	Open problems	Isaac Hair#372/4323;Pravesh K. Kothari#47/7934;Amit Sahai#s/AmitSahai	https://amitsahai.github.io/STOC2026-New-Foundations/

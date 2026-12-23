@@ -1,0 +1,11 @@
+# Computational Thresholds 2018 (1st Computational Thresholds), held with STOC 2018
+# source: https://acm-stoc.org/stoc2018/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Samuel B. Hopkins {Samuel B. Hopkins Dblpbdaxjafdyb} [organizer]; Andrea Montanari {Andrea Montanari Dblpidxfaje} [organizer]; David Steurer {David Steurer Dblpfjxcfe} [organizer]
+@session Programme | 
+@talk Statistics-vs-information gaps for a selection of problems | Florent Krzakala {Florent Krzakala Dblpcfxbcic}
+@talk Phase transitions in random CSPs | Nike Sun {Nike Sun Dblpbexbadfi}
+@talk Complexity of learning in partially specified and semirandom models | Jacob Steinhardt {Jacob Steinhardt Dblpdfxbagcf}
+@talk Sum of squares proofs, bounded (almost) independence, and thresholds for planted problems | Samuel B. Hopkins {Samuel B. Hopkins Dblpbdaxjafdyb}

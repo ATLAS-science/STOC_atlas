@@ -1,0 +1,8 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,session,Organizers,,,,clustering2021.txt
+1,2021,talk,Organizing committee,Vincent Cohen-Addad (organizer); Frederik Mallmann-Trenn (organizer); Chris Schwiegelshohn (organizer),Organizers,,clustering2021.txt
+1,2021,session,Programme,,,,clustering2021.txt
+1,2021,talk,Coresets for Clustering Problems,Melanie Schmidt,Programme,,clustering2021.txt
+1,2021,talk,Hardness of Approximation for Metric Clustering,Karthik C. S.,Programme,,clustering2021.txt
+1,2021,talk,On Fair Clustering,Sara Ahmadian,Programme,,clustering2021.txt
+1,2021,talk,Hierarchical Clustering of Graphs,Vaggos Chatziafratis,Programme,,clustering2021.txt

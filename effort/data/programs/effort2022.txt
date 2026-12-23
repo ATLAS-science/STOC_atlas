@@ -1,0 +1,17 @@
+# Optimizing the Effort of Others 2022 (1st Optimizing the Effort of Others), held with STOC 2022
+# source: https://sites.google.com/view/delegationworkshop2022 (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Michal Feldman {Michal Feldman Dblpedxbege} [organizer]; Brendan Lucier {Brendan Lucier Dblpajxgbjb} [organizer]
+@session Programme | 
+@talk Algorithmic Contract Theory (tutorial) | Paul Dütting {Paul Dütting Dblphaxhfii}; Inbal Talgam-Cohen {Inbal Talgam-Cohen Dblpahxidbj}
+@talk Do we incentivize honest effort or gaming in incentive-aware learning? (tutorial) | Chara Podimata {Chara Podimata Dblpcajxjhfc}
+@talk Mechanism Design for the Classroom (Optimization of Scoring Rules) | Jason D. Hartline {Jason D. Hartline Dblpdixgchj}
+@talk Optimal Scoring Rules for Multi-dimensional Effort | Yifan Wu {Yifan Wu Dblpcfxhabjyf}
+@talk Simple and Approximately Optimal Contracts for Payment for Ecosystem Services | Itai Ashlagi {Itai Ashlagi Dblpgjxcbcg}
+@talk Contracts with Information Acquisition, via Scoring Rules | Bo Waggoner {Bo Waggoner Dblpbbhxejgi}
+@talk Contracts with Types: Moral Hazard meets Adverse Selection | Jon Schneider {Jon Schneider Dblpbegxafad}
+@talk Combinatorial Contracts | Tomer Ezra {Tomer Ezra Dblpcaaxibgg}
+@talk Delegated probing in stochastic combinatorial optimization | Shaddin Dughmi {Shaddin Dughmi Dblpfexgcdg}
+@talk Simple Delegated Choice | Samuel Taggart {Samuel Taggart Dblpbccxgcih}

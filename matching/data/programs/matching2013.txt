@@ -1,0 +1,6 @@
+# Online Matching and Ad Serving 2013 (1st Online Matching and Ad Serving), held with STOC 2013
+# source: https://acm-stoc.org/stoc2013/workshops.php (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Nikhil R. Devanur {Nikhil R. Devanur Dblpeixdejd} [organizer]; Vahab Mirrokni {Vahab Mirrokni Dblpmxvahabsmirrokni} [organizer]

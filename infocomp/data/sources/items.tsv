@@ -1,0 +1,4 @@
+# One row per programme item of Information Complexity. Read by tools/import_items.py.
+year	kind	title	people	source
+2013	session	Organizers		https://acm-stoc.org/stoc2013/workshops.php
+2013	talk	Organizing committee	Mark Braverman [organizer]#16/6136	https://acm-stoc.org/stoc2013/workshops.php

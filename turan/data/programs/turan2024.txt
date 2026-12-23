@@ -1,0 +1,11 @@
+# Turán-Type Problems 2024 (1st Turán-Type Problems), held with STOC 2024
+# source: https://sites.google.com/view/stoc-2024-turan-in-tcs/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Greg Bodwin {Greg Bodwin Dblpbfhxdhfc} [organizer]
+@session Programme | 
+@talk Turán-type problems in TCS (tutorial) | Greg Bodwin {Greg Bodwin Dblpbfhxdhfc}
+@talk Ruzsa-Szemerédi Graphs and a (biased) Sample of Their Applications | Sanjeev Khanna {Sanjeev Khanna Dblpkxsanjeevkhanna}; Janani Sundaresan {Janani Sundaresan Dblpcifxjicc}
+@talk How to Search and Sort using Forbidden 0-1 Matrix Theory | Sorrachai Yingchareonthawornchai {Sorrachai Yingchareonthawornchai Dblpbeaxjfdi}
+@talk Structure-vs-Pseudorandomness Approach and Its Applications | Jiapeng Zhang {Jiapeng Zhang Dblpdixjegb}

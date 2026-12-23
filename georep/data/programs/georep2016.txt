@@ -1,0 +1,12 @@
+# Geometric Representations of Graphs 2016 (1st Geometric Representations of Graphs), held with STOC 2016
+# source: https://piotrmicek.staff.tcs.uj.edu.pl/geometricrepresentations16 (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Steven Chaplick {Steven Chaplick Dblpgixihcf} [organizer]; Piotr Micek {Piotr Micek Dblpejxbdaj} [organizer]
+@session Programme | 
+@talk Geometric Representations of Graphs and the Existential Theory of the Reals | Jean Cardinal {Jean Cardinal Dblpifxedfg}
+@talk Strong Hanani-Tutte for radial drawings | Radoslav Fulek {Radoslav Fulek Dblpgdxcjgf}
+@talk Flexible Contact Representations | Csaba D. Tóth {Csaba D. Tóth Dblptxcsabadtoth}
+@talk Coloring geometric intersection graphs | Bartosz Walczak {Bartosz Walczak Dblpijxiggi}
+@talk Open problem session | Steven Chaplick {Steven Chaplick Dblpgixihcf}

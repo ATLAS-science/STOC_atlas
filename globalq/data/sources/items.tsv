@@ -1,0 +1,14 @@
+# One row per programme item of Global Queries. Read by tools/import_items.py.
+year	kind	title	people	source
+2026	session	Organizers		https://sagnikm.github.io/workshop-stoc.html
+2026	talk	Organizing committee	Deeparnab Chakrabarty [organizer]#80/5358;Sagnik Mukhopadhyay [organizer]#159/6668	https://sagnikm.github.io/workshop-stoc.html
+2026	session	Programme		https://sagnikm.github.io/workshop-stoc.html
+2026	talk	Introduction to global queries via an incomplete survey	Deeparnab Chakrabarty#80/5358	https://sagnikm.github.io/workshop-stoc.html
+2026	talk	(More) Recent Advances in Cut Query Algorithms	Aaron Putterman#339/8145	https://sagnikm.github.io/workshop-stoc.html
+2026	talk	(Even More) Recent Advances in Cut Query Algorithms	Sagnik Mukhopadhyay#159/6668	https://sagnikm.github.io/workshop-stoc.html
+2026	talk	Faster All-Pairs Minimum Cut: Bypassing Exact Max-Flow	Robert Krauthgamer#k/RobertKrauthgamer	https://sagnikm.github.io/workshop-stoc.html
+2026	talk	Parallel Basis Finding in Graphic and General Matroids	Sanjeev Khanna#k/SanjeevKhanna	https://sagnikm.github.io/workshop-stoc.html
+2026	talk	Graph Inference with Distance Queries	Amir Nayyeri#98/6971	https://sagnikm.github.io/workshop-stoc.html
+2026	talk	On the Power of Quantum Cut Queries	Troy Lee#65/3040	https://sagnikm.github.io/workshop-stoc.html
+2026	talk	Combinatorial Optimization Using Comparison Oracles	David P. Woodruff#w/DPWoodruff	https://sagnikm.github.io/workshop-stoc.html
+2026	talk	Lower Bound Techniques for Global Graph Queries	Sepehr Assadi#125/2903	https://sagnikm.github.io/workshop-stoc.html

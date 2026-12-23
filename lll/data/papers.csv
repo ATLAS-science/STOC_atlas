@@ -1,0 +1,9 @@
+edition,year,kind,title,people,session,track,programme
+1,2014,session,Organizers,,,,lll2014.txt
+1,2014,talk,Organizing committee,David G. Harris (organizer); Aravind Srinivasan (organizer); Mario Szegedy (organizer); Gábor Tardos (organizer),Organizers,,lll2014.txt
+1,2014,session,Programme,,,,lll2014.txt
+1,2014,talk,A crown jewel of the Probabilistic Method,Aravind Srinivasan,Programme,,lll2014.txt
+1,2014,talk,What are the limits?,Mario Szegedy,Programme,,lll2014.txt
+1,2014,talk,Constructive aspects,Bernhard Haeupler,Programme,,lll2014.txt
+1,2014,talk,Beyond the ordinary LLL,David G. Harris,Programme,,lll2014.txt
+1,2014,talk,Algorithmic progress as compression,Dimitris Achlioptas,Programme,,lll2014.txt

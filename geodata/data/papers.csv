@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,session,Organizers,,,,geodata2019.txt
+1,2019,talk,Organizing committee,Sanjoy Dasgupta (organizer); Cyrus Rashtchian (organizer); Ilya P. Razenshteyn (organizer),Organizers,,geodata2019.txt
+1,2019,session,Programme,,,,geodata2019.txt
+1,2019,talk,"Strong Coresets for k-Median and Subspace Approximation, Goodbye Dimension",David P. Woodruff,Programme,,geodata2019.txt
+1,2019,talk,Characterizing Implicit Bias in Terms of Optimization Geometry,Suriya Gunasekar,Programme,,geodata2019.txt
+1,2019,talk,Low Algebraic Dimension Matrix Completion,Rebecca Willett,Programme,,geodata2019.txt
+1,2019,talk,From Non-parametric to Parametric: Manifold Coordinates with Physical Meaning,Hanyu Zhang,Programme,,geodata2019.txt
+1,2019,talk,Kernel Sketching yields Kernel JL,Samory Kpotufe,Programme,,geodata2019.txt
+1,2019,talk,Data Driven Clustering,Maria-Florina Balcan,Programme,,geodata2019.txt

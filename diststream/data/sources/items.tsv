@@ -1,0 +1,4 @@
+# One row per programme item of Distributed and Streaming Data. Read by tools/import_items.py.
+year	kind	title	people	source
+2012	session	Organizers		https://acm-stoc.org/stoc2012/program.htm
+2012	talk	Organizing committee	Ashish Goel [organizer]#g/AshishGoel;Andrew McGregor [organizer]#51/1169;Sergei Vassilvitskii [organizer]#31/6854	https://acm-stoc.org/stoc2012/program.htm

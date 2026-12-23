@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2016,session,Organizers,,,,topograph2016.txt
+1,2016,talk,Organizing committee,Ken-ichi Kawarabayashi (organizer); Anastasios Sidiropoulos (organizer),Organizers,,topograph2016.txt
+1,2016,session,Programme,,,,topograph2016.txt
+1,2016,talk,"Toroidal Grid Minors, Embedding Stretch, and Crossing Number",Petr Hliněný,Programme,,topograph2016.txt
+1,2016,talk,Subexponential parameterized algorithms for planar and apex-minor-free graphs via low treewidth pattern covering,Daniel Lokshtanov,Programme,,topograph2016.txt
+1,2016,talk,Minimum cuts on surface embedded graphs,Amir Nayyeri,Programme,,topograph2016.txt
+1,2016,talk,Multicuts in planar and bounded-genus graphs with bounded number of terminals,Éric Colin de Verdière,Programme,,topograph2016.txt
+1,2016,talk,"Cutting corners cheaply, or how to remove Steiner points",Robert Krauthgamer,Programme,,topograph2016.txt
+1,2016,talk,Approximation Schemes for Planar Graphs: A Survey of Methods,Philip N. Klein,Programme,,topograph2016.txt

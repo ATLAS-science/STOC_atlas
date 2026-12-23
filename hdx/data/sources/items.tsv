@@ -1,0 +1,11 @@
+# One row per programme item of High-Dimensional Expanders. Read by tools/import_items.py.
+year	kind	title	people	source
+2025	session	Organizers		https://sites.google.com/view/hdx-stoc2025/
+2025	talk	Organizing committee	Mitali Bafna [organizer]#184/8450;Yotam Dikstein [organizer]#218/5681;Max Hopkins [organizer]#206/6755;Dor Minzer [organizer]#161/4102	https://sites.google.com/view/hdx-stoc2025/
+2025	session	Programme		https://sites.google.com/view/hdx-stoc2025/
+2025	talk	HDX and the 'Local-to-Global' Method	Max Hopkins#206/6755	https://sites.google.com/view/hdx-stoc2025/
+2025	talk	Approximate Sampling via HDX, with connections to Log-concave Polynomials	Jonathan Leake#263/2579	https://sites.google.com/view/hdx-stoc2025/
+2025	talk	Explicit Lossless Vertex Expanders	Rachel Yun Zhang#285/8747	https://sites.google.com/view/hdx-stoc2025/
+2025	talk	Bounded-Degree HDX Constructions (for the Working Computer Scientist)	Yotam Dikstein#218/5681	https://sites.google.com/view/hdx-stoc2025/
+2025	talk	Coboundary Expansion and Applications to Property Testing	Mitali Bafna#184/8450	https://sites.google.com/view/hdx-stoc2025/
+2025	talk	The impact of HDX on quantum coding theory	Chinmay Nirkhe#217/3478	https://sites.google.com/view/hdx-stoc2025/

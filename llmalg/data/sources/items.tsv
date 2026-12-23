@@ -1,0 +1,11 @@
+# One row per programme item of Algorithms in the LLM Revolution. Read by tools/import_items.py.
+year	kind	title	people	source
+2024	session	Organizers		https://sites.google.com/view/algos-in-llms-stoc24/home
+2024	talk	Organizing committee	Janardhan Kulkarni [organizer]#54/1978;Jelani Nelson [organizer]#68/3296;Atri Rudra [organizer]#04/4980;Julian Shun [organizer]#82/9876	https://sites.google.com/view/algos-in-llms-stoc24/home
+2024	session	Programme		https://sites.google.com/view/algos-in-llms-stoc24/home
+2024	talk	Three Key Ideas in the LLM Revolution (tutorial)	Janardhan Kulkarni#54/1978	https://sites.google.com/view/algos-in-llms-stoc24/home
+2024	talk	Abstracting away the Deep Learning Mumbo-Jumbo (with Arithmetic Circuits) (tutorial)	Atri Rudra#04/4980	https://sites.google.com/view/algos-in-llms-stoc24/home
+2024	talk	Hardware-Aware Efficient Primitives for Machine Learning	Daniel Y. Fu#218/5728	https://sites.google.com/view/algos-in-llms-stoc24/home
+2024	talk	Understanding and improving efficient machine learning models	Simran Arora#243/2342	https://sites.google.com/view/algos-in-llms-stoc24/home
+2024	talk	How Far Can LLMs Go? Computational Limits on the Underlying Neural Architectures	Ashish Sabharwal#13/154	https://sites.google.com/view/algos-in-llms-stoc24/home
+2024	talk	Physics of Language Models: from Newton, Kepler, Brahe to a Level-2 Reasoning Skill Beyond Humans	Zeyuan Allen-Zhu#10/7536	https://sites.google.com/view/algos-in-llms-stoc24/home

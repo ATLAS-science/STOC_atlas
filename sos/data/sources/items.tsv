@@ -1,0 +1,9 @@
+# One row per programme item of Sum of Squares. Read by tools/import_items.py.
+year	kind	title	people	source
+2017	session	Organizers		https://acm-stoc.org/stoc2017/
+2017	talk	Organizing committee	Boaz Barak [organizer]#b/BBarak;Pablo A. Parrilo [organizer]#09/456;Tselil Schramm [organizer]#136/6089	https://acm-stoc.org/stoc2017/
+2017	session	Programme		https://acm-stoc.org/stoc2017/
+2017	talk	Introduction to Sum of Squares	Pablo A. Parrilo#09/456	https://acm-stoc.org/stoc2017/
+2017	talk	SOS and spectral algorithms	Tselil Schramm#136/6089	https://acm-stoc.org/stoc2017/
+2017	talk	Duality, Bayesian pseudo-expectations and rounding, and the planted clique problem	Samuel B. Hopkins#130/9053-1	https://acm-stoc.org/stoc2017/
+2017	talk	SOS and the Unique Games Conjecture	Boaz Barak#b/BBarak	https://acm-stoc.org/stoc2017/

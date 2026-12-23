@@ -1,0 +1,11 @@
+# Algorithmic Fairness 2018 (1st Algorithmic Fairness), held with STOC 2018
+# source: https://acm-stoc.org/stoc2018/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Cynthia Dwork {Cynthia Dwork Dblpidxggbg} [organizer]; Guy N. Rothblum {Guy N. Rothblum Dblpaaxgcdc} [organizer]
+@session Programme | 
+@talk Fundamentals | Cynthia Dwork {Cynthia Dwork Dblpidxggbg}
+@talk Composition results for group fairness | Cynthia Dwork {Cynthia Dwork Dblpidxggbg}
+@talk Algorithms and hardness results | Michael J. Kearns {Michael J. Kearns Dblphixgifi}
+@talk Fairness in machine learning | Toniann Pitassi {Toniann Pitassi Dblppxtpitassi}

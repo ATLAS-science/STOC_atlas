@@ -1,0 +1,6 @@
+# Massively Parallel Computation 2015 (1st Massively Parallel Computation), held with STOC 2015
+# source: https://acm-stoc.org/stoc2015/program.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Ashish Goel {Ashish Goel Dblpgxashishgoel} [organizer]; Sergei Vassilvitskii {Sergei Vassilvitskii Dblpdbxgife} [organizer]; Grigory Yaroslavtsev {Grigory Yaroslavtsev Dblpdbxhbdh} [organizer]

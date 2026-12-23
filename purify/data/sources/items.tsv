@@ -1,0 +1,11 @@
+# One row per programme item of Random Purification Channel. Read by tools/import_items.py.
+year	kind	title	people	source
+2026	session	Organizers		https://randompurification26.github.io
+2026	talk	Organizing committee	Angelos Pelecanos [organizer]#342/3768;Jack Spilecki [organizer]#420/4619;Ewin Tang [organizer]#223/2983;John Wright [organizer]#10/3047-4	https://randompurification26.github.io
+2026	session	Programme		https://randompurification26.github.io
+2026	talk	The random purification channel	John Wright#10/3047-4	https://randompurification26.github.io
+2026	talk	Quantum state tomography via the random purification channel	Jack Spilecki#420/4619	https://randompurification26.github.io
+2026	talk	Random Stinespring superchannel: converting channel queries into dilation isometry queries	Marco Fanizza#247/4220	https://randompurification26.github.io
+2026	talk	Quantum channel tomography: optimal bounds and a Heisenberg-to-classical phase transition	Kean Chen#17/1631	https://randompurification26.github.io
+2026	talk	Towards sample-optimal learning of bosonic Gaussian quantum states	Senrui Chen#296/6460	https://randompurification26.github.io
+2026	talk	Less is more: on copy complexity in quantum cryptography	Eli Goldin#258/9185	https://randompurification26.github.io

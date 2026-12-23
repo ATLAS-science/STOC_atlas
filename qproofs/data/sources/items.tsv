@@ -1,0 +1,13 @@
+# One row per programme item of Quantum Proofs. Read by tools/import_items.py.
+year	kind	title	people	source
+2022	session	Organizers		https://www.dcs.warwick.ac.uk/~tomgur/quantumproofs.html
+2022	talk	Organizing committee	Alessandro Chiesa [organizer]#27/8534;Tom Gur [organizer]#08/11249;Dakshita Khurana [organizer]#40/10125;Giulio Malavolta [organizer]#148/1304;Thomas Vidick [organizer]#94/6173	https://www.dcs.warwick.ac.uk/~tomgur/quantumproofs.html
+2022	session	Programme		https://www.dcs.warwick.ac.uk/~tomgur/quantumproofs.html
+2022	talk	Introduction to quantum proofs (tutorial)	Sevag Gharibian#38/1605	https://www.dcs.warwick.ac.uk/~tomgur/quantumproofs.html
+2022	talk	Classical Verification of Quantum Computation (tutorial)	Giulio Malavolta#148/1304	https://www.dcs.warwick.ac.uk/~tomgur/quantumproofs.html
+2022	talk	Constructive Post-Quantum Reductions	Zvika Brakerski#53/1085	https://www.dcs.warwick.ac.uk/~tomgur/quantumproofs.html
+2022	talk	Post-quantum cryptographic proofs	Nicholas Spooner#163/5623	https://www.dcs.warwick.ac.uk/~tomgur/quantumproofs.html
+2022	talk	Quantum Rewinding for Zero-Knowledge	Nai-Hui Chia#121/4317	https://www.dcs.warwick.ac.uk/~tomgur/quantumproofs.html
+2022	talk	MIP* - Bell inequalities meet the PCP theorem	Anand Natarajan#27/4274-1	https://www.dcs.warwick.ac.uk/~tomgur/quantumproofs.html
+2022	talk	Non-signalling proofs	Igor Shinkar#12/8383	https://www.dcs.warwick.ac.uk/~tomgur/quantumproofs.html
+2022	talk	Proofs of quantumness	Alexandru Gheorghiu#199/1819	https://www.dcs.warwick.ac.uk/~tomgur/quantumproofs.html

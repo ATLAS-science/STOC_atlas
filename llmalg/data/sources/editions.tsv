@@ -1,0 +1,3 @@
+# One row per edition of Algorithms in the LLM Revolution. Read by tools/import_items.py. own_number 0 = not known.
+n	year	own_number	host	dates	place	web
+1	2024	1	stoc	June 24-26, 2024	Vancouver, Canada	https://sites.google.com/view/algos-in-llms-stoc24/home

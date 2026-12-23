@@ -1,0 +1,23 @@
+# Settings of the Tools from Continuous Optimization atlas. It has no repository of its own: it lives in the folder contopt/ of the STOC atlas,
+# and its page is docs/contopt/ (build: ATLAS_SUB=contopt).
+id: contopt
+short: "Tools from Continuous Optimization"
+name: "Workshop on User-Friendly Tools from Continuous Optimization"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/STOC_atlas
+site: https://atlas-science.github.io/STOC_atlas/contopt/
+intro: >-
+  Every circle is a person who took part in Tools from Continuous Optimization, the Workshop on User-Friendly Tools from Continuous Optimization:
+  a workshop on searching for the best point step by step, as one walks downhill, and on using it for graphs and networks.
+  It met with STOC 2017.
+  The programme has talks only, no written papers, so a line joins people who organized the workshop or gave a talk together.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the programme comes from the pages of the workshop (https://acm-stoc.org/stoc2017/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programme: only the organizers are known.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

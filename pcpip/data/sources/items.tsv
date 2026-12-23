@@ -1,0 +1,11 @@
+# One row per programme item of PCP and Interactive Proofs. Read by tools/import_items.py.
+year	kind	title	people	source
+2017	session	Organizers		https://ic-people.epfl.ch/~achiesa/pcpip-stoc17.html
+2017	talk	Organizing committee	Eli Ben-Sasson [organizer]#02/476;Alessandro Chiesa [organizer]#27/8534;Yuval Ishai [organizer]#05/667	https://ic-people.epfl.ch/~achiesa/pcpip-stoc17.html
+2017	session	Programme		https://ic-people.epfl.ch/~achiesa/pcpip-stoc17.html
+2017	talk	Foundations of Blockchains	Rafael Pass#p/RPass	https://ic-people.epfl.ch/~achiesa/pcpip-stoc17.html
+2017	talk	Verifiable Computing: Between Theory and Practice	Justin Thaler#61/8038	https://ic-people.epfl.ch/~achiesa/pcpip-stoc17.html
+2017	talk	Doubly-Efficient Interactive Proofs	Ron D. Rothblum#32/1515	https://ic-people.epfl.ch/~achiesa/pcpip-stoc17.html
+2017	talk	Concretely Efficient Computational Integrity from PCPs	Eli Ben-Sasson#02/476	https://ic-people.epfl.ch/~achiesa/pcpip-stoc17.html
+2017	talk	A New Perspective on Delegating Computation	Yael Tauman Kalai#k/YaelTaumanKalai	https://ic-people.epfl.ch/~achiesa/pcpip-stoc17.html
+2017	talk	Succinct Arguments: Constructions and Open Problems	Alessandro Chiesa#27/8534	https://ic-people.epfl.ch/~achiesa/pcpip-stoc17.html

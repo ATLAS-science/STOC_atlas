@@ -1,0 +1,9 @@
+# One row per programme item of MIP* = RE. Read by tools/import_items.py.
+year	kind	title	people	source
+2021	session	Organizers		https://www.cs.utexas.edu/~wright/stoc21/
+2021	talk	Organizing committee	Anand Natarajan [organizer]#27/4274-1;John Wright [organizer]#10/3047-4	https://www.cs.utexas.edu/~wright/stoc21/
+2021	session	Programme		https://www.cs.utexas.edu/~wright/stoc21/
+2021	talk	Introduction to MIP*	Thomas Vidick#94/6173	https://www.cs.utexas.edu/~wright/stoc21/
+2021	talk	The magic square game	John Wright#10/3047-4	https://www.cs.utexas.edu/~wright/stoc21/
+2021	talk	The quantum low-degree test	Anand Natarajan#27/4274-1	https://www.cs.utexas.edu/~wright/stoc21/
+2021	talk	MIP* = RE	Henry Yuen#17/8909	https://www.cs.utexas.edu/~wright/stoc21/

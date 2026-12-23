@@ -1,0 +1,9 @@
+# One row per programme item of Turán-Type Problems. Read by tools/import_items.py.
+year	kind	title	people	source
+2024	session	Organizers		https://sites.google.com/view/stoc-2024-turan-in-tcs/
+2024	talk	Organizing committee	Greg Bodwin [organizer]#157/3752	https://sites.google.com/view/stoc-2024-turan-in-tcs/
+2024	session	Programme		https://sites.google.com/view/stoc-2024-turan-in-tcs/
+2024	talk	Turán-type problems in TCS (tutorial)	Greg Bodwin#157/3752	https://sites.google.com/view/stoc-2024-turan-in-tcs/
+2024	talk	Ruzsa-Szemerédi Graphs and a (biased) Sample of Their Applications	Sanjeev Khanna#k/SanjeevKhanna;Janani Sundaresan#285/9822	https://sites.google.com/view/stoc-2024-turan-in-tcs/
+2024	talk	How to Search and Sort using Forbidden 0-1 Matrix Theory	Sorrachai Yingchareonthawornchai#140/9538	https://sites.google.com/view/stoc-2024-turan-in-tcs/
+2024	talk	Structure-vs-Pseudorandomness Approach and Its Applications	Jiapeng Zhang#38/9461	https://sites.google.com/view/stoc-2024-turan-in-tcs/

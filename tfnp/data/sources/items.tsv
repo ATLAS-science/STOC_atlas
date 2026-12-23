@@ -1,0 +1,13 @@
+# One row per programme item of Total Search Problems. Read by tools/import_items.py.
+year	kind	title	people	source
+2025	session	Organizers		https://sites.google.com/view/totalsearch2025/
+2025	talk	Organizing committee	Mika Göös [organizer]#25/7589;Alexandros Hollender [organizer]#156/0341;Siddhartha Jain [organizer]#81/8212-2;Jiawei Li [organizer]#12/3242-14	https://sites.google.com/view/totalsearch2025/
+2025	session	Programme		https://sites.google.com/view/totalsearch2025/
+2025	talk	Introduction to total search problems and their classification	Paul W. Goldberg#81/760	https://sites.google.com/view/totalsearch2025/
+2025	talk	Total Search Problems, Logic, and Proof Complexity	Robert Robere#122/2714	https://sites.google.com/view/totalsearch2025/
+2025	talk	An unholy trinity: TFNP, polynomial systems, and the quantum satisfiability problem	Sevag Gharibian#38/1605	https://sites.google.com/view/totalsearch2025/
+2025	talk	TFNP and Cryptography: An Interplanetary Tour of Impagliazzo's Worlds	Daniel Mitropolsky#276/4897	https://sites.google.com/view/totalsearch2025/
+2025	talk	The more the merrier! On total coding and lattice problems and the complexity of finding multicollisions	Noah Stephens-Davidowitz#143/4482	https://sites.google.com/view/totalsearch2025/
+2025	talk	How to fit large complexity classes into TFNP	Neil Thapen#44/1612	https://sites.google.com/view/totalsearch2025/
+2025	talk	Connections Between Total Search, Circuit Lower Bounds and Derandomization	Oliver Korten#254/1476	https://sites.google.com/view/totalsearch2025/
+2025	talk	Metamathematics of Resolution Lower Bounds: A TFNP Perspective	Yuhao Li#154/4040-2	https://sites.google.com/view/totalsearch2025/

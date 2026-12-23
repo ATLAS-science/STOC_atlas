@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,session,Organizers,,,,qalg2025.txt
+1,2025,talk,Organizing committee,Stacey Jeffery (organizer); Ronald de Wolf (organizer),Organizers,,qalg2025.txt
+1,2025,session,Programme,,,,qalg2025.txt
+1,2025,talk,Tutorial about quantum algorithms,Ronald de Wolf,Programme,,qalg2025.txt
+1,2025,talk,Quartic quantum speedups for planted inference,Alexander Schmidhuber,Programme,,qalg2025.txt
+1,2025,talk,Recent developments in quantum distributed algorithms,François Le Gall,Programme,,qalg2025.txt
+1,2025,talk,Optimization by Decoded Quantum Interferometry,Mary Wootters,Programme,,qalg2025.txt
+1,2025,talk,Quantum Las Vegas Complexity,Aleksandrs Belovs,Programme,,qalg2025.txt
+1,2025,talk,A survey on quantum fine-grained complexity,Subhasree Patro,Programme,,qalg2025.txt

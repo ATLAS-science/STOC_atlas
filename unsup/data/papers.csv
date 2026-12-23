@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2014,session,Organizers,,,,unsup2014.txt
+1,2014,talk,Organizing committee,Sanjeev Arora (organizer); Rong Ge (organizer); Ankur Moitra (organizer),Organizers,,unsup2014.txt
+1,2014,session,Programme,,,,unsup2014.txt
+1,2014,talk,Intractable problems in unsupervised learning: a new frontier for theoretical CS,Sanjeev Arora,Programme,,unsup2014.txt
+1,2014,talk,Nonconvex optimization techniques in ML (including deep learning) and their surprising power,Yann LeCun,Programme,,unsup2014.txt
+1,2014,talk,Lower bounds on the performance of polynomial-time algorithms for sparse linear regression,Michael I. Jordan,Programme,,unsup2014.txt
+1,2014,talk,Tensor-decomposition based approaches for model fitting,Daniel Hsu,Programme,,unsup2014.txt
+1,2014,talk,Provable algorithms for dictionary learning/sparse coding (and analysis of nonconvex heuristics),Ankur Moitra,Programme,,unsup2014.txt
+1,2014,talk,Provable algorithms for learning some deep nets,Rong Ge,Programme,,unsup2014.txt

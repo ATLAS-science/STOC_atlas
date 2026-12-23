@@ -1,0 +1,9 @@
+edition,year,kind,title,people,session,track,programme
+1,2018,session,Organizers,,,,future2018.txt
+1,2018,talk,Organizing committee,Samir Khuller (organizer); Naveen Garg (organizer); Aranyak Mehta (organizer),Organizers,,future2018.txt
+1,2018,session,Programme,,,,future2018.txt
+1,2018,talk,The Conscious Turing Machine,Manuel Blum,Programme,,future2018.txt
+1,2018,talk,Causality Inference,Leonard J. Schulman,Programme,,future2018.txt
+1,2018,talk,"Memes, Genes, and Cenes",Leonard M. Adleman,Programme,,future2018.txt
+1,2018,talk,Finding Connected Colorful Subgraphs,Richard M. Karp,Programme,,future2018.txt
+1,2018,talk,Quantum supremacy and certifiable randomness,Umesh V. Vazirani,Programme,,future2018.txt

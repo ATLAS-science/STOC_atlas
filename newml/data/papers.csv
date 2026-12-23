@@ -1,0 +1,9 @@
+edition,year,kind,title,people,session,track,programme
+1,2013,session,Organizers,,,,newml2013.txt
+1,2013,talk,Organizing committee,Avrim Blum (organizer); Philip M. Long (organizer),Organizers,,newml2013.txt
+1,2013,session,Programme,,,,newml2013.txt
+1,2013,talk,Robust Subspace Clustering,Emmanuel J. Candès,Programme,,newml2013.txt
+1,2013,talk,Interactive Machine Learning,Maria-Florina Balcan,Programme,,newml2013.txt
+1,2013,talk,Laconic: Label Consistency for Image Categorization,Samy Bengio,Programme,,newml2013.txt
+1,2013,talk,New developments in deep learning,Quoc V. Le,Programme,,newml2013.txt
+1,2013,talk,Parametrizing the Easiness of Machine Learning Problems,Sanjoy Dasgupta,Programme,,newml2013.txt

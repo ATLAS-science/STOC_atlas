@@ -1,0 +1,12 @@
+# One row per programme item of Theory of Deep Learning. Read by tools/import_items.py.
+year	kind	title	people	source
+2018	session	Organizers		https://acm-stoc.org/stoc2018/
+2018	talk	Organizing committee	Amit Daniely [organizer]#19/7805;Rong Ge [organizer]#89/6869-1;Tengyu Ma [organizer]#54/9061;Ohad Shamir [organizer]#12/5897	https://acm-stoc.org/stoc2018/
+2018	session	Programme		https://acm-stoc.org/stoc2018/
+2018	talk	Understanding the "effective capacity" of deep nets via a compression approach	Sanjeev Arora#a/SArora	https://acm-stoc.org/stoc2018/
+2018	talk	Towards ML You Can Rely On	Aleksander Madry#67/2454	https://acm-stoc.org/stoc2018/
+2018	talk	Is Depth Needed for Deep Learning? Circuit Complexity in Neural Networks	Ohad Shamir#12/5897	https://acm-stoc.org/stoc2018/
+2018	talk	Algorithmic Regularization in Over-parameterized Matrix Recovery and Neural Networks with Quadratic Activations	Tengyu Ma#54/9061	https://acm-stoc.org/stoc2018/
+2018	talk	Generalization and Implicit Regularization in Deep Learning	Nathan Srebro#50/3633	https://acm-stoc.org/stoc2018/
+2018	talk	Do Deep Networks have Bad Local Minima?	Rong Ge#89/6869-1	https://acm-stoc.org/stoc2018/
+2018	talk	On PAC learning and deep learning	Amit Daniely#19/7805	https://acm-stoc.org/stoc2018/

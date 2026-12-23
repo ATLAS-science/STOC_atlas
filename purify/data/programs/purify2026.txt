@@ -1,0 +1,13 @@
+# Random Purification Channel 2026 (1st Random Purification Channel), held with STOC 2026
+# source: https://randompurification26.github.io (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Angelos Pelecanos {Angelos Pelecanos Dblpdecxdhgi} [organizer]; Jack Spilecki {Jack Spilecki Dblpecaxegbj} [organizer]; Ewin Tang {Ewin Tang Dblpccdxcjid} [organizer]; John Wright {John Wright Dblpbaxdaehye} [organizer]
+@session Programme | 
+@talk The random purification channel | John Wright {John Wright Dblpbaxdaehye}
+@talk Quantum state tomography via the random purification channel | Jack Spilecki {Jack Spilecki Dblpecaxegbj}
+@talk Random Stinespring superchannel: converting channel queries into dilation isometry queries | Marco Fanizza {Marco Fanizza Dblpcehxecca}
+@talk Quantum channel tomography: optimal bounds and a Heisenberg-to-classical phase transition | Kean Chen {Kean Chen Dblpbhxbgdb}
+@talk Towards sample-optimal learning of bosonic Gaussian quantum states | Senrui Chen {Senrui Chen Dblpcjgxgega}
+@talk Less is more: on copy complexity in quantum cryptography | Eli Goldin {Eli Goldin Dblpcfixjbif}

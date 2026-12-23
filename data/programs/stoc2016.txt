@@ -1,10 +1,12 @@
 # STOC 2016
 # source: https://dblp.org/db/conf/stoc/ (dblp XML dump https://dblp.org/xml/, read 2026-12-23)
 # programme: https://acm-stoc.org/stoc2016/program-grid.html (read 2026-12-23)
-#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 92 papers of the proceedings placed in their sessions, 2 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 92 papers of the proceedings placed in their sessions, 3 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
 @session Keynotes | 
 @keynote The Interplay of Sampling and Optimization in High Dimension | Santosh S. Vempala {Santosh S. Vempala Dblpvxsantoshvempala}
 @keynote Computational Geometry, from Low to High Dimensions | Timothy M. Chan {Timothy M. Chan Dblpgaxdffg}
+@session Tutorials | 
+@talk Hardness of Learning (tutorial) | Amit Daniely {Amit Daniely Dblpbjxhiaf}
 @session Session 1A | Timothy Chan {Timothy M. Chan Dblpgaxdffg}
 Almost tight bounds for eliminating depth cycles in three dimensions | Boris Aronov {Boris Aronov Dblpaxbaronov}; Micha Sharir {Micha Sharir Dblpsxmichasharir}
 Geometric median in nearly linear time | Michael B. Cohen {Michael B. Cohen Dblpbeaxhbfi}; Yin Tat Lee {Yin Tat Lee Dblpbcfxcbef}; Gary L. Miller {Gary L. Miller Dblpmxgarylmiller}; Jakub Pachocki {Jakub Pachocki Dblpbeaxhdbe}; Aaron Sidford {Aaron Sidford Dblpbcfxcdcg}

@@ -1,0 +1,8 @@
+edition,year,kind,title,people,session,track,programme
+1,2017,session,Organizers,,,,sos2017.txt
+1,2017,talk,Organizing committee,Boaz Barak (organizer); Pablo A. Parrilo (organizer); Tselil Schramm (organizer),Organizers,,sos2017.txt
+1,2017,session,Programme,,,,sos2017.txt
+1,2017,talk,Introduction to Sum of Squares,Pablo A. Parrilo,Programme,,sos2017.txt
+1,2017,talk,SOS and spectral algorithms,Tselil Schramm,Programme,,sos2017.txt
+1,2017,talk,"Duality, Bayesian pseudo-expectations and rounding, and the planted clique problem",Samuel B. Hopkins,Programme,,sos2017.txt
+1,2017,talk,SOS and the Unique Games Conjecture,Boaz Barak,Programme,,sos2017.txt

@@ -10981,6 +10981,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:amit-daniely-dblpbjxhiaf",
+   "name": "Amit Daniely",
+   "aliases": [],
+   "dblp": [
+    "19/7805"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:bruno-cavalar-dblpchjxjcjj",
    "name": "Bruno Cavalar",
    "aliases": [],
@@ -11318,18 +11330,6 @@
    "aliases": [],
    "dblp": [
     "70/1434"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:amit-daniely-dblpbjxhiaf",
-   "name": "Amit Daniely",
-   "aliases": [],
-   "dblp": [
-    "19/7805"
    ],
    "orcid": "",
    "affiliations": [],
@@ -114071,6 +114071,29 @@
    "edition": 48,
    "year": 2016,
    "kind": "session",
+   "title": "Tutorials",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "stoc2016:004",
+   "edition": 48,
+   "year": 2016,
+   "kind": "talk",
+   "title": "Hardness of Learning (tutorial)",
+   "session": "Tutorials",
+   "people": [
+    {
+     "id": "name:amit-daniely-dblpbjxhiaf",
+     "as_printed": "Amit Daniely"
+    }
+   ]
+  },
+  {
+   "id": "stoc2016:005",
+   "edition": 48,
+   "year": 2016,
+   "kind": "session",
    "title": "Session 1A",
    "session": "",
    "people": [
@@ -114082,7 +114105,7 @@
    ]
   },
   {
-   "id": "stoc2016:004",
+   "id": "stoc2016:006",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -114100,7 +114123,7 @@
    ]
   },
   {
-   "id": "stoc2016:005",
+   "id": "stoc2016:007",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -114130,7 +114153,7 @@
    ]
   },
   {
-   "id": "stoc2016:006",
+   "id": "stoc2016:008",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -114148,7 +114171,7 @@
    ]
   },
   {
-   "id": "stoc2016:007",
+   "id": "stoc2016:009",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -114166,7 +114189,7 @@
    ]
   },
   {
-   "id": "stoc2016:008",
+   "id": "stoc2016:010",
    "edition": 48,
    "year": 2016,
    "kind": "session",
@@ -114181,7 +114204,7 @@
    ]
   },
   {
-   "id": "stoc2016:009",
+   "id": "stoc2016:011",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -114203,7 +114226,7 @@
    ]
   },
   {
-   "id": "stoc2016:010",
+   "id": "stoc2016:012",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -114221,7 +114244,7 @@
    ]
   },
   {
-   "id": "stoc2016:011",
+   "id": "stoc2016:013",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -114239,7 +114262,7 @@
    ]
   },
   {
-   "id": "stoc2016:012",
+   "id": "stoc2016:014",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -114257,7 +114280,7 @@
    ]
   },
   {
-   "id": "stoc2016:013",
+   "id": "stoc2016:015",
    "edition": 48,
    "year": 2016,
    "kind": "session",
@@ -114272,7 +114295,7 @@
    ]
   },
   {
-   "id": "stoc2016:014",
+   "id": "stoc2016:016",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -114286,7 +114309,7 @@
    ]
   },
   {
-   "id": "stoc2016:015",
+   "id": "stoc2016:017",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -114300,7 +114323,7 @@
    ]
   },
   {
-   "id": "stoc2016:016",
+   "id": "stoc2016:018",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -114318,7 +114341,7 @@
    ]
   },
   {
-   "id": "stoc2016:017",
+   "id": "stoc2016:019",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -114336,7 +114359,7 @@
    ]
   },
   {
-   "id": "stoc2016:018",
+   "id": "stoc2016:020",
    "edition": 48,
    "year": 2016,
    "kind": "session",
@@ -114351,7 +114374,7 @@
    ]
   },
   {
-   "id": "stoc2016:019",
+   "id": "stoc2016:021",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -114373,7 +114396,7 @@
    ]
   },
   {
-   "id": "stoc2016:020",
+   "id": "stoc2016:022",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -114391,7 +114414,7 @@
    ]
   },
   {
-   "id": "stoc2016:021",
+   "id": "stoc2016:023",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -114417,7 +114440,7 @@
    ]
   },
   {
-   "id": "stoc2016:022",
+   "id": "stoc2016:024",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -114435,7 +114458,7 @@
    ]
   },
   {
-   "id": "stoc2016:023",
+   "id": "stoc2016:025",
    "edition": 48,
    "year": 2016,
    "kind": "session",
@@ -114450,7 +114473,7 @@
    ]
   },
   {
-   "id": "stoc2016:024",
+   "id": "stoc2016:026",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -114476,7 +114499,7 @@
    ]
   },
   {
-   "id": "stoc2016:025",
+   "id": "stoc2016:027",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -114494,7 +114517,7 @@
    ]
   },
   {
-   "id": "stoc2016:026",
+   "id": "stoc2016:028",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -114516,7 +114539,7 @@
    ]
   },
   {
-   "id": "stoc2016:027",
+   "id": "stoc2016:029",
    "edition": 48,
    "year": 2016,
    "kind": "session",
@@ -114531,7 +114554,7 @@
    ]
   },
   {
-   "id": "stoc2016:028",
+   "id": "stoc2016:030",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -114553,7 +114576,7 @@
    ]
   },
   {
-   "id": "stoc2016:029",
+   "id": "stoc2016:031",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -114575,7 +114598,7 @@
    ]
   },
   {
-   "id": "stoc2016:030",
+   "id": "stoc2016:032",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -114589,7 +114612,7 @@
    ]
   },
   {
-   "id": "stoc2016:031",
+   "id": "stoc2016:033",
    "edition": 48,
    "year": 2016,
    "kind": "session",
@@ -114604,7 +114627,7 @@
    ]
   },
   {
-   "id": "stoc2016:032",
+   "id": "stoc2016:034",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -114618,7 +114641,7 @@
    ]
   },
   {
-   "id": "stoc2016:033",
+   "id": "stoc2016:035",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -114640,7 +114663,7 @@
    ]
   },
   {
-   "id": "stoc2016:034",
+   "id": "stoc2016:036",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -114658,7 +114681,7 @@
    ]
   },
   {
-   "id": "stoc2016:035",
+   "id": "stoc2016:037",
    "edition": 48,
    "year": 2016,
    "kind": "session",
@@ -114673,7 +114696,7 @@
    ]
   },
   {
-   "id": "stoc2016:036",
+   "id": "stoc2016:038",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -114695,7 +114718,7 @@
    ]
   },
   {
-   "id": "stoc2016:037",
+   "id": "stoc2016:039",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -114709,7 +114732,7 @@
    ]
   },
   {
-   "id": "stoc2016:038",
+   "id": "stoc2016:040",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -114731,7 +114754,7 @@
    ]
   },
   {
-   "id": "stoc2016:039",
+   "id": "stoc2016:041",
    "edition": 48,
    "year": 2016,
    "kind": "session",
@@ -114746,7 +114769,7 @@
    ]
   },
   {
-   "id": "stoc2016:040",
+   "id": "stoc2016:042",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -114760,7 +114783,7 @@
    ]
   },
   {
-   "id": "stoc2016:041",
+   "id": "stoc2016:043",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -114778,7 +114801,7 @@
    ]
   },
   {
-   "id": "stoc2016:042",
+   "id": "stoc2016:044",
    "edition": 48,
    "year": 2016,
    "kind": "session",
@@ -114793,7 +114816,7 @@
    ]
   },
   {
-   "id": "stoc2016:043",
+   "id": "stoc2016:045",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -114807,7 +114830,7 @@
    ]
   },
   {
-   "id": "stoc2016:044",
+   "id": "stoc2016:046",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -114833,7 +114856,7 @@
    ]
   },
   {
-   "id": "stoc2016:045",
+   "id": "stoc2016:047",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -114851,7 +114874,7 @@
    ]
   },
   {
-   "id": "stoc2016:046",
+   "id": "stoc2016:048",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -114873,7 +114896,7 @@
    ]
   },
   {
-   "id": "stoc2016:047",
+   "id": "stoc2016:049",
    "edition": 48,
    "year": 2016,
    "kind": "session",
@@ -114888,7 +114911,7 @@
    ]
   },
   {
-   "id": "stoc2016:048",
+   "id": "stoc2016:050",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -114906,7 +114929,7 @@
    ]
   },
   {
-   "id": "stoc2016:049",
+   "id": "stoc2016:051",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -114928,7 +114951,7 @@
    ]
   },
   {
-   "id": "stoc2016:050",
+   "id": "stoc2016:052",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -114958,7 +114981,7 @@
    ]
   },
   {
-   "id": "stoc2016:051",
+   "id": "stoc2016:053",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -114976,7 +114999,7 @@
    ]
   },
   {
-   "id": "stoc2016:052",
+   "id": "stoc2016:054",
    "edition": 48,
    "year": 2016,
    "kind": "session",
@@ -114991,7 +115014,7 @@
    ]
   },
   {
-   "id": "stoc2016:053",
+   "id": "stoc2016:055",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -115013,7 +115036,7 @@
    ]
   },
   {
-   "id": "stoc2016:054",
+   "id": "stoc2016:056",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -115055,7 +115078,7 @@
    ]
   },
   {
-   "id": "stoc2016:055",
+   "id": "stoc2016:057",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -115077,7 +115100,7 @@
    ]
   },
   {
-   "id": "stoc2016:056",
+   "id": "stoc2016:058",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -115103,7 +115126,7 @@
    ]
   },
   {
-   "id": "stoc2016:057",
+   "id": "stoc2016:059",
    "edition": 48,
    "year": 2016,
    "kind": "session",
@@ -115118,7 +115141,7 @@
    ]
   },
   {
-   "id": "stoc2016:058",
+   "id": "stoc2016:060",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -115140,7 +115163,7 @@
    ]
   },
   {
-   "id": "stoc2016:059",
+   "id": "stoc2016:061",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -115162,7 +115185,7 @@
    ]
   },
   {
-   "id": "stoc2016:060",
+   "id": "stoc2016:062",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -115184,7 +115207,7 @@
    ]
   },
   {
-   "id": "stoc2016:061",
+   "id": "stoc2016:063",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -115198,7 +115221,7 @@
    ]
   },
   {
-   "id": "stoc2016:062",
+   "id": "stoc2016:064",
    "edition": 48,
    "year": 2016,
    "kind": "session",
@@ -115213,7 +115236,7 @@
    ]
   },
   {
-   "id": "stoc2016:063",
+   "id": "stoc2016:065",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -115235,7 +115258,7 @@
    ]
   },
   {
-   "id": "stoc2016:064",
+   "id": "stoc2016:066",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -115261,7 +115284,7 @@
    ]
   },
   {
-   "id": "stoc2016:065",
+   "id": "stoc2016:067",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -115291,7 +115314,7 @@
    ]
   },
   {
-   "id": "stoc2016:066",
+   "id": "stoc2016:068",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -115317,7 +115340,7 @@
    ]
   },
   {
-   "id": "stoc2016:067",
+   "id": "stoc2016:069",
    "edition": 48,
    "year": 2016,
    "kind": "session",
@@ -115332,7 +115355,7 @@
    ]
   },
   {
-   "id": "stoc2016:068",
+   "id": "stoc2016:070",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -115358,7 +115381,7 @@
    ]
   },
   {
-   "id": "stoc2016:069",
+   "id": "stoc2016:071",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -115380,7 +115403,7 @@
    ]
   },
   {
-   "id": "stoc2016:070",
+   "id": "stoc2016:072",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -115398,7 +115421,7 @@
    ]
   },
   {
-   "id": "stoc2016:071",
+   "id": "stoc2016:073",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -115424,7 +115447,7 @@
    ]
   },
   {
-   "id": "stoc2016:072",
+   "id": "stoc2016:074",
    "edition": 48,
    "year": 2016,
    "kind": "session",
@@ -115439,7 +115462,7 @@
    ]
   },
   {
-   "id": "stoc2016:073",
+   "id": "stoc2016:075",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -115473,7 +115496,7 @@
    ]
   },
   {
-   "id": "stoc2016:074",
+   "id": "stoc2016:076",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -115491,7 +115514,7 @@
    ]
   },
   {
-   "id": "stoc2016:075",
+   "id": "stoc2016:077",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -115505,7 +115528,7 @@
    ]
   },
   {
-   "id": "stoc2016:076",
+   "id": "stoc2016:078",
    "edition": 48,
    "year": 2016,
    "kind": "session",
@@ -115520,7 +115543,7 @@
    ]
   },
   {
-   "id": "stoc2016:077",
+   "id": "stoc2016:079",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -115542,7 +115565,7 @@
    ]
   },
   {
-   "id": "stoc2016:078",
+   "id": "stoc2016:080",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -115564,7 +115587,7 @@
    ]
   },
   {
-   "id": "stoc2016:079",
+   "id": "stoc2016:081",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -115582,7 +115605,7 @@
    ]
   },
   {
-   "id": "stoc2016:080",
+   "id": "stoc2016:082",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -115608,7 +115631,7 @@
    ]
   },
   {
-   "id": "stoc2016:081",
+   "id": "stoc2016:083",
    "edition": 48,
    "year": 2016,
    "kind": "session",
@@ -115623,7 +115646,7 @@
    ]
   },
   {
-   "id": "stoc2016:082",
+   "id": "stoc2016:084",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -115645,7 +115668,7 @@
    ]
   },
   {
-   "id": "stoc2016:083",
+   "id": "stoc2016:085",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -115671,7 +115694,7 @@
    ]
   },
   {
-   "id": "stoc2016:084",
+   "id": "stoc2016:086",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -115685,7 +115708,7 @@
    ]
   },
   {
-   "id": "stoc2016:085",
+   "id": "stoc2016:087",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -115699,7 +115722,7 @@
    ]
   },
   {
-   "id": "stoc2016:086",
+   "id": "stoc2016:088",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -115733,7 +115756,7 @@
    ]
   },
   {
-   "id": "stoc2016:087",
+   "id": "stoc2016:089",
    "edition": 48,
    "year": 2016,
    "kind": "session",
@@ -115748,7 +115771,7 @@
    ]
   },
   {
-   "id": "stoc2016:088",
+   "id": "stoc2016:090",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -115766,7 +115789,7 @@
    ]
   },
   {
-   "id": "stoc2016:089",
+   "id": "stoc2016:091",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -115788,7 +115811,7 @@
    ]
   },
   {
-   "id": "stoc2016:090",
+   "id": "stoc2016:092",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -115818,7 +115841,7 @@
    ]
   },
   {
-   "id": "stoc2016:091",
+   "id": "stoc2016:093",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -115840,7 +115863,7 @@
    ]
   },
   {
-   "id": "stoc2016:092",
+   "id": "stoc2016:094",
    "edition": 48,
    "year": 2016,
    "kind": "session",
@@ -115855,7 +115878,7 @@
    ]
   },
   {
-   "id": "stoc2016:093",
+   "id": "stoc2016:095",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -115877,7 +115900,7 @@
    ]
   },
   {
-   "id": "stoc2016:094",
+   "id": "stoc2016:096",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -115891,7 +115914,7 @@
    ]
   },
   {
-   "id": "stoc2016:095",
+   "id": "stoc2016:097",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -115905,7 +115928,7 @@
    ]
   },
   {
-   "id": "stoc2016:096",
+   "id": "stoc2016:098",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -115923,7 +115946,7 @@
    ]
   },
   {
-   "id": "stoc2016:097",
+   "id": "stoc2016:099",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -115953,7 +115976,7 @@
    ]
   },
   {
-   "id": "stoc2016:098",
+   "id": "stoc2016:100",
    "edition": 48,
    "year": 2016,
    "kind": "session",
@@ -115968,7 +115991,7 @@
    ]
   },
   {
-   "id": "stoc2016:099",
+   "id": "stoc2016:101",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -115990,7 +116013,7 @@
    ]
   },
   {
-   "id": "stoc2016:100",
+   "id": "stoc2016:102",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -116004,7 +116027,7 @@
    ]
   },
   {
-   "id": "stoc2016:101",
+   "id": "stoc2016:103",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -116026,7 +116049,7 @@
    ]
   },
   {
-   "id": "stoc2016:102",
+   "id": "stoc2016:104",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -116056,7 +116079,7 @@
    ]
   },
   {
-   "id": "stoc2016:103",
+   "id": "stoc2016:105",
    "edition": 48,
    "year": 2016,
    "kind": "session",
@@ -116071,7 +116094,7 @@
    ]
   },
   {
-   "id": "stoc2016:104",
+   "id": "stoc2016:106",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -116093,7 +116116,7 @@
    ]
   },
   {
-   "id": "stoc2016:105",
+   "id": "stoc2016:107",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -116107,7 +116130,7 @@
    ]
   },
   {
-   "id": "stoc2016:106",
+   "id": "stoc2016:108",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -116133,7 +116156,7 @@
    ]
   },
   {
-   "id": "stoc2016:107",
+   "id": "stoc2016:109",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -116163,7 +116186,7 @@
    ]
   },
   {
-   "id": "stoc2016:108",
+   "id": "stoc2016:110",
    "edition": 48,
    "year": 2016,
    "kind": "session",
@@ -116178,7 +116201,7 @@
    ]
   },
   {
-   "id": "stoc2016:109",
+   "id": "stoc2016:111",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -116196,7 +116219,7 @@
    ]
   },
   {
-   "id": "stoc2016:110",
+   "id": "stoc2016:112",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -116218,7 +116241,7 @@
    ]
   },
   {
-   "id": "stoc2016:111",
+   "id": "stoc2016:113",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -116252,7 +116275,7 @@
    ]
   },
   {
-   "id": "stoc2016:112",
+   "id": "stoc2016:114",
    "edition": 48,
    "year": 2016,
    "kind": "session",
@@ -116267,7 +116290,7 @@
    ]
   },
   {
-   "id": "stoc2016:113",
+   "id": "stoc2016:115",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -116285,7 +116308,7 @@
    ]
   },
   {
-   "id": "stoc2016:114",
+   "id": "stoc2016:116",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -116311,7 +116334,7 @@
    ]
   },
   {
-   "id": "stoc2016:115",
+   "id": "stoc2016:117",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -116341,7 +116364,7 @@
    ]
   },
   {
-   "id": "stoc2016:116",
+   "id": "stoc2016:118",
    "edition": 48,
    "year": 2016,
    "kind": "session",
@@ -116350,7 +116373,7 @@
    "people": []
   },
   {
-   "id": "stoc2016:117",
+   "id": "stoc2016:119",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -116372,7 +116395,7 @@
    ]
   },
   {
-   "id": "stoc2016:118",
+   "id": "stoc2016:120",
    "edition": 48,
    "year": 2016,
    "kind": "paper",
@@ -116398,7 +116421,7 @@
    ]
   },
   {
-   "id": "stoc2016:119",
+   "id": "stoc2016:121",
    "edition": 48,
    "year": 2016,
    "kind": "paper",

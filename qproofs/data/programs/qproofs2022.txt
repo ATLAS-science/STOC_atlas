@@ -1,0 +1,15 @@
+# Quantum Proofs 2022 (1st Quantum Proofs), held with STOC 2022
+# source: https://www.dcs.warwick.ac.uk/~tomgur/quantumproofs.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Alessandro Chiesa {Alessandro Chiesa Dblpchxifde} [organizer]; Tom Gur {Tom Gur Dblpaixbbcej} [organizer]; Dakshita Khurana {Dakshita Khurana Dblpeaxbabcf} [organizer]; Giulio Malavolta {Giulio Malavolta Dblpbeixbdae} [organizer]; Thomas Vidick {Thomas Vidick Dblpjexgbhd} [organizer]
+@session Programme | 
+@talk Introduction to quantum proofs (tutorial) | Sevag Gharibian {Sevag Gharibian Dblpdixbgaf}
+@talk Classical Verification of Quantum Computation (tutorial) | Giulio Malavolta {Giulio Malavolta Dblpbeixbdae}
+@talk Constructive Post-Quantum Reductions | Zvika Brakerski {Zvika Brakerski Dblpfdxbaif}
+@talk Post-quantum cryptographic proofs | Nicholas Spooner {Nicholas Spooner Dblpbgdxfgcd}
+@talk Quantum Rewinding for Zero-Knowledge | Nai-Hui Chia {Nai-Hui Chia Dblpbcbxedbh}
+@talk MIP* - Bell inequalities meet the PCP theorem | Anand Natarajan {Anand Natarajan Dblpchxecheyb}
+@talk Non-signalling proofs | Igor Shinkar {Igor Shinkar Dblpbcxidid}
+@talk Proofs of quantumness | Alexandru Gheorghiu {Alexandru Gheorghiu Dblpbjjxbibj}

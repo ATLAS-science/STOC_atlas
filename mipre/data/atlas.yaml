@@ -1,0 +1,23 @@
+# Settings of the MIP* = RE atlas. It has no repository of its own: it lives in the folder mipre/ of the STOC atlas,
+# and its page is docs/mipre/ (build: ATLAS_SUB=mipre).
+id: mipre
+short: "MIP* = RE"
+name: "Workshop on MIP* = RE"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/STOC_atlas
+site: https://atlas-science.github.io/STOC_atlas/mipre/
+intro: >-
+  Every circle is a person who took part in MIP* = RE, the Workshop on MIP* = RE:
+  a workshop on one famous theorem: two quantum players who cannot talk to each other can convince a judge of the answer to incredibly hard questions.
+  It met with STOC 2021, online.
+  The programme has talks only, no written papers, so a line joins people who organized the workshop or gave a talk together.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the programme comes from the pages of the workshop (https://www.cs.utexas.edu/~wright/stoc21/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Every known workshop is here.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

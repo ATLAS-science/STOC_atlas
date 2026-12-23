@@ -1,0 +1,8 @@
+edition,year,kind,title,people,session,track,programme
+1,2018,session,Organizers,,,,thresholds2018.txt
+1,2018,talk,Organizing committee,Samuel B. Hopkins (organizer); Andrea Montanari (organizer); David Steurer (organizer),Organizers,,thresholds2018.txt
+1,2018,session,Programme,,,,thresholds2018.txt
+1,2018,talk,Statistics-vs-information gaps for a selection of problems,Florent Krzakala,Programme,,thresholds2018.txt
+1,2018,talk,Phase transitions in random CSPs,Nike Sun,Programme,,thresholds2018.txt
+1,2018,talk,Complexity of learning in partially specified and semirandom models,Jacob Steinhardt,Programme,,thresholds2018.txt
+1,2018,talk,"Sum of squares proofs, bounded (almost) independence, and thresholds for planted problems",Samuel B. Hopkins,Programme,,thresholds2018.txt

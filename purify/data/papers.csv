@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,session,Organizers,,,,purify2026.txt
+1,2026,talk,Organizing committee,Angelos Pelecanos (organizer); Jack Spilecki (organizer); Ewin Tang (organizer); John Wright (organizer),Organizers,,purify2026.txt
+1,2026,session,Programme,,,,purify2026.txt
+1,2026,talk,The random purification channel,John Wright,Programme,,purify2026.txt
+1,2026,talk,Quantum state tomography via the random purification channel,Jack Spilecki,Programme,,purify2026.txt
+1,2026,talk,Random Stinespring superchannel: converting channel queries into dilation isometry queries,Marco Fanizza,Programme,,purify2026.txt
+1,2026,talk,Quantum channel tomography: optimal bounds and a Heisenberg-to-classical phase transition,Kean Chen,Programme,,purify2026.txt
+1,2026,talk,Towards sample-optimal learning of bosonic Gaussian quantum states,Senrui Chen,Programme,,purify2026.txt
+1,2026,talk,Less is more: on copy complexity in quantum cryptography,Eli Goldin,Programme,,purify2026.txt

@@ -1,0 +1,11 @@
+# One row per programme item of Unsupervised Machine Learning. Read by tools/import_items.py.
+year	kind	title	people	source
+2014	session	Organizers		https://acm-stoc.org/stoc2014/tutorials.shtml
+2014	talk	Organizing committee	Sanjeev Arora [organizer]#a/SArora;Rong Ge [organizer]#89/6869-1;Ankur Moitra [organizer]#04/952	https://acm-stoc.org/stoc2014/tutorials.shtml
+2014	session	Programme		https://acm-stoc.org/stoc2014/tutorials.shtml
+2014	talk	Intractable problems in unsupervised learning: a new frontier for theoretical CS	Sanjeev Arora#a/SArora	https://acm-stoc.org/stoc2014/tutorials.shtml
+2014	talk	Nonconvex optimization techniques in ML (including deep learning) and their surprising power	Yann LeCun#l/YannLeCun	https://acm-stoc.org/stoc2014/tutorials.shtml
+2014	talk	Lower bounds on the performance of polynomial-time algorithms for sparse linear regression	Michael I. Jordan#j/MichaelIJordan	https://acm-stoc.org/stoc2014/tutorials.shtml
+2014	talk	Tensor-decomposition based approaches for model fitting	Daniel Hsu#h/DanielHsu	https://acm-stoc.org/stoc2014/tutorials.shtml
+2014	talk	Provable algorithms for dictionary learning/sparse coding (and analysis of nonconvex heuristics)	Ankur Moitra#04/952	https://acm-stoc.org/stoc2014/tutorials.shtml
+2014	talk	Provable algorithms for learning some deep nets	Rong Ge#89/6869-1	https://acm-stoc.org/stoc2014/tutorials.shtml

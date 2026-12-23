@@ -1,0 +1,15 @@
+# Constructive Complexity Theory 2025 (1st Constructive Complexity Theory), held with STOC 2025
+# source: https://feasible-math.org/events/CCT25/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Marco Carmosino {Marco Carmosino Dblpijxbbdea} [organizer]; Stefan Grosser {Stefan Grosser Dblpcijxchhg} [organizer]; Neil Thapen {Neil Thapen Dblpeexbgbc} [organizer]; Iddo Tzameret {Iddo Tzameret Dblpgdxfhch} [organizer]
+@session Programme | 
+@talk Introduction: Formulating Complexity Theory as a Collection of Computational Problems | Marco Carmosino {Marco Carmosino Dblpijxbbdea}
+@talk Introduction: Bounded Arithmetic (with Examples in Formalizing Classical Algorithms) | Jiatu Li {Jiatu Li Dblpcibxhdfb}
+@talk Introduction: Witnessing Theorems - Converting Proofs into Algorithms | Samuel R. Buss {Samuel R. Buss Dblpbxsamuelrbuss}
+@talk Introduction: Approximate Counting in Bounded Arithmetic | Emil Jeřábek {Emil Jeřábek Dblpfexbaab}
+@talk The Proof Analysis Problem | Noel Arteche {Noel Arteche Dblpdgjxeiaf}
+@talk Prime Factorization in Models of PV_1 | Ondřej Ježil {Ondřej Ježil Dblpddjxagid}
+@talk Algorithmic Formulations | R. Ryan Williams {R. Ryan Williams Dblpwxryanwilliams}
+@panel Future of Constructive Complexity and Logical Foundations | Marco Carmosino {Marco Carmosino Dblpijxbbdea} [moderator]; Samuel R. Buss {Samuel R. Buss Dblpbxsamuelrbuss}; Ján Pich {Ján Pich Dblpghxihch}; Pavel Pudlák {Pavel Pudlák Dblpjaxecie}; Iddo Tzameret {Iddo Tzameret Dblpgdxfhch}

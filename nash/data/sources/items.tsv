@@ -1,0 +1,8 @@
+# One row per programme item of Nash Welfare. Read by tools/import_items.py.
+year	kind	title	people	source
+2019	session	Organizers		https://acm-stoc.org/stoc2019/
+2019	talk	Organizing committee	Nima Anari [organizer]#60/8821;Jugal Garg [organizer]#04/7867;Vasilis Gkatzelis [organizer]#72/7609	https://acm-stoc.org/stoc2019/
+2019	session	Programme		https://acm-stoc.org/stoc2019/
+2019	talk	Approximating the Nash Social Welfare with Indivisible Items	Vasilis Gkatzelis#72/7609	https://acm-stoc.org/stoc2019/
+2019	talk	Nash Social Welfare Beyond Symmetric Agents with Additive Valuations	Jugal Garg#04/7867	https://acm-stoc.org/stoc2019/
+2019	talk	Nash Social Welfare and Stable Polynomials	Nima Anari#60/8821	https://acm-stoc.org/stoc2019/

@@ -1,0 +1,23 @@
+# Settings of the Robustness and Nonconvexity atlas. It has no repository of its own: it lives in the folder robustml/ of the STOC atlas,
+# and its page is docs/robustml/ (build: ATLAS_SUB=robustml).
+id: robustml
+short: "Robustness and Nonconvexity"
+name: "Workshop on New Challenges in Machine Learning: Robustness and Nonconvexity"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/STOC_atlas
+site: https://atlas-science.github.io/STOC_atlas/robustml/
+intro: >-
+  Every circle is a person who took part in Robustness and Nonconvexity, the Workshop on New Challenges in Machine Learning: Robustness and Nonconvexity:
+  a workshop on learning from spoiled data and on tasks that look like a landscape with many valleys, where it is hard to find the deepest one.
+  It met with STOC 2017.
+  The programme has talks only, no written papers, so a line joins people who organized the workshop or gave a talk together.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the programme comes from the pages of the workshop (https://users.cs.duke.edu/~rongge/stoc2017ml/stoc2017ml.html).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the posters.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

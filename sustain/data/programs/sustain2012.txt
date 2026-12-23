@@ -1,0 +1,6 @@
+# Computational Sustainability 2012 (1st Computational Sustainability), held with STOC 2012
+# source: https://acm-stoc.org/stoc2012/program.htm (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Steven Phillips {Steven Phillips Dblpcixbehe} [organizer]; Kirk Pruhs {Kirk Pruhs Dblppxkirkpruhs} [organizer]; David B. Shmoys {David B. Shmoys Dblpsxdavidbshmoys} [organizer]

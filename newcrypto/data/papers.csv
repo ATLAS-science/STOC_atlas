@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,session,Organizers,,,,newcrypto2026.txt
+1,2026,talk,Organizing committee,Aayush Jain (organizer); Amit Sahai (organizer),Organizers,,newcrypto2026.txt
+1,2026,session,Programme,,,,newcrypto2026.txt
+1,2026,talk,"The Research Agenda (tutorial, part 1)",Amit Sahai,Programme,,newcrypto2026.txt
+1,2026,talk,"Public Key Encryption from High-Corruption Constraint Satisfaction Problems (tutorial, part 2)",Isaac Hair,Programme,,newcrypto2026.txt
+1,2026,talk,Talk without a printed title,Ryan O'Donnell,Programme,,newcrypto2026.txt
+1,2026,talk,(When) are new average-case problems truly hard?,Pravesh K. Kothari,Programme,,newcrypto2026.txt
+1,2026,talk,Seeking advantage with decoded quantum interferometry,Noah Shutty,Programme,,newcrypto2026.txt
+1,2026,panel,Open problems,Isaac Hair; Pravesh K. Kothari; Amit Sahai,Programme,,newcrypto2026.txt

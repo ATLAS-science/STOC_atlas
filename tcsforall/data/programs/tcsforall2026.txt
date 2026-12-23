@@ -1,0 +1,13 @@
+# TCS for All 2026 (9th TCS for All), held with STOC 2026
+# source: https://sigact.org/tcsforall/9th-tcs-for-all-meeting/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Debarati Das {Debarati Das Dblpbefxacejyb} [organizer]; Sumegha Garg {Sumegha Garg Dblpbidxgfee} [organizer]; Elena Grigorescu {Elena Grigorescu Dblpahxbfgc} [organizer]; Barna Saha {Barna Saha Dblpggxdach} [organizer]; Virginia Vassilevska Williams {Virginia Vassilevska Williams Dblpgdxidbj} [organizer]
+@session Programme | 
+@talk Learning Theory in the Wild: Foundations of Missing Data and Language Generation | Anay Mehrotra {Anay Mehrotra Dblpcdexiiai}
+@talk Adversarial Robustness for Small Frequency Moments | Elena Gribelyuk {Elena Gribelyuk Dblpdhjxhabb}
+@talk Fault-Tolerance in Length-Constrained Network Design | Rhea Jain {Rhea Jain Dblpcidxjiah}
+@talk Optimal Sparsification of Gaussian Suprema | Shivam Nadimpalli {Shivam Nadimpalli Dblpcicxbehd}
+@talk A Perfectly Truthful Calibration Measure | Yifan Wu {Yifan Wu Dblpcfxhabjyf}
+@panel Ask Me Anything | Sepehr Assadi {Sepehr Assadi Dblpbcfxcjad}; Kamesh Munagala {Kamesh Munagala Dblpmxkameshmunagala}; Rocco A. Servedio {Rocco A. Servedio Dblpsxraservedio}

@@ -1,0 +1,13 @@
+# Efficient Distribution Estimation 2014 (1st Efficient Distribution Estimation), held with STOC 2014
+# source: https://acm-stoc.org/stoc2014/tutorials.shtml (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Ilias Diakonikolas {Ilias Diakonikolas Dblpdxiliasdiakonikolas} [organizer]; Gregory Valiant {Gregory Valiant Dblpiaxgaag} [organizer]
+@session Programme | 
+@talk Taming distributions over big domains | Ronitt Rubinfeld {Ronitt Rubinfeld Dblprxronittrubinfeld}
+@talk A complexity theoretic perspective on unsupervised learning | Rocco A. Servedio {Rocco A. Servedio Dblpsxraservedio}
+@talk Distributional Property Testing and Estimation: Past, Present, and Future | Gregory Valiant {Gregory Valiant Dblpiaxgaag}
+@talk Lower Bound Techniques for Statistical Estimation Tasks | Paul Valiant {Paul Valiant Dblpicxcebh}
+@talk Beyond Histograms: Exploiting Structure in Distribution Estimation | Ilias Diakonikolas {Ilias Diakonikolas Dblpdxiliasdiakonikolas}
+@talk Beyond Berry Esseen: Structure and Learning of Sums of Random Variables | Constantinos Daskalakis {Constantinos Daskalakis Dblpdxconstantinosdaskalakis}

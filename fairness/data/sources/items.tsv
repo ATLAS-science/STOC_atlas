@@ -1,0 +1,9 @@
+# One row per programme item of Algorithmic Fairness. Read by tools/import_items.py.
+year	kind	title	people	source
+2018	session	Organizers		https://acm-stoc.org/stoc2018/
+2018	talk	Organizing committee	Cynthia Dwork [organizer]#83/6616;Guy N. Rothblum [organizer]#00/6232	https://acm-stoc.org/stoc2018/
+2018	session	Programme		https://acm-stoc.org/stoc2018/
+2018	talk	Fundamentals	Cynthia Dwork#83/6616	https://acm-stoc.org/stoc2018/
+2018	talk	Composition results for group fairness	Cynthia Dwork#83/6616	https://acm-stoc.org/stoc2018/
+2018	talk	Algorithms and hardness results	Michael J. Kearns#78/6858	https://acm-stoc.org/stoc2018/
+2018	talk	Fairness in machine learning	Toniann Pitassi#p/TPitassi	https://acm-stoc.org/stoc2018/

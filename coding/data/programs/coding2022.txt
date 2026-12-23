@@ -1,0 +1,16 @@
+# Algorithmic Coding Theory 2022 (1st Algorithmic Coding Theory), held with STOC 2022
+# source: https://sites.google.com/view/coding-theory-stoc22/home (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Noga Ron-Zewi {Noga Ron-Zewi Dblpfexihch} [organizer]; Mary Wootters {Mary Wootters Dblphjxhabj} [organizer]
+@session Programme | 
+@talk Invited talk without a printed title (Dinur) | Irit Dinur {Irit Dinur Dblpbixdijb}
+@talk Invited talk without a printed title (Kopparty) | Swastik Kopparty {Swastik Kopparty Dblpiaxeigg}
+@talk Invited talk without a printed title (Lubotzky) | Alexander Lubotzky {Alexander Lubotzky Dblpddxbaah}
+@talk Invited talk without a printed title (Mosheiff) | Jonathan Mosheiff {Jonathan Mosheiff Dblpbddxbbec}
+@talk Invited talk without a printed title (Pfister) | Henry D. Pfister {Henry D. Pfister Dblpjcxgfae}
+@talk Invited talk without a printed title (Saraf) | Shubhangi Saraf {Shubhangi Saraf Dblphfxhcej}
+@talk Invited talk without a printed title (Sudan) | Madhu Sudan {Madhu Sudan Dblpsxmadhusudan}
+@talk Invited talk without a printed title (Ta-Shma) | Amnon Ta-Shma {Amnon Ta-Shma Dblptxamnontashma}
+@talk Invited talk without a printed title (Tulsiani) | Madhur Tulsiani {Madhur Tulsiani Dblpgdxfaae}

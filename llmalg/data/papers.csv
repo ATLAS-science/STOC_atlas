@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,session,Organizers,,,,llmalg2024.txt
+1,2024,talk,Organizing committee,Janardhan Kulkarni (organizer); Jelani Nelson (organizer); Atri Rudra (organizer); Julian Shun (organizer),Organizers,,llmalg2024.txt
+1,2024,session,Programme,,,,llmalg2024.txt
+1,2024,talk,Three Key Ideas in the LLM Revolution (tutorial),Janardhan Kulkarni,Programme,,llmalg2024.txt
+1,2024,talk,Abstracting away the Deep Learning Mumbo-Jumbo (with Arithmetic Circuits) (tutorial),Atri Rudra,Programme,,llmalg2024.txt
+1,2024,talk,Hardware-Aware Efficient Primitives for Machine Learning,Daniel Y. Fu,Programme,,llmalg2024.txt
+1,2024,talk,Understanding and improving efficient machine learning models,Simran Arora,Programme,,llmalg2024.txt
+1,2024,talk,How Far Can LLMs Go? Computational Limits on the Underlying Neural Architectures,Ashish Sabharwal,Programme,,llmalg2024.txt
+1,2024,talk,"Physics of Language Models: from Newton, Kepler, Brahe to a Level-2 Reasoning Skill Beyond Humans",Zeyuan Allen-Zhu,Programme,,llmalg2024.txt

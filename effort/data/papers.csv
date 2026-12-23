@@ -1,0 +1,14 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,session,Organizers,,,,effort2022.txt
+1,2022,talk,Organizing committee,Michal Feldman (organizer); Brendan Lucier (organizer),Organizers,,effort2022.txt
+1,2022,session,Programme,,,,effort2022.txt
+1,2022,talk,Algorithmic Contract Theory (tutorial),Paul Dütting; Inbal Talgam-Cohen,Programme,,effort2022.txt
+1,2022,talk,Do we incentivize honest effort or gaming in incentive-aware learning? (tutorial),Chara Podimata,Programme,,effort2022.txt
+1,2022,talk,Mechanism Design for the Classroom (Optimization of Scoring Rules),Jason D. Hartline,Programme,,effort2022.txt
+1,2022,talk,Optimal Scoring Rules for Multi-dimensional Effort,Yifan Wu,Programme,,effort2022.txt
+1,2022,talk,Simple and Approximately Optimal Contracts for Payment for Ecosystem Services,Itai Ashlagi,Programme,,effort2022.txt
+1,2022,talk,"Contracts with Information Acquisition, via Scoring Rules",Bo Waggoner,Programme,,effort2022.txt
+1,2022,talk,Contracts with Types: Moral Hazard meets Adverse Selection,Jon Schneider,Programme,,effort2022.txt
+1,2022,talk,Combinatorial Contracts,Tomer Ezra,Programme,,effort2022.txt
+1,2022,talk,Delegated probing in stochastic combinatorial optimization,Shaddin Dughmi,Programme,,effort2022.txt
+1,2022,talk,Simple Delegated Choice,Samuel Taggart,Programme,,effort2022.txt

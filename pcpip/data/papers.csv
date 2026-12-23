@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2017,session,Organizers,,,,pcpip2017.txt
+1,2017,talk,Organizing committee,Eli Ben-Sasson (organizer); Alessandro Chiesa (organizer); Yuval Ishai (organizer),Organizers,,pcpip2017.txt
+1,2017,session,Programme,,,,pcpip2017.txt
+1,2017,talk,Foundations of Blockchains,Rafael Pass,Programme,,pcpip2017.txt
+1,2017,talk,Verifiable Computing: Between Theory and Practice,Justin Thaler,Programme,,pcpip2017.txt
+1,2017,talk,Doubly-Efficient Interactive Proofs,Ron D. Rothblum,Programme,,pcpip2017.txt
+1,2017,talk,Concretely Efficient Computational Integrity from PCPs,Eli Ben-Sasson,Programme,,pcpip2017.txt
+1,2017,talk,A New Perspective on Delegating Computation,Yael Tauman Kalai,Programme,,pcpip2017.txt
+1,2017,talk,Succinct Arguments: Constructions and Open Problems,Alessandro Chiesa,Programme,,pcpip2017.txt

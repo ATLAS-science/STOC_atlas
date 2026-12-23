@@ -1,0 +1,4 @@
+# One row per programme item of Massively Parallel Computation. Read by tools/import_items.py.
+year	kind	title	people	source
+2015	session	Organizers		https://acm-stoc.org/stoc2015/program.html
+2015	talk	Organizing committee	Ashish Goel [organizer]#g/AshishGoel;Sergei Vassilvitskii [organizer]#31/6854;Grigory Yaroslavtsev [organizer]#31/7137	https://acm-stoc.org/stoc2015/program.html
