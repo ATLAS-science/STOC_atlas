@@ -12,4 +12,4 @@
 # host     the conference it was held together with that year (no field: it met on its own)
 # Made by tools/import_items.py from data/sources/editions.tsv.
 
-- {n: 1, year: 2012, dates: "May 19, 2012", place: "New York, NY, USA", web: "https://acm-stoc.org/stoc2012/program.htm", program: "compsust2012.txt", checked: true, host: stoc}   # 1st Computational Sustainability
+- {n: 1, year: 2012, dates: "May 19, 2012", place: "New York, NY, USA", web: "https://acm-stoc.org/stoc2012/program.htm", program: "sustcomp2012.txt", checked: true, host: stoc}   # 1st Computational Sustainability
