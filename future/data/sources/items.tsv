@@ -1,0 +1,10 @@
+# One row per programme item of TCS: Looking into the Future. Read by tools/import_items.py.
+year	kind	title	people	source
+2018	session	Organizers		https://acm-stoc.org/stoc2018/
+2018	talk	Organizing committee	Samir Khuller [organizer]#k/SamirKhuller;Naveen Garg [organizer]#g/NaveenGarg;Aranyak Mehta [organizer]#23/6337	https://acm-stoc.org/stoc2018/
+2018	session	Programme		https://acm-stoc.org/stoc2018/
+2018	talk	The Conscious Turing Machine	Manuel Blum#b/ManuelBlum	https://acm-stoc.org/stoc2018/
+2018	talk	Causality Inference	Leonard J. Schulman#53/4745	https://acm-stoc.org/stoc2018/
+2018	talk	Memes, Genes, and Cenes	Leonard M. Adleman#a/LeonardMAdleman	https://acm-stoc.org/stoc2018/
+2018	talk	Finding Connected Colorful Subgraphs	Richard M. Karp#k/RichardMKarp	https://acm-stoc.org/stoc2018/
+2018	talk	Quantum supremacy and certifiable randomness	Umesh V. Vazirani#v/UVVazirani	https://acm-stoc.org/stoc2018/

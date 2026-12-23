@@ -1,0 +1,10 @@
+# One row per programme item of Robust Streaming. Read by tools/import_items.py.
+year	kind	title	people	source
+2021	session	Organizers		https://rajeshjayaram.com/stoc-2021-robust-streaming-workshop.html
+2021	talk	Organizing committee	Omri Ben-Eliezer [organizer]#170/8023;Rajesh Jayaram [organizer]#202/9970;Uri Stemmer [organizer]#125/8532	https://rajeshjayaram.com/stoc-2021-robust-streaming-workshop.html
+2021	session	Programme		https://rajeshjayaram.com/stoc-2021-robust-streaming-workshop.html
+2021	talk	Adversarially Robust Streaming Algorithms	David P. Woodruff#w/DPWoodruff	https://rajeshjayaram.com/stoc-2021-robust-streaming-workshop.html
+2021	talk	Adversarial Laws of Large Numbers for Sampling Algorithms	Yuval Dagan#190/7292	https://rajeshjayaram.com/stoc-2021-robust-streaming-workshop.html
+2021	talk	Adversarially Robust Streaming Algorithms via Differential Privacy	Haim Kaplan#48/3950	https://rajeshjayaram.com/stoc-2021-robust-streaming-workshop.html
+2021	talk	Separating Adaptive Streaming from Oblivious Streaming	Uri Stemmer#125/8532	https://rajeshjayaram.com/stoc-2021-robust-streaming-workshop.html
+2021	talk	A General Framework for Adaptive Data Structures	Yeshwanth Cherapanamjeri#182/2247	https://rajeshjayaram.com/stoc-2021-robust-streaming-workshop.html

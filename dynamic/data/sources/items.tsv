@@ -1,0 +1,15 @@
+# One row per programme item of Dynamic Algorithms. Read by tools/import_items.py.
+year	kind	title	people	source
+2022	session	Organizers		https://sites.google.com/view/stoc22-dynamic-workshop/
+2022	talk	Organizing committee	Sayan Bhattacharya [organizer]#57/3907;Thatchaphol Saranurak [organizer]#123/4694	https://sites.google.com/view/stoc22-dynamic-workshop/
+2022	session	Programme		https://sites.google.com/view/stoc22-dynamic-workshop/
+2022	talk	Invitation to dynamic algorithms	Sayan Bhattacharya#57/3907;Thatchaphol Saranurak#123/4694	https://sites.google.com/view/stoc22-dynamic-workshop/
+2022	talk	Dynamic algorithms and optimization	Richard Peng#46/7997	https://sites.google.com/view/stoc22-dynamic-workshop/
+2022	panel	Future directions for dynamic algorithms	Amir Abboud#129/1654;Sayan Bhattacharya#57/3907;Anupam Gupta#27/2931;Valerie King#k/ValerieKing;Aaron Sidford#125/2326	https://sites.google.com/view/stoc22-dynamic-workshop/
+2022	talk	Dynamic matching algorithms and dynamic matching sparsifiers	David Wajc#92/10524	https://sites.google.com/view/stoc22-dynamic-workshop/
+2022	talk	Dynamic algebraic algorithms for linear programs	Jan van den Brand#196/3762	https://sites.google.com/view/stoc22-dynamic-workshop/
+2022	talk	Vertex sparsification in dynamic algorithms and beyond	Gramoz Goranci#179/2404	https://sites.google.com/view/stoc22-dynamic-workshop/
+2022	talk	Using expanders for dynamic graph algorithms: a survey of tools	Thatchaphol Saranurak#123/4694	https://sites.google.com/view/stoc22-dynamic-workshop/
+2022	talk	Dynamic Data Structures in Machine Learning	Omri Weinstein#85/9060	https://sites.google.com/view/stoc22-dynamic-workshop/
+2022	talk	The Lazy-Greedy Path to Efficient Amortised Dynamic Algorithms	Eva Rotenberg#131/6911	https://sites.google.com/view/stoc22-dynamic-workshop/
+2022	talk	Recent advances in dynamic string algorithms	Tomasz Kociumaka#38/9892	https://sites.google.com/view/stoc22-dynamic-workshop/

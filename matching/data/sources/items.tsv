@@ -1,0 +1,4 @@
+# One row per programme item of Online Matching and Ad Serving. Read by tools/import_items.py.
+year	kind	title	people	source
+2013	session	Organizers		https://acm-stoc.org/stoc2013/workshops.php
+2013	talk	Organizing committee	Nikhil R. Devanur [organizer]#48/3493;Vahab Mirrokni [organizer]#m/VahabSMirrokni	https://acm-stoc.org/stoc2013/workshops.php

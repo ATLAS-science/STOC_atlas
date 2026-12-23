@@ -1,0 +1,15 @@
+# Spanners 2016 (1st Spanners), held with STOC 2016
+# source: https://www.cs.jhu.edu/~mdinitz/SpannerWorkshop (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Shiri Chechik {Shiri Chechik Dblpdixcede} [organizer]; Michael Dinitz {Michael Dinitz Dblpchxcdeg} [organizer]; Virginia Vassilevska Williams {Virginia Vassilevska Williams Dblpgdxidbj} [organizer]
+@session Programme | 
+@talk A non-geometric approach to geometric spanners | Shay Solomon {Shay Solomon Dblpsxshaysolomon}
+@talk New Fault-Tolerant Preservers and Spanners | Fabrizio Grandoni {Fabrizio Grandoni Dblpgxfgrandoni}
+@talk On spanning properties of various Delaunay graphs | Prosenjit Bose {Prosenjit Bose Dblpbxpbose}
+@talk Near-Optimal Light Spanners | Shiri Chechik {Shiri Chechik Dblpdixcede}
+@talk Spanners via p-gon distance Delaunay triangulations | Ljubomir Perkovic {Ljubomir Perkovic Dblpdbxbdhb}
+@talk Understanding Additive Spanners via Distance Preservers | Greg Bodwin {Greg Bodwin Dblpbfhxdhfc}
+@talk Efficient Spanner Construction for Directed Transmission Graphs | Wolfgang Mulzer {Wolfgang Mulzer Dblpmxwolfgangmulzer}
+@talk Approximating Spanners | Michael Dinitz {Michael Dinitz Dblpchxcdeg}

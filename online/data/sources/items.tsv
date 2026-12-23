@@ -1,0 +1,13 @@
+# One row per programme item of Online Resource Allocation. Read by tools/import_items.py.
+year	kind	title	people	source
+2024	session	Organizers		https://sites.google.com/view/online-res-allocation-stoc24
+2024	talk	Organizing committee	Andrés Cristi [organizer]#220/3316;Sahil Singla [organizer]#55/8911	https://sites.google.com/view/online-res-allocation-stoc24
+2024	session	Programme		https://sites.google.com/view/online-res-allocation-stoc24
+2024	talk	Online Resource Allocation with Large Budgets (tutorial)	Sahil Singla#55/8911	https://sites.google.com/view/online-res-allocation-stoc24
+2024	talk	Online Combinatorial Allocations and Auctions (tutorial)	Andrés Cristi#220/3316	https://sites.google.com/view/online-res-allocation-stoc24
+2024	talk	Robust Algorithms for Secretary Problems	Anupam Gupta#27/2931	https://sites.google.com/view/online-res-allocation-stoc24
+2024	talk	Online Combinatorial Assignment in Independence Systems	Victor Verdugo#123/4425	https://sites.google.com/view/online-res-allocation-stoc24
+2024	talk	Pricing for Online Resource Allocation: Intervals and Paths	Yifeng Teng#154/6415	https://sites.google.com/view/online-res-allocation-stoc24
+2024	talk	Combinatorial Single-Sample Prophet Inequalities	Rebecca Reiffenhäuser#163/6389	https://sites.google.com/view/online-res-allocation-stoc24
+2024	talk	Robust Budget Pacing with a Single Sample	Balasubramanian Sivan#13/1446	https://sites.google.com/view/online-res-allocation-stoc24
+2024	talk	Max-Weight Online Stochastic Matching: Improved Approximations Against the Online Benchmark	Mahsa Derakhshan#192/1807	https://sites.google.com/view/online-res-allocation-stoc24

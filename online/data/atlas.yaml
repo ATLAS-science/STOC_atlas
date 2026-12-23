@@ -1,0 +1,23 @@
+# Settings of the Online Resource Allocation atlas. It has no repository of its own: it lives in the folder online/ of the STOC atlas,
+# and its page is docs/online/ (build: ATLAS_SUB=online).
+id: online
+short: "Online Resource Allocation"
+name: "Workshop on Online Resource Allocation"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/STOC_atlas
+site: https://atlas-science.github.io/STOC_atlas/online/
+intro: >-
+  Every circle is a person who took part in Online Resource Allocation, the Workshop on Online Resource Allocation:
+  a workshop on sharing things out at once, before one knows who will come next, as an airline sells its seats.
+  It met with STOC 2024.
+  The programme has talks only, no written papers, so a line joins people who organized the workshop or gave a talk together.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the programme comes from the pages of the workshop (https://sites.google.com/view/online-res-allocation-stoc24).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Every known workshop is here.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

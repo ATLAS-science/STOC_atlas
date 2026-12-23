@@ -1,0 +1,10 @@
+# One row per programme item of New Challenges in Machine Learning. Read by tools/import_items.py.
+year	kind	title	people	source
+2013	session	Organizers		http://www.phillong.info/stoc13/index.html
+2013	talk	Organizing committee	Avrim Blum [organizer]#b/AvrimBlum;Philip M. Long [organizer]#66/5275	http://www.phillong.info/stoc13/index.html
+2013	session	Programme		http://www.phillong.info/stoc13/index.html
+2013	talk	Robust Subspace Clustering	Emmanuel J. Candès#28/932	http://www.phillong.info/stoc13/index.html
+2013	talk	Interactive Machine Learning	Maria-Florina Balcan#b/MariaFlorinaBalcan	http://www.phillong.info/stoc13/index.html
+2013	talk	Laconic: Label Consistency for Image Categorization	Samy Bengio#b/SamyBengio	http://www.phillong.info/stoc13/index.html
+2013	talk	New developments in deep learning	Quoc V. Le#29/6166	http://www.phillong.info/stoc13/index.html
+2013	talk	Parametrizing the Easiness of Machine Learning Problems	Sanjoy Dasgupta#34/5967	http://www.phillong.info/stoc13/index.html

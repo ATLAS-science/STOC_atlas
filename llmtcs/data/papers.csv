@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,session,Organizers,,,,llmtcs2026.txt
+1,2026,talk,Organizing committee,Anay Mehrotra (organizer); Amin Saberi (organizer); Grigoris Velegkas (organizer),Organizers,,llmtcs2026.txt
+1,2026,session,Programme,,,,llmtcs2026.txt
+1,2026,talk,Distortion of AI Alignment: Does Preference Optimization optimize for preferences?,Nika Haghtalab,Programme,,llmtcs2026.txt
+1,2026,talk,Fine-Grained Complexity and the pursuit of Fast Attention,Josh Alman,Programme,,llmtcs2026.txt
+1,2026,talk,Breadth and Density for Language Generation in the Limit,Jon M. Kleinberg,Programme,,llmtcs2026.txt
+1,2026,talk,Hands-On Experience Using Frontier LLMs for TCS Research,Binghui Peng,Programme,,llmtcs2026.txt
+1,2026,talk,Using Algorithms to Understand Transformers (and Using Transformers to Understand Algorithms),Vatsal Sharan,Programme,,llmtcs2026.txt
+1,2026,talk,Improving Reasoning Efficiency Through Theoretically Informed Sandboxes,Bingbin Liu,Programme,,llmtcs2026.txt

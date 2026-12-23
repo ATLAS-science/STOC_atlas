@@ -1,0 +1,13 @@
+# Algorithms in the LLM Revolution 2024 (1st Algorithms in the LLM Revolution), held with STOC 2024
+# source: https://sites.google.com/view/algos-in-llms-stoc24/home (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Janardhan Kulkarni {Janardhan Kulkarni Dblpfexbjhi} [organizer]; Jelani Nelson {Jelani Nelson Dblpgixdcjg} [organizer]; Atri Rudra {Atri Rudra Dblpaexejia} [organizer]; Julian Shun {Julian Shun Dblpicxjihg} [organizer]
+@session Programme | 
+@talk Three Key Ideas in the LLM Revolution (tutorial) | Janardhan Kulkarni {Janardhan Kulkarni Dblpfexbjhi}
+@talk Abstracting away the Deep Learning Mumbo-Jumbo (with Arithmetic Circuits) (tutorial) | Atri Rudra {Atri Rudra Dblpaexejia}
+@talk Hardware-Aware Efficient Primitives for Machine Learning | Daniel Y. Fu {Daniel Y. Fu Dblpcbixfhci}
+@talk Understanding and improving efficient machine learning models | Simran Arora {Simran Arora Dblpcedxcdec}
+@talk How Far Can LLMs Go? Computational Limits on the Underlying Neural Architectures | Ashish Sabharwal {Ashish Sabharwal Dblpbdxbfe}
+@talk Physics of Language Models: from Newton, Kepler, Brahe to a Level-2 Reasoning Skill Beyond Humans | Zeyuan Allen-Zhu {Zeyuan Allen-Zhu Dblpbaxhfdg}

@@ -1,0 +1,13 @@
+# Understanding LLMs via TCS 2026 (1st Understanding LLMs via TCS), held with STOC 2026
+# source: https://anaymehrotra.com/stoc-2026-understanding-llms/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Anay Mehrotra {Anay Mehrotra Dblpcdexiiai} [organizer]; Amin Saberi {Amin Saberi Dblpcixeabh} [organizer]; Grigoris Velegkas {Grigoris Velegkas Dblpcfexbiif} [organizer]
+@session Programme | 
+@talk Distortion of AI Alignment: Does Preference Optimization optimize for preferences? | Nika Haghtalab {Nika Haghtalab Dblpbejxbcgf}
+@talk Fine-Grained Complexity and the pursuit of Fast Attention | Josh Alman {Josh Alman Dblpbggxbgce}
+@talk Breadth and Density for Language Generation in the Limit | Jon M. Kleinberg {Jon M. Kleinberg Dblpkxjonmkleinberg}
+@talk Hands-On Experience Using Frontier LLMs for TCS Research | Binghui Peng {Binghui Peng Dblpcbaxcgbj}
+@talk Using Algorithms to Understand Transformers (and Using Transformers to Understand Algorithms) | Vatsal Sharan {Vatsal Sharan Dblpbcgxcfed}
+@talk Improving Reasoning Efficiency Through Theoretically Informed Sandboxes | Bingbin Liu {Bingbin Liu Dblpcccxbffe}

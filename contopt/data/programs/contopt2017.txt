@@ -1,0 +1,6 @@
+# Tools from Continuous Optimization 2017 (1st Tools from Continuous Optimization), held with STOC 2017
+# source: https://acm-stoc.org/stoc2017/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Yin Tat Lee {Yin Tat Lee Dblpbcfxcbef} [organizer]; Lorenzo Orecchia {Lorenzo Orecchia Dblpdcxedea} [organizer]; Aaron Sidford {Aaron Sidford Dblpbcfxcdcg} [organizer]

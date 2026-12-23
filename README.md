@@ -30,6 +30,7 @@ The meetings of 1969-2026. The exact numbers of the current build are in [`data/
 - **Papers** of the proceedings.
 - **Programmes**: sessions with the papers in them, keynotes, invited talks, prize lectures, tutorials, panels and
   session chairs for 1992-1995, 1997-2002 and 2004-2026.
+- **Workshops** with organizers of their own are atlases of their own: see [WORKSHOPS.md](WORKSHOPS.md).
 
 ## Where the data come from
 

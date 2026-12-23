@@ -1,0 +1,10 @@
+# One row per programme item of Automated Mechanism Design. Read by tools/import_items.py.
+year	kind	title	people	source
+2019	session	Organizers		https://acm-stoc.org/stoc2019/
+2019	talk	Organizing committee	Maria-Florina Balcan [organizer]#b/MariaFlorinaBalcan;Tuomas Sandholm [organizer]#s/TuomasSandholm;Ellen Vitercik [organizer]#160/8900	https://acm-stoc.org/stoc2019/
+2019	session	Programme		https://acm-stoc.org/stoc2019/
+2019	talk	Automated mechanism design (tutorial)	Maria-Florina Balcan#b/MariaFlorinaBalcan;Tuomas Sandholm#s/TuomasSandholm;Ellen Vitercik#160/8900	https://acm-stoc.org/stoc2019/
+2019	talk	New Directions in Automated Mechanism Design	Vincent Conitzer#c/VincentConitzer	https://acm-stoc.org/stoc2019/
+2019	talk	Online Auctions via Offline Auctions: Oracle-Efficient Online Learning and applications to Auction Design	Nika Haghtalab#149/1265	https://acm-stoc.org/stoc2019/
+2019	talk	Optimal Auction Design through Deep Learning	David C. Parkes#p/DavidCParkes	https://acm-stoc.org/stoc2019/
+2019	talk	Application-Specific Algorithm Selection	Tim Roughgarden#r/TimRoughgarden	https://acm-stoc.org/stoc2019/

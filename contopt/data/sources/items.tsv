@@ -1,0 +1,4 @@
+# One row per programme item of Tools from Continuous Optimization. Read by tools/import_items.py.
+year	kind	title	people	source
+2017	session	Organizers		https://acm-stoc.org/stoc2017/
+2017	talk	Organizing committee	Yin Tat Lee [organizer]#125/2145;Lorenzo Orecchia [organizer]#32/4340;Aaron Sidford [organizer]#125/2326	https://acm-stoc.org/stoc2017/

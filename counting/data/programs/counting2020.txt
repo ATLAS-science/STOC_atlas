@@ -1,0 +1,11 @@
+# Approximate Counting 2020 (1st Approximate Counting), held with STOC 2020
+# source: https://homepages.inf.ed.ac.uk/hguo/stoc20workshop.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Heng Guo {Heng Guo Dblpccxhdgbyb} [organizer]; Jingcheng Liu {Jingcheng Liu Dblpbdfxgdhjyb} [organizer]
+@session Programme | 
+@talk New tools for analysis of Markov chains via high-dimensional expansion | Kuikui Liu {Kuikui Liu Dblpcdaxdgbj}
+@talk Dynamic and distributed algorithms for sampling from Gibbs distributions | Yitong Yin {Yitong Yin Dblpdaxdci}
+@talk Counting and sampling algorithms at low temperature | Will Perkins {Will Perkins Dblpgfxiiga}
+@talk A Happy Marriage Between Approximate Counting and the Algorithmic Local Lemma | Ankur Moitra {Ankur Moitra Dblpaexjfc}

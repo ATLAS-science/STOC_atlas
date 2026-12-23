@@ -1,0 +1,13 @@
+# Testing in the Modern World 2026 (1st Testing in the Modern World), held with STOC 2026
+# source: https://math.mit.edu/~shivamn/stoc26-testing.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Anindya De {Anindya De Dblpejxcdji} [organizer]; Shivam Nadimpalli {Shivam Nadimpalli Dblpcicxbehd} [organizer]
+@session Programme | 
+@talk On Passive Models of Property Testing | Shivam Nadimpalli {Shivam Nadimpalli Dblpcicxbehd}
+@talk Testing high-dimensional distributions with subcube conditioning | Erik Waingarten {Erik Waingarten Dblpbegxabfd}
+@talk Your data is blue, but can you prove it? | Tal Herman {Tal Herman Dblpdccxbcaj}
+@talk Boolean function property testing: the next generation | Rocco A. Servedio {Rocco A. Servedio Dblpsxraservedio}
+@talk Quality control in sublinear time | Cassandra Marcussen {Cassandra Marcussen Dblpdeaxhcfi}
+@talk Testable Sanitization via Boundary Geometry | Manolis Zampetakis {Manolis Zampetakis Dblpbdixiafj}

@@ -1,0 +1,23 @@
+# Settings of the New Challenges in Machine Learning atlas. It has no repository of its own: it lives in the folder newml/ of the STOC atlas,
+# and its page is docs/newml/ (build: ATLAS_SUB=newml).
+id: newml
+short: "New Challenges in Machine Learning"
+name: "Workshop on New (Theoretical) Challenges in Machine Learning"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/STOC_atlas
+site: https://atlas-science.github.io/STOC_atlas/newml/
+intro: >-
+  Every circle is a person who took part in New Challenges in Machine Learning, the Workshop on New (Theoretical) Challenges in Machine Learning:
+  a workshop on new questions that machine learning puts to theory.
+  It met with STOC 2013.
+  The programme has talks only, no written papers, so a line joins people who organized the workshop or gave a talk together.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the programme comes from the pages of the workshop (http://www.phillong.info/stoc13/index.html).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Every known workshop is here.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

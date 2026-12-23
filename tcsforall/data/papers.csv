@@ -1,0 +1,74 @@
+edition,year,kind,title,people,session,track,programme
+1,2018,session,Organizers,,,,tcsforall2018.txt
+1,2018,talk,Organizing committee,Sofya Raskhodnikova (organizer); Barna Saha (organizer); Virginia Vassilevska Williams (organizer),Organizers,,tcsforall2018.txt
+1,2018,session,Programme,,,,tcsforall2018.txt
+1,2018,panel,Panel,Valerie King; Nina Mishra; Ronitt Rubinfeld; Virginia Vassilevska Williams; Cynthia Dwork; Yael Tauman Kalai,Programme,,tcsforall2018.txt
+2,2019,session,Organizers,,,,tcsforall2019.txt
+2,2019,talk,Organizing committee,Sofya Raskhodnikova (organizer); Barna Saha (organizer); Virginia Vassilevska Williams (organizer),Organizers,,tcsforall2019.txt
+2,2019,session,Programme,,,,tcsforall2019.txt
+2,2019,invited,A Comedy of Errors,Ronitt Rubinfeld,Programme,,tcsforall2019.txt
+2,2019,talk,Theoretical Foundations for Distributed Systems,Naama Ben-David,Programme,,tcsforall2019.txt
+2,2019,talk,Faster Random k-CNF Satisfiability,Andrea Lincoln,Programme,,tcsforall2019.txt
+2,2019,talk,Approximating Edit Distance Within Constant Factor in Truly Sub-Quadratic Time,Debarati Das,Programme,,tcsforall2019.txt
+2,2019,talk,Fully Bideniable Interactive Encryption,Oxana Poburinnaya,Programme,,tcsforall2019.txt
+2,2019,panel,Panel,Shuchi Chawla; Julia Chuzhoy; Edith Cohen; Faith Ellen; Huijia Lin; Nutan Limaye,Programme,,tcsforall2019.txt
+3,2020,session,Organizers,,,,tcsforall2020.txt
+3,2020,talk,Organizing committee,Sofya Raskhodnikova (organizer); Barna Saha (organizer); Virginia Vassilevska Williams (organizer),Organizers,,tcsforall2020.txt
+3,2020,session,Programme,,,,tcsforall2020.txt
+3,2020,invited,From Basic Research to Impact,Shafi Goldwasser,Programme,,tcsforall2020.txt
+3,2020,talk,Composable Core-sets for the Determinant Maximization Problem,Sepideh Mahabadi,Programme,,tcsforall2020.txt
+3,2020,talk,Approximately Counting and Sampling Subgraphs in Sublinear-Time,Talya Eden,Programme,,tcsforall2020.txt
+3,2020,talk,Computing Optimal Strategies of Blotto games,Mahsa Derakhshan,Programme,,tcsforall2020.txt
+3,2020,talk,Interdimensional Mechanism Design,Kira Goldner,Programme,,tcsforall2020.txt
+3,2020,talk,Algorithms and Hardness for Approximating Distance Parameters in Graphs,Nicole Wein,Programme,,tcsforall2020.txt
+3,2020,talk,Parameterized Guarding of Polygons via CSP,Akanksha Agrawal,Programme,,tcsforall2020.txt
+3,2020,talk,Finding Algebraic Proofs is NP-Hard,Susanna F. de Rezende,Programme,,tcsforall2020.txt
+4,2021,session,Organizers,,,,tcsforall2021.txt
+4,2021,talk,Organizing committee,Elena Grigorescu (organizer); Sofya Raskhodnikova (organizer); Barna Saha (organizer); Virginia Vassilevska Williams (organizer); Mary Wootters (organizer),Organizers,,tcsforall2021.txt
+4,2021,session,Programme,,,,tcsforall2021.txt
+4,2021,invited,Research. Results. Rejection. Redemption!,Cynthia Dwork,Programme,,tcsforall2021.txt
+4,2021,talk,Lower Bounds in Algebraic Circuit Complexity,Prerona Chatterjee,Programme,,tcsforall2021.txt
+4,2021,talk,Why Can We Solve (Integer) Linear Programs?,Sophie Huiberts,Programme,,tcsforall2021.txt
+4,2021,talk,Identifying Graphs by Playing with Pebbles: How Long Does It Take?,Sandra Kiefer,Programme,,tcsforall2021.txt
+4,2021,talk,Tight Space Complexity of the Coin Problem,Sumegha Garg,Programme,,tcsforall2021.txt
+4,2021,talk,Hiding Among the Clones,Audra McMillan,Programme,,tcsforall2021.txt
+4,2021,talk,Proximity search in trajectory data under the Fréchet distance,Omrit Filtser,Programme,,tcsforall2021.txt
+4,2021,talk,Fair Allocation under Matroid Constraints,Arpita Biswas,Programme,,tcsforall2021.txt
+5,2022,session,Programme,,,,tcsforall2022.txt
+5,2022,invited,"Expansion, PCPs, and high dimensional expansion",Irit Dinur,Programme,,tcsforall2022.txt
+5,2022,talk,On Robust Factorizations of Tensor Graphs,Sami Davies,Programme,,tcsforall2022.txt
+5,2022,talk,Differentially Private Sublinear Algorithms,Tamalika Mukherjee,Programme,,tcsforall2022.txt
+5,2022,talk,Dynamic Matching in Weighted Graphs,Aditi Dudeja,Programme,,tcsforall2022.txt
+5,2022,talk,Approximate Counting: The Potts and Ising Models,Charlie Carlson,Programme,,tcsforall2022.txt
+5,2022,talk,Deterministic Dynamic Distance Approximation,Yasamin Nazari,Programme,,tcsforall2022.txt
+5,2022,talk,Reproducibility in Learning,Jessica Sorrell,Programme,,tcsforall2022.txt
+5,2022,panel,Panel,Sumegha Garg; Noga Ron-Zewi; Sandy Irani; Shubhangi Saraf; Sepideh Mahabadi,Programme,,tcsforall2022.txt
+6,2023,session,Organizers,,,,tcsforall2023.txt
+6,2023,talk,Organizing committee,Debarati Das (organizer); Sumegha Garg (organizer); Elena Grigorescu (organizer); Barna Saha (organizer); Virginia Vassilevska Williams (organizer),Organizers,,tcsforall2023.txt
+6,2023,session,Programme,,,,tcsforall2023.txt
+6,2023,invited,Random Walks and Emergent Phenomena,Dana Randall,Programme,,tcsforall2023.txt
+6,2023,talk,Zero-Knowledge Proofs of Training,Aarushi Goel,Programme,,tcsforall2023.txt
+6,2023,talk,A Tale of Heavy Tails in Multi-Armed Bandits,Shubhada Agrawal,Programme,,tcsforall2023.txt
+6,2023,talk,A toolbox for sampling,Thuy-Duong Vuong,Programme,,tcsforall2023.txt
+6,2023,talk,Stronger Trickle-Down Theorems and Applications,Dorna Abdolazimi,Programme,,tcsforall2023.txt
+6,2023,talk,Traditional and beyond problems for fair indivisible resource allocation,Rucha Kulkarni,Programme,,tcsforall2023.txt
+7,2024,session,Organizers,,,,tcsforall2024.txt
+7,2024,talk,Organizing committee,Debarati Das (organizer); Sumegha Garg (organizer); Elena Grigorescu (organizer); Barna Saha (organizer); Virginia Vassilevska Williams (organizer),Organizers,,tcsforall2024.txt
+7,2024,session,Programme,,,,tcsforall2024.txt
+7,2024,invited,"Talk prepared by Luca Trevisan, given by Pravesh Kothari and Salil Vadhan",Luca Trevisan; Pravesh K. Kothari; Salil P. Vadhan,Programme,,tcsforall2024.txt
+7,2024,talk,High Dimensional Expansion and Applications to Direct Product Testing,Mitali Bafna,Programme,,tcsforall2024.txt
+7,2024,talk,Rising star talk without a printed title,Shunhua Jiang,Programme,,tcsforall2024.txt
+7,2024,talk,On Computing Optimal Representations of Finite Groups,Dhara Thakkar,Programme,,tcsforall2024.txt
+8,2025,session,Organizers,,,,tcsforall2025.txt
+8,2025,talk,Organizing committee,Debarati Das (organizer); Sumegha Garg (organizer); Elena Grigorescu (organizer); Barna Saha (organizer); Virginia Vassilevska Williams (organizer),Organizers,,tcsforall2025.txt
+8,2025,session,Programme,,,,tcsforall2025.txt
+8,2025,invited,Private Computation via Local Algorithms,Sofya Raskhodnikova,Programme,,tcsforall2025.txt
+9,2026,session,Organizers,,,,tcsforall2026.txt
+9,2026,talk,Organizing committee,Debarati Das (organizer); Sumegha Garg (organizer); Elena Grigorescu (organizer); Barna Saha (organizer); Virginia Vassilevska Williams (organizer),Organizers,,tcsforall2026.txt
+9,2026,session,Programme,,,,tcsforall2026.txt
+9,2026,talk,Learning Theory in the Wild: Foundations of Missing Data and Language Generation,Anay Mehrotra,Programme,,tcsforall2026.txt
+9,2026,talk,Adversarial Robustness for Small Frequency Moments,Elena Gribelyuk,Programme,,tcsforall2026.txt
+9,2026,talk,Fault-Tolerance in Length-Constrained Network Design,Rhea Jain,Programme,,tcsforall2026.txt
+9,2026,talk,Optimal Sparsification of Gaussian Suprema,Shivam Nadimpalli,Programme,,tcsforall2026.txt
+9,2026,talk,A Perfectly Truthful Calibration Measure,Yifan Wu,Programme,,tcsforall2026.txt
+9,2026,panel,Ask Me Anything,Sepehr Assadi; Kamesh Munagala; Rocco A. Servedio,Programme,,tcsforall2026.txt

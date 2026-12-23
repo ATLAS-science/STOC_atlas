@@ -1,0 +1,14 @@
+# Robustness and Nonconvexity 2017 (1st Robustness and Nonconvexity), held with STOC 2017
+# source: https://users.cs.duke.edu/~rongge/stoc2017ml/stoc2017ml.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Ilias Diakonikolas {Ilias Diakonikolas Dblpdxiliasdiakonikolas} [organizer]; Rong Ge {Rong Ge Dblpijxgigjyb} [organizer]; Ankur Moitra {Ankur Moitra Dblpaexjfc} [organizer]
+@session Programme | 
+@talk Efficiency versus Robustness in High-Dimensional Statistics | Ilias Diakonikolas {Ilias Diakonikolas Dblpdxiliasdiakonikolas}
+@talk Robust high-dimensional linear regression: A statistical perspective | Po-Ling Loh {Po-Ling Loh Dblpacxbacge}
+@talk Analyzing Stochastic Gradient Descent for Some Non-Convex Problems | Christopher De Sa {Christopher De Sa Dblpbfexgddg}
+@talk How to get into ML: A case study | Sanjeev Arora {Sanjeev Arora Dblpaxsarora}
+@talk Identifying Barriers for Learning Neural Networks | Adam R. Klivans {Adam R. Klivans Dblpkxadamrklivans}
+@talk Nonconvex Recovery of Low-Complexity Models | John Wright (Columbia) {John Wright (Columbia) Dblpbaxdaehyb}
+@talk Accelerated Methods for Non-Convex Optimization | Aaron Sidford {Aaron Sidford Dblpbcfxcdcg}

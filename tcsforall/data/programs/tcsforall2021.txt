@@ -1,0 +1,15 @@
+# TCS for All 2021 (4th TCS for All), held with STOC 2021
+# source: https://sigact.org/tcsforall/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Elena Grigorescu {Elena Grigorescu Dblpahxbfgc} [organizer]; Sofya Raskhodnikova {Sofya Raskhodnikova Dblpbexdgfe} [organizer]; Barna Saha {Barna Saha Dblpggxdach} [organizer]; Virginia Vassilevska Williams {Virginia Vassilevska Williams Dblpgdxidbj} [organizer]; Mary Wootters {Mary Wootters Dblphjxhabj} [organizer]
+@session Programme | 
+@invited Research. Results. Rejection. Redemption! | Cynthia Dwork {Cynthia Dwork Dblpidxggbg}
+@talk Lower Bounds in Algebraic Circuit Complexity | Prerona Chatterjee {Prerona Chatterjee Dblpcdcxddhe}
+@talk Why Can We Solve (Integer) Linear Programs? | Sophie Huiberts {Sophie Huiberts Dblpcbaxbaai}
+@talk Identifying Graphs by Playing with Pebbles: How Long Does It Take? | Sandra Kiefer {Sandra Kiefer Dblpbgaxichg}
+@talk Tight Space Complexity of the Coin Problem | Sumegha Garg {Sumegha Garg Dblpbidxgfee}
+@talk Hiding Among the Clones | Audra McMillan {Audra McMillan Dblpbhjxcgcg}
+@talk Proximity search in trajectory data under the Fréchet distance | Omrit Filtser {Omrit Filtser Dblpbdgxfifa}
+@talk Fair Allocation under Matroid Constraints | Arpita Biswas {Arpita Biswas Dblpbgcxfada}

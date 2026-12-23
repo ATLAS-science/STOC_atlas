@@ -1,0 +1,13 @@
+# TCS for All 2019 (2nd TCS for All), held with STOC 2019
+# source: https://sigact.org/tcsforall/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Sofya Raskhodnikova {Sofya Raskhodnikova Dblpbexdgfe} [organizer]; Barna Saha {Barna Saha Dblpggxdach} [organizer]; Virginia Vassilevska Williams {Virginia Vassilevska Williams Dblpgdxidbj} [organizer]
+@session Programme | 
+@invited A Comedy of Errors | Ronitt Rubinfeld {Ronitt Rubinfeld Dblprxronittrubinfeld}
+@talk Theoretical Foundations for Distributed Systems | Naama Ben-David {Naama Ben-David Dblpbgfxahgf}
+@talk Faster Random k-CNF Satisfiability | Andrea Lincoln {Andrea Lincoln Dblpfjxjadc}
+@talk Approximating Edit Distance Within Constant Factor in Truly Sub-Quadratic Time | Debarati Das {Debarati Das Dblpbefxacejyb}
+@talk Fully Bideniable Interactive Encryption | Oxana Poburinnaya {Oxana Poburinnaya Dblpbfdxjijj}
+@panel Panel | Shuchi Chawla {Shuchi Chawla Dblpcxshuchichawla}; Julia Chuzhoy {Julia Chuzhoy Dblpjjxddig}; Edith Cohen {Edith Cohen Dblpeaxbadj}; Faith Ellen {Faith Ellen Dblpfxfefich}; Huijia Lin {Huijia Lin Dblpdhxhhi}; Nutan Limaye {Nutan Limaye Dblpbbxbgej}

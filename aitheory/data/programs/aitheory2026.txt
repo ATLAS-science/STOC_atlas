@@ -1,0 +1,14 @@
+# Can AI do Theory? 2026 (1st Can AI do Theory?), held with STOC 2026
+# source: https://pritishkamath.github.io/ai-tcs-stoc-2026/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Pritish Kamath {Pritish Kamath Dblpidxbaaie} [organizer]; Pravesh K. Kothari {Pravesh K. Kothari Dblpehxhjde} [organizer]; Mariana Raykova {Mariana Raykova Dblpahxffjayb} [organizer]; Abhradeep Thakurta {Abhradeep Thakurta Dblpdbxidbf} [organizer]; Nikhil Vyas {Nikhil Vyas Dblpbhgxbahe} [organizer]
+@session Programme | 
+@talk Are We Cooked? | Scott Aaronson {Scott Aaronson Dblpfgxbdfi}
+@talk Some early successes and learnings in LLM-assisted Math and Theory | Prabhakar Raghavan {Prabhakar Raghavan Dblprxpraghavan}
+@talk Probability, combinatorics & optimization from GPT-5 to GPT-5.5 | Sébastien Bubeck {Sébastien Bubeck Dblpdfxecjc}
+@talk The AI Review Process and Beyond | David P. Woodruff {David P. Woodruff Dblpwxdpwoodruff}
+@talk Disproof of the Unit Distance Conjecture | Mark Sellke {Mark Sellke Dblpcahxiddi}
+@talk Frontiers of AI for Math and Lean Formalization | Carina Hong {Carina Hong Dblpciixbecc}
+@panel Panel discussion | Mohammed Abouzaid {Mohammed Abouzaid Dblpecjxgiii}; Yael Tauman Kalai {Yael Tauman Kalai Dblpkxyaeltaumankalai}; Jon M. Kleinberg {Jon M. Kleinberg Dblpkxjonmkleinberg}; Raghu Meka {Raghu Meka Dblphgxbjag}

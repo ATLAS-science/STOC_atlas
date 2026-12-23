@@ -1,0 +1,14 @@
+# Theory of Deep Learning 2018 (1st Theory of Deep Learning), held with STOC 2018
+# source: https://acm-stoc.org/stoc2018/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Amit Daniely {Amit Daniely Dblpbjxhiaf} [organizer]; Rong Ge {Rong Ge Dblpijxgigjyb} [organizer]; Tengyu Ma {Tengyu Ma Dblpfexjagb} [organizer]; Ohad Shamir {Ohad Shamir Dblpbcxfijh} [organizer]
+@session Programme | 
+@talk Understanding the "effective capacity" of deep nets via a compression approach | Sanjeev Arora {Sanjeev Arora Dblpaxsarora}
+@talk Towards ML You Can Rely On | Aleksander Madry {Aleksander Madry Dblpghxcefe}
+@talk Is Depth Needed for Deep Learning? Circuit Complexity in Neural Networks | Ohad Shamir {Ohad Shamir Dblpbcxfijh}
+@talk Algorithmic Regularization in Over-parameterized Matrix Recovery and Neural Networks with Quadratic Activations | Tengyu Ma {Tengyu Ma Dblpfexjagb}
+@talk Generalization and Implicit Regularization in Deep Learning | Nathan Srebro {Nathan Srebro Dblpfaxdgdd}
+@talk Do Deep Networks have Bad Local Minima? | Rong Ge {Rong Ge Dblpijxgigjyb}
+@talk On PAC learning and deep learning | Amit Daniely {Amit Daniely Dblpbjxhiaf}

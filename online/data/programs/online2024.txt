@@ -1,0 +1,15 @@
+# Online Resource Allocation 2024 (1st Online Resource Allocation), held with STOC 2024
+# source: https://sites.google.com/view/online-res-allocation-stoc24 (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Andrés Cristi {Andrés Cristi Dblpccaxddbg} [organizer]; Sahil Singla {Sahil Singla Dblpffxijbb} [organizer]
+@session Programme | 
+@talk Online Resource Allocation with Large Budgets (tutorial) | Sahil Singla {Sahil Singla Dblpffxijbb}
+@talk Online Combinatorial Allocations and Auctions (tutorial) | Andrés Cristi {Andrés Cristi Dblpccaxddbg}
+@talk Robust Algorithms for Secretary Problems | Anupam Gupta {Anupam Gupta Dblpchxcjdb}
+@talk Online Combinatorial Assignment in Independence Systems | Victor Verdugo {Victor Verdugo Dblpbcdxeecf}
+@talk Pricing for Online Resource Allocation: Intervals and Paths | Yifeng Teng {Yifeng Teng Dblpbfexgebf}
+@talk Combinatorial Single-Sample Prophet Inequalities | Rebecca Reiffenhäuser {Rebecca Reiffenhäuser Dblpbgdxgdij}
+@talk Robust Budget Pacing with a Single Sample | Balasubramanian Sivan {Balasubramanian Sivan Dblpbdxbeeg}
+@talk Max-Weight Online Stochastic Matching: Improved Approximations Against the Online Benchmark | Mahsa Derakhshan {Mahsa Derakhshan Dblpbjcxbiah}

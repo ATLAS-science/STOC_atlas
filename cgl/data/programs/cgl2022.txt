@@ -1,0 +1,6 @@
+# Constrained Graph Layouts 2022 (1st Constrained Graph Layouts), held with STOC 2022
+# source: https://www.dia.uniroma3.it/~dalozzo/STOC22_CGL (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Patrizio Angelini {Patrizio Angelini Dblpbjxghg} [organizer]; Giordano Da Lozzo {Giordano Da Lozzo Dblpdcxjbcg} [organizer]

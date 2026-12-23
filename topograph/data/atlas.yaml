@@ -1,0 +1,23 @@
+# Settings of the Topologically Restricted Graphs atlas. It has no repository of its own: it lives in the folder topograph/ of the STOC atlas,
+# and its page is docs/topograph/ (build: ATLAS_SUB=topograph).
+id: topograph
+short: "Topologically Restricted Graphs"
+name: "Workshop on Algorithms on Topologically Restricted Graphs"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/STOC_atlas
+site: https://atlas-science.github.io/STOC_atlas/topograph/
+intro: >-
+  Every circle is a person who took part in Topologically Restricted Graphs, the Workshop on Algorithms on Topologically Restricted Graphs:
+  a workshop on graphs that can be drawn on a plane or on a simple surface, such as a ring, without crossing lines.
+  It met on the joint workshop day of STOC and SoCG, the symposium on computational geometry, in 2016.
+  The programme has talks only, no written papers, so a line joins people who organized the workshop or gave a talk together.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the programme comes from the pages of the workshop (https://sidiropo.github.io/topo_graphs_2016).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Every known workshop is here.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

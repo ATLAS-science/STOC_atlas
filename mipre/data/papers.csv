@@ -1,0 +1,8 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,session,Organizers,,,,mipre2021.txt
+1,2021,talk,Organizing committee,Anand Natarajan (organizer); John Wright (organizer),Organizers,,mipre2021.txt
+1,2021,session,Programme,,,,mipre2021.txt
+1,2021,talk,Introduction to MIP*,Thomas Vidick,Programme,,mipre2021.txt
+1,2021,talk,The magic square game,John Wright,Programme,,mipre2021.txt
+1,2021,talk,The quantum low-degree test,Anand Natarajan,Programme,,mipre2021.txt
+1,2021,talk,MIP* = RE,Henry Yuen,Programme,,mipre2021.txt

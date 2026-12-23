@@ -1,0 +1,13 @@
+# One row per programme item of Constructive Complexity Theory. Read by tools/import_items.py.
+year	kind	title	people	source
+2025	session	Organizers		https://feasible-math.org/events/CCT25/
+2025	talk	Organizing committee	Marco Carmosino [organizer]#89/11340;Stefan Grosser [organizer]#289/2776;Neil Thapen [organizer]#44/1612;Iddo Tzameret [organizer]#63/5727	https://feasible-math.org/events/CCT25/
+2025	session	Programme		https://feasible-math.org/events/CCT25/
+2025	talk	Introduction: Formulating Complexity Theory as a Collection of Computational Problems	Marco Carmosino#89/11340	https://feasible-math.org/events/CCT25/
+2025	talk	Introduction: Bounded Arithmetic (with Examples in Formalizing Classical Algorithms)	Jiatu Li#281/7351	https://feasible-math.org/events/CCT25/
+2025	talk	Introduction: Witnessing Theorems - Converting Proofs into Algorithms	Samuel R. Buss#b/SamuelRBuss	https://feasible-math.org/events/CCT25/
+2025	talk	Introduction: Approximate Counting in Bounded Arithmetic	Emil Jeřábek#54/1001	https://feasible-math.org/events/CCT25/
+2025	talk	The Proof Analysis Problem	Noel Arteche#369/4805	https://feasible-math.org/events/CCT25/
+2025	talk	Prime Factorization in Models of PV_1	Ondřej Ježil#339/0683	https://feasible-math.org/events/CCT25/
+2025	talk	Algorithmic Formulations	R. Ryan Williams#w/RyanWilliams	https://feasible-math.org/events/CCT25/
+2025	panel	Future of Constructive Complexity and Logical Foundations	Marco Carmosino [moderator]#89/11340;Samuel R. Buss#b/SamuelRBuss;Ján Pich#67/8727;Pavel Pudlák#90/4284;Iddo Tzameret#63/5727	https://feasible-math.org/events/CCT25/

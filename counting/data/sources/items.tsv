@@ -1,0 +1,9 @@
+# One row per programme item of Approximate Counting. Read by tools/import_items.py.
+year	kind	title	people	source
+2020	session	Organizers		https://homepages.inf.ed.ac.uk/hguo/stoc20workshop.html
+2020	talk	Organizing committee	Heng Guo [organizer]#22/7361-1;Jingcheng Liu [organizer]#135/6379-1	https://homepages.inf.ed.ac.uk/hguo/stoc20workshop.html
+2020	session	Programme		https://homepages.inf.ed.ac.uk/hguo/stoc20workshop.html
+2020	talk	New tools for analysis of Markov chains via high-dimensional expansion	Kuikui Liu#230/3619	https://homepages.inf.ed.ac.uk/hguo/stoc20workshop.html
+2020	talk	Dynamic and distributed algorithms for sampling from Gibbs distributions	Yitong Yin#30/328	https://homepages.inf.ed.ac.uk/hguo/stoc20workshop.html
+2020	talk	Counting and sampling algorithms at low temperature	Will Perkins#65/8860	https://homepages.inf.ed.ac.uk/hguo/stoc20workshop.html
+2020	talk	A Happy Marriage Between Approximate Counting and the Algorithmic Local Lemma	Ankur Moitra#04/952	https://homepages.inf.ed.ac.uk/hguo/stoc20workshop.html

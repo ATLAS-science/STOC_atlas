@@ -1,0 +1,9 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,session,Organizers,,,,amd2019.txt
+1,2019,talk,Organizing committee,Maria-Florina Balcan (organizer); Tuomas Sandholm (organizer); Ellen Vitercik (organizer),Organizers,,amd2019.txt
+1,2019,session,Programme,,,,amd2019.txt
+1,2019,talk,Automated mechanism design (tutorial),Maria-Florina Balcan; Tuomas Sandholm; Ellen Vitercik,Programme,,amd2019.txt
+1,2019,talk,New Directions in Automated Mechanism Design,Vincent Conitzer,Programme,,amd2019.txt
+1,2019,talk,Online Auctions via Offline Auctions: Oracle-Efficient Online Learning and applications to Auction Design,Nika Haghtalab,Programme,,amd2019.txt
+1,2019,talk,Optimal Auction Design through Deep Learning,David C. Parkes,Programme,,amd2019.txt
+1,2019,talk,Application-Specific Algorithm Selection,Tim Roughgarden,Programme,,amd2019.txt

@@ -1,0 +1,11 @@
+edition,year,kind,title,people,session,track,programme
+1,2018,session,Organizers,,,,deeplearn2018.txt
+1,2018,talk,Organizing committee,Amit Daniely (organizer); Rong Ge (organizer); Tengyu Ma (organizer); Ohad Shamir (organizer),Organizers,,deeplearn2018.txt
+1,2018,session,Programme,,,,deeplearn2018.txt
+1,2018,talk,"Understanding the ""effective capacity"" of deep nets via a compression approach",Sanjeev Arora,Programme,,deeplearn2018.txt
+1,2018,talk,Towards ML You Can Rely On,Aleksander Madry,Programme,,deeplearn2018.txt
+1,2018,talk,Is Depth Needed for Deep Learning? Circuit Complexity in Neural Networks,Ohad Shamir,Programme,,deeplearn2018.txt
+1,2018,talk,Algorithmic Regularization in Over-parameterized Matrix Recovery and Neural Networks with Quadratic Activations,Tengyu Ma,Programme,,deeplearn2018.txt
+1,2018,talk,Generalization and Implicit Regularization in Deep Learning,Nathan Srebro,Programme,,deeplearn2018.txt
+1,2018,talk,Do Deep Networks have Bad Local Minima?,Rong Ge,Programme,,deeplearn2018.txt
+1,2018,talk,On PAC learning and deep learning,Amit Daniely,Programme,,deeplearn2018.txt

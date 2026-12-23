@@ -1,0 +1,11 @@
+# One row per programme item of Efficient Distribution Estimation. Read by tools/import_items.py.
+year	kind	title	people	source
+2014	session	Organizers		https://acm-stoc.org/stoc2014/tutorials.shtml
+2014	talk	Organizing committee	Ilias Diakonikolas [organizer]#d/IliasDiakonikolas;Gregory Valiant [organizer]#80/6006	https://acm-stoc.org/stoc2014/tutorials.shtml
+2014	session	Programme		https://acm-stoc.org/stoc2014/tutorials.shtml
+2014	talk	Taming distributions over big domains	Ronitt Rubinfeld#r/RonittRubinfeld	https://acm-stoc.org/stoc2014/tutorials.shtml
+2014	talk	A complexity theoretic perspective on unsupervised learning	Rocco A. Servedio#s/RAServedio	https://acm-stoc.org/stoc2014/tutorials.shtml
+2014	talk	Distributional Property Testing and Estimation: Past, Present, and Future	Gregory Valiant#80/6006	https://acm-stoc.org/stoc2014/tutorials.shtml
+2014	talk	Lower Bound Techniques for Statistical Estimation Tasks	Paul Valiant#82/2417	https://acm-stoc.org/stoc2014/tutorials.shtml
+2014	talk	Beyond Histograms: Exploiting Structure in Distribution Estimation	Ilias Diakonikolas#d/IliasDiakonikolas	https://acm-stoc.org/stoc2014/tutorials.shtml
+2014	talk	Beyond Berry Esseen: Structure and Learning of Sums of Random Variables	Constantinos Daskalakis#d/ConstantinosDaskalakis	https://acm-stoc.org/stoc2014/tutorials.shtml

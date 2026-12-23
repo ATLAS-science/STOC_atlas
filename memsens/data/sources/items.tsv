@@ -1,0 +1,4 @@
+# One row per programme item of Memory-Sensitive Computing. Read by tools/import_items.py.
+year	kind	title	people	source
+2012	session	Organizers		https://acm-stoc.org/stoc2012/program.htm
+2012	talk	Organizing committee	Michael A. Bender [organizer]#b/MichaelABender;Martin Farach-Colton [organizer]#f/MartinFarachColton	https://acm-stoc.org/stoc2012/program.htm

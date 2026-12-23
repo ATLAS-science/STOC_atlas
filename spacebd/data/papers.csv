@@ -1,0 +1,8 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,session,Organizers,,,,spacebd2020.txt
+1,2020,talk,Organizing committee,Raghu Meka (organizer); Avishay Tal (organizer); David Zuckerman (organizer),Organizers,,spacebd2020.txt
+1,2020,session,Programme,,,,spacebd2020.txt
+1,2020,talk,PRGs via Pseudorandom Restrictions,Avishay Tal,Programme,,spacebd2020.txt
+1,2020,talk,"PRGs for Read-Once Branching Programs, in any Order",Michael A. Forbes,Programme,,spacebd2020.txt
+1,2020,talk,Pseudorandom Pseudo-Distributions with Near-Optimal Error for Read-Once Branching Programs,Sumegha Garg,Programme,,spacebd2020.txt
+1,2020,talk,Derandomizing Space-Bounded Computation via Laplacian Solvers,Salil P. Vadhan,Programme,,spacebd2020.txt

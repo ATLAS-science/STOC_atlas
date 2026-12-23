@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,session,Organizers,,,,trustai2026.txt
+1,2026,talk,Organizing committee,Noah Golowich (organizer); Allen Liu (organizer); Abhishek Shetty (organizer),Organizers,,trustai2026.txt
+1,2026,session,Programme,,,,trustai2026.txt
+1,2026,talk,Tutorial on Language Models and Generative AI,Noah Golowich; Allen Liu; Abhishek Shetty,Programme,,trustai2026.txt
+1,2026,talk,Predictive models for AI systems,Andrew Ilyas,Programme,,trustai2026.txt
+1,2026,talk,Theoretical approaches to AI alignment,Paul Christiano,Programme,,trustai2026.txt
+1,2026,talk,Pseudorandom Codes and Cryptographic Watermarks for AI-Generated Content,Miranda Christ,Programme,,trustai2026.txt
+1,2026,talk,Equitable Evaluation via Elicitation,Cynthia Dwork,Programme,,trustai2026.txt
+1,2026,talk,How to sketch a learning algorithm,Sam Gunn,Programme,,trustai2026.txt

@@ -1,0 +1,12 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,session,Organizers,,,,ml4alg2026.txt
+1,2026,talk,Organizing committee,Maria-Florina Balcan (organizer); Avrim Blum (organizer); Piotr Indyk (organizer); Ali Vakilian (organizer),Organizers,,ml4alg2026.txt
+1,2026,session,Programme,,,,ml4alg2026.txt
+1,2026,talk,Machine Learning for Algorithm Design: General Provable Guarantees via Dual Function Classes (tutorial),Maria-Florina Balcan,Programme,,ml4alg2026.txt
+1,2026,talk,Approximation Guarantees for Data-Driven Algorithm Design (tutorial),Avrim Blum,Programme,,ml4alg2026.txt
+1,2026,talk,Beating Classical Streaming Barriers with Predictions (tutorial),Ali Vakilian,Programme,,ml4alg2026.txt
+1,2026,invited,Online Load Balancing with Samples,Anupam Gupta,Programme,,ml4alg2026.txt
+1,2026,invited,Utilitarian Algorithm Configuration with Theoretical Guarantees,Kevin Leyton-Brown,Programme,,ml4alg2026.txt
+1,2026,invited,Learning Decision-Sufficient Datasets for Linear Optimization,Asu Ozdaglar,Programme,,ml4alg2026.txt
+1,2026,invited,Adaptive Weighted Averaging,Aditya Bhaskara,Programme,,ml4alg2026.txt
+1,2026,invited,Algorithms with Calibrated Machine Learning Predictions,Ellen Vitercik,Programme,,ml4alg2026.txt

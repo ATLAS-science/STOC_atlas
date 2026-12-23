@@ -1,0 +1,9 @@
+# One row per programme item of Derandomizing Space-Bounded Computation. Read by tools/import_items.py.
+year	kind	title	people	source
+2020	session	Organizers		https://sites.google.com/site/avishaytal/stoc-2020-workshop-derandomizing-space-bounded-computation
+2020	talk	Organizing committee	Raghu Meka [organizer]#76/1906;Avishay Tal [organizer]#93/8727;David Zuckerman [organizer]#z/DZuckerman	https://sites.google.com/site/avishaytal/stoc-2020-workshop-derandomizing-space-bounded-computation
+2020	session	Programme		https://sites.google.com/site/avishaytal/stoc-2020-workshop-derandomizing-space-bounded-computation
+2020	talk	PRGs via Pseudorandom Restrictions	Avishay Tal#93/8727	https://sites.google.com/site/avishaytal/stoc-2020-workshop-derandomizing-space-bounded-computation
+2020	talk	PRGs for Read-Once Branching Programs, in any Order	Michael A. Forbes#315/0847-1	https://sites.google.com/site/avishaytal/stoc-2020-workshop-derandomizing-space-bounded-computation
+2020	talk	Pseudorandom Pseudo-Distributions with Near-Optimal Error for Read-Once Branching Programs	Sumegha Garg#183/6544	https://sites.google.com/site/avishaytal/stoc-2020-workshop-derandomizing-space-bounded-computation
+2020	talk	Derandomizing Space-Bounded Computation via Laplacian Solvers	Salil P. Vadhan#v/SPVadhan	https://sites.google.com/site/avishaytal/stoc-2020-workshop-derandomizing-space-bounded-computation

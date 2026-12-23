@@ -1,0 +1,6 @@
+# Distributed and Streaming Data 2012 (1st Distributed and Streaming Data), held with STOC 2012
+# source: https://acm-stoc.org/stoc2012/program.htm (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Ashish Goel {Ashish Goel Dblpgxashishgoel} [organizer]; Andrew McGregor {Andrew McGregor Dblpfbxbbgj} [organizer]; Sergei Vassilvitskii {Sergei Vassilvitskii Dblpdbxgife} [organizer]

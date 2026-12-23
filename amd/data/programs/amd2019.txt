@@ -1,0 +1,12 @@
+# Automated Mechanism Design 2019 (1st Automated Mechanism Design), held with STOC 2019
+# source: https://acm-stoc.org/stoc2019/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Maria-Florina Balcan {Maria-Florina Balcan Dblpbxmariaflorinabalcan} [organizer]; Tuomas Sandholm {Tuomas Sandholm Dblpsxtuomassandholm} [organizer]; Ellen Vitercik {Ellen Vitercik Dblpbgaxijaa} [organizer]
+@session Programme | 
+@talk Automated mechanism design (tutorial) | Maria-Florina Balcan {Maria-Florina Balcan Dblpbxmariaflorinabalcan}; Tuomas Sandholm {Tuomas Sandholm Dblpsxtuomassandholm}; Ellen Vitercik {Ellen Vitercik Dblpbgaxijaa}
+@talk New Directions in Automated Mechanism Design | Vincent Conitzer {Vincent Conitzer Dblpcxvincentconitzer}
+@talk Online Auctions via Offline Auctions: Oracle-Efficient Online Learning and applications to Auction Design | Nika Haghtalab {Nika Haghtalab Dblpbejxbcgf}
+@talk Optimal Auction Design through Deep Learning | David C. Parkes {David C. Parkes Dblppxdavidcparkes}
+@talk Application-Specific Algorithm Selection | Tim Roughgarden {Tim Roughgarden Dblprxtimroughgarden}

@@ -1,0 +1,11 @@
+# One row per programme item of Testing in the Modern World. Read by tools/import_items.py.
+year	kind	title	people	source
+2026	session	Organizers		https://math.mit.edu/~shivamn/stoc26-testing.html
+2026	talk	Organizing committee	Anindya De [organizer]#49/2398;Shivam Nadimpalli [organizer]#282/1473	https://math.mit.edu/~shivamn/stoc26-testing.html
+2026	session	Programme		https://math.mit.edu/~shivamn/stoc26-testing.html
+2026	talk	On Passive Models of Property Testing	Shivam Nadimpalli#282/1473	https://math.mit.edu/~shivamn/stoc26-testing.html
+2026	talk	Testing high-dimensional distributions with subcube conditioning	Erik Waingarten#146/0153	https://math.mit.edu/~shivamn/stoc26-testing.html
+2026	talk	Your data is blue, but can you prove it?	Tal Herman#322/1209	https://math.mit.edu/~shivamn/stoc26-testing.html
+2026	talk	Boolean function property testing: the next generation	Rocco A. Servedio#s/RAServedio	https://math.mit.edu/~shivamn/stoc26-testing.html
+2026	talk	Quality control in sublinear time	Cassandra Marcussen#340/7258	https://math.mit.edu/~shivamn/stoc26-testing.html
+2026	talk	Testable Sanitization via Boundary Geometry	Manolis Zampetakis#138/8059	https://math.mit.edu/~shivamn/stoc26-testing.html

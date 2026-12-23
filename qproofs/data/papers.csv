@@ -1,0 +1,12 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,session,Organizers,,,,qproofs2022.txt
+1,2022,talk,Organizing committee,Alessandro Chiesa (organizer); Tom Gur (organizer); Dakshita Khurana (organizer); Giulio Malavolta (organizer); Thomas Vidick (organizer),Organizers,,qproofs2022.txt
+1,2022,session,Programme,,,,qproofs2022.txt
+1,2022,talk,Introduction to quantum proofs (tutorial),Sevag Gharibian,Programme,,qproofs2022.txt
+1,2022,talk,Classical Verification of Quantum Computation (tutorial),Giulio Malavolta,Programme,,qproofs2022.txt
+1,2022,talk,Constructive Post-Quantum Reductions,Zvika Brakerski,Programme,,qproofs2022.txt
+1,2022,talk,Post-quantum cryptographic proofs,Nicholas Spooner,Programme,,qproofs2022.txt
+1,2022,talk,Quantum Rewinding for Zero-Knowledge,Nai-Hui Chia,Programme,,qproofs2022.txt
+1,2022,talk,MIP* - Bell inequalities meet the PCP theorem,Anand Natarajan,Programme,,qproofs2022.txt
+1,2022,talk,Non-signalling proofs,Igor Shinkar,Programme,,qproofs2022.txt
+1,2022,talk,Proofs of quantumness,Alexandru Gheorghiu,Programme,,qproofs2022.txt

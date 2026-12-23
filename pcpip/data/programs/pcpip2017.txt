@@ -1,0 +1,13 @@
+# PCP and Interactive Proofs 2017 (1st PCP and Interactive Proofs), held with STOC 2017
+# source: https://ic-people.epfl.ch/~achiesa/pcpip-stoc17.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Eli Ben-Sasson {Eli Ben-Sasson Dblpacxehg} [organizer]; Alessandro Chiesa {Alessandro Chiesa Dblpchxifde} [organizer]; Yuval Ishai {Yuval Ishai Dblpafxggh} [organizer]
+@session Programme | 
+@talk Foundations of Blockchains | Rafael Pass {Rafael Pass Dblppxrpass}
+@talk Verifiable Computing: Between Theory and Practice | Justin Thaler {Justin Thaler Dblpgbxiadi}
+@talk Doubly-Efficient Interactive Proofs | Ron D. Rothblum {Ron D. Rothblum Dblpdcxbfbf}
+@talk Concretely Efficient Computational Integrity from PCPs | Eli Ben-Sasson {Eli Ben-Sasson Dblpacxehg}
+@talk A New Perspective on Delegating Computation | Yael Tauman Kalai {Yael Tauman Kalai Dblpkxyaeltaumankalai}
+@talk Succinct Arguments: Constructions and Open Problems | Alessandro Chiesa {Alessandro Chiesa Dblpchxifde}

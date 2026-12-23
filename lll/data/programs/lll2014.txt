@@ -1,0 +1,12 @@
+# Lovász Local Lemma 2014 (1st Lovász Local Lemma), held with STOC 2014
+# source: https://acm-stoc.org/stoc2014/tutorials.shtml (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | David G. Harris {David G. Harris Dblpccxjefc} [organizer]; Aravind Srinivasan {Aravind Srinivasan Dblpsxaravindsrinivasan} [organizer]; Mario Szegedy {Mario Szegedy Dblpcbxdcdi} [organizer]; Gábor Tardos {Gábor Tardos Dblptxgabortardos} [organizer]
+@session Programme | 
+@talk A crown jewel of the Probabilistic Method | Aravind Srinivasan {Aravind Srinivasan Dblpsxaravindsrinivasan}
+@talk What are the limits? | Mario Szegedy {Mario Szegedy Dblpcbxdcdi}
+@talk Constructive aspects | Bernhard Haeupler {Bernhard Haeupler Dblpdjxbaed}
+@talk Beyond the ordinary LLL | David G. Harris {David G. Harris Dblpccxjefc}
+@talk Algorithmic progress as compression | Dimitris Achlioptas {Dimitris Achlioptas Dblpdexeagg}

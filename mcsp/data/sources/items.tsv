@@ -1,0 +1,4 @@
+# One row per programme item of MCSP and Hardness Magnification. Read by tools/import_items.py.
+year	kind	title	people	source
+2020	session	Organizers		https://acm-stoc.org/stoc2020/schedule_UTC.html
+2020	talk	Organizing committee	Josh Alman [organizer]#166/1624;Marco Carmosino [organizer]#89/11340;R. Ryan Williams [organizer]#w/RyanWilliams	https://acm-stoc.org/stoc2020/schedule_UTC.html

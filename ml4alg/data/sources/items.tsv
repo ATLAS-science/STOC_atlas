@@ -1,0 +1,13 @@
+# One row per programme item of Machine Learning for Algorithms. Read by tools/import_items.py.
+year	kind	title	people	source
+2026	session	Organizers		https://www.mit.edu/~vakilian/stoc26-workshop.html
+2026	talk	Organizing committee	Maria-Florina Balcan [organizer]#b/MariaFlorinaBalcan;Avrim Blum [organizer]#b/AvrimBlum;Piotr Indyk [organizer]#i/PiotrIndyk;Ali Vakilian [organizer]#116/4679	https://www.mit.edu/~vakilian/stoc26-workshop.html
+2026	session	Programme		https://www.mit.edu/~vakilian/stoc26-workshop.html
+2026	talk	Machine Learning for Algorithm Design: General Provable Guarantees via Dual Function Classes (tutorial)	Maria-Florina Balcan#b/MariaFlorinaBalcan	https://www.mit.edu/~vakilian/stoc26-workshop.html
+2026	talk	Approximation Guarantees for Data-Driven Algorithm Design (tutorial)	Avrim Blum#b/AvrimBlum	https://www.mit.edu/~vakilian/stoc26-workshop.html
+2026	talk	Beating Classical Streaming Barriers with Predictions (tutorial)	Ali Vakilian#116/4679	https://www.mit.edu/~vakilian/stoc26-workshop.html
+2026	invited	Online Load Balancing with Samples	Anupam Gupta#27/2931	https://www.mit.edu/~vakilian/stoc26-workshop.html
+2026	invited	Utilitarian Algorithm Configuration with Theoretical Guarantees	Kevin Leyton-Brown#81/1149	https://www.mit.edu/~vakilian/stoc26-workshop.html
+2026	invited	Learning Decision-Sufficient Datasets for Linear Optimization	Asu Ozdaglar#35/2875	https://www.mit.edu/~vakilian/stoc26-workshop.html
+2026	invited	Adaptive Weighted Averaging	Aditya Bhaskara#47/7801	https://www.mit.edu/~vakilian/stoc26-workshop.html
+2026	invited	Algorithms with Calibrated Machine Learning Predictions	Ellen Vitercik#160/8900	https://www.mit.edu/~vakilian/stoc26-workshop.html

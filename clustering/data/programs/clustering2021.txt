@@ -1,0 +1,11 @@
+# Clustering 2021 (1st Clustering), held with STOC 2021
+# source: https://sites.google.com/view/clustering-workshop/home (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Vincent Cohen-Addad {Vincent Cohen-Addad Dblpbdgxfibe} [organizer]; Frederik Mallmann-Trenn {Frederik Mallmann-Trenn Dblpbbjxeiab} [organizer]; Chris Schwiegelshohn {Chris Schwiegelshohn Dblpeixhbid} [organizer]
+@session Programme | 
+@talk Coresets for Clustering Problems | Melanie Schmidt {Melanie Schmidt Dblpghxhcceyb}
+@talk Hardness of Approximation for Metric Clustering | Karthik C. S. {Karthik C. S. Dblphaxjccc}
+@talk On Fair Clustering | Sara Ahmadian {Sara Ahmadian Dblpdbxjfah}
+@talk Hierarchical Clustering of Graphs | Vaggos Chatziafratis {Vaggos Chatziafratis Dblpbjdxjhch}

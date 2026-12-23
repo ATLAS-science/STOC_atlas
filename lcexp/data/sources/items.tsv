@@ -1,0 +1,4 @@
+# One row per programme item of Length-Constrained Expanders. Read by tools/import_items.py.
+year	kind	title	people	source
+2024	session	Organizers		https://sites.google.com/view/stoc24-workshop-lc-expanders/home
+2024	talk	Organizing committee	Bernhard Haeupler [organizer]#39/1043;Thatchaphol Saranurak [organizer]#123/4694	https://sites.google.com/view/stoc24-workshop-lc-expanders/home

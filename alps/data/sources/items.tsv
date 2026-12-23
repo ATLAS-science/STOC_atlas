@@ -1,0 +1,25 @@
+# One row per programme item of Algorithms with Predictions. Read by tools/import_items.py.
+year	kind	title	people	source
+2020	session	Organizers		https://www.mit.edu/~vakilian/stoc-workshop.html
+2020	talk	Organizing committee	Piotr Indyk [organizer]#i/PiotrIndyk;Yaron Singer [organizer]#82/4709;Ali Vakilian [organizer]#116/4679;Sergei Vassilvitskii [organizer]#31/6854	https://www.mit.edu/~vakilian/stoc-workshop.html
+2020	session	Programme		https://www.mit.edu/~vakilian/stoc-workshop.html
+2020	talk	Opening Remarks	Sergei Vassilvitskii#31/6854	https://www.mit.edu/~vakilian/stoc-workshop.html
+2020	talk	Data-Driven Algorithm Design	Tim Roughgarden#r/TimRoughgarden	https://www.mit.edu/~vakilian/stoc-workshop.html
+2020	talk	Sketching Functions of Frequencies: Beyond the Worst Case	Edith Cohen#40/1039	https://www.mit.edu/~vakilian/stoc-workshop.html
+2020	talk	Learning-Augmented Online Learning	Ravi Kumar#k/RaviKumar	https://www.mit.edu/~vakilian/stoc-workshop.html
+2020	talk	Works in Progress: Queues with Predictions and the Partitioned Learned Bloom Filter	Michael Mitzenmacher#74/838	https://www.mit.edu/~vakilian/stoc-workshop.html
+2022	session	Organizers		https://people.csail.mit.edu/indyk/alps.html
+2022	talk	Organizing committee	Piotr Indyk [organizer]#i/PiotrIndyk;Michael Mitzenmacher [organizer]#74/838;Sergei Vassilvitskii [organizer]#31/6854	https://people.csail.mit.edu/indyk/alps.html
+2022	session	Programme		https://people.csail.mit.edu/indyk/alps.html
+2022	talk	Opening Remarks and Area Overview	Michael Mitzenmacher#74/838	https://people.csail.mit.edu/indyk/alps.html
+2022	talk	Flow Time Scheduling with Uncertain Processing Time	Yossi Azar#a/YAzar	https://people.csail.mit.edu/indyk/alps.html
+2022	talk	Machine Learning for Faster Optimization	Benjamin Moseley#28/5638	https://people.csail.mit.edu/indyk/alps.html
+2022	talk	Parsimonious Learning-Augmented Algorithms	Ravi Kumar#k/RaviKumar	https://people.csail.mit.edu/indyk/alps.html
+2022	talk	Online Algorithms with Multiple Advice	Debmalya Panigrahi#81/6547	https://people.csail.mit.edu/indyk/alps.html
+2022	talk	Learning-Augmented Online Algorithms and the Primal-Dual Method	Ola Svensson#11/6945	https://people.csail.mit.edu/indyk/alps.html
+2022	talk	Oracles in distribution testing	Ronitt Rubinfeld#r/RonittRubinfeld	https://people.csail.mit.edu/indyk/alps.html
+2022	panel	Panel	Michael Mitzenmacher [moderator]#74/838	https://people.csail.mit.edu/indyk/alps.html
+2022	talk	Prophet inequalities and mechanism design with a single sample	Stefano Leonardi#l/StefanoLeonardi	https://people.csail.mit.edu/indyk/alps.html
+2022	talk	SNARF: A Learning-Enhanced Range Filter	Kapil Vaidya#188/6341	https://people.csail.mit.edu/indyk/alps.html
+2022	talk	Tree Search Configuration: Cutting Planes and Beyond	Ellen Vitercik#160/8900	https://people.csail.mit.edu/indyk/alps.html
+2022	talk	Stochastic Scheduling with Predictions	Isaac Grosof#167/5100	https://people.csail.mit.edu/indyk/alps.html

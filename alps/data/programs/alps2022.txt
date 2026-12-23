@@ -1,0 +1,19 @@
+# Algorithms with Predictions 2022 (2nd Algorithms with Predictions), held with STOC 2022
+# source: https://people.csail.mit.edu/indyk/alps.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Piotr Indyk {Piotr Indyk Dblpixpiotrindyk} [organizer]; Michael Mitzenmacher {Michael Mitzenmacher Dblphexidi} [organizer]; Sergei Vassilvitskii {Sergei Vassilvitskii Dblpdbxgife} [organizer]
+@session Programme | 
+@talk Opening Remarks and Area Overview | Michael Mitzenmacher {Michael Mitzenmacher Dblphexidi}
+@talk Flow Time Scheduling with Uncertain Processing Time | Yossi Azar {Yossi Azar Dblpaxyazar}
+@talk Machine Learning for Faster Optimization | Benjamin Moseley {Benjamin Moseley Dblpcixfgdi}
+@talk Parsimonious Learning-Augmented Algorithms | Ravi Kumar {Ravi Kumar Dblpkxravikumar}
+@talk Online Algorithms with Multiple Advice | Debmalya Panigrahi {Debmalya Panigrahi Dblpibxgfeh}
+@talk Learning-Augmented Online Algorithms and the Primal-Dual Method | Ola Svensson {Ola Svensson Dblpbbxgjef}
+@talk Oracles in distribution testing | Ronitt Rubinfeld {Ronitt Rubinfeld Dblprxronittrubinfeld}
+@panel Panel | Michael Mitzenmacher {Michael Mitzenmacher Dblphexidi} [moderator]
+@talk Prophet inequalities and mechanism design with a single sample | Stefano Leonardi {Stefano Leonardi Dblplxstefanoleonardi}
+@talk SNARF: A Learning-Enhanced Range Filter | Kapil Vaidya {Kapil Vaidya Dblpbiixgdeb}
+@talk Tree Search Configuration: Cutting Planes and Beyond | Ellen Vitercik {Ellen Vitercik Dblpbgaxijaa}
+@talk Stochastic Scheduling with Predictions | Isaac Grosof {Isaac Grosof Dblpbghxfbaa}

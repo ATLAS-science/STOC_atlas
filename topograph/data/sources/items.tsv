@@ -1,0 +1,11 @@
+# One row per programme item of Topologically Restricted Graphs. Read by tools/import_items.py.
+year	kind	title	people	source
+2016	session	Organizers		https://sidiropo.github.io/topo_graphs_2016
+2016	talk	Organizing committee	Ken-ichi Kawarabayashi [organizer]#45/6846;Anastasios Sidiropoulos [organizer]#99/6850	https://sidiropo.github.io/topo_graphs_2016
+2016	session	Programme		https://sidiropo.github.io/topo_graphs_2016
+2016	talk	Toroidal Grid Minors, Embedding Stretch, and Crossing Number	Petr Hliněný#53/1317	https://sidiropo.github.io/topo_graphs_2016
+2016	talk	Subexponential parameterized algorithms for planar and apex-minor-free graphs via low treewidth pattern covering	Daniel Lokshtanov#78/67	https://sidiropo.github.io/topo_graphs_2016
+2016	talk	Minimum cuts on surface embedded graphs	Amir Nayyeri#98/6971	https://sidiropo.github.io/topo_graphs_2016
+2016	talk	Multicuts in planar and bounded-genus graphs with bounded number of terminals	Éric Colin de Verdière#v/EricColindeVerdiere	https://sidiropo.github.io/topo_graphs_2016
+2016	talk	Cutting corners cheaply, or how to remove Steiner points	Robert Krauthgamer#k/RobertKrauthgamer	https://sidiropo.github.io/topo_graphs_2016
+2016	talk	Approximation Schemes for Planar Graphs: A Survey of Methods	Philip N. Klein#k/PhilipNKlein	https://sidiropo.github.io/topo_graphs_2016

@@ -1,0 +1,12 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,session,Organizers,,,,online2024.txt
+1,2024,talk,Organizing committee,Andrés Cristi (organizer); Sahil Singla (organizer),Organizers,,online2024.txt
+1,2024,session,Programme,,,,online2024.txt
+1,2024,talk,Online Resource Allocation with Large Budgets (tutorial),Sahil Singla,Programme,,online2024.txt
+1,2024,talk,Online Combinatorial Allocations and Auctions (tutorial),Andrés Cristi,Programme,,online2024.txt
+1,2024,talk,Robust Algorithms for Secretary Problems,Anupam Gupta,Programme,,online2024.txt
+1,2024,talk,Online Combinatorial Assignment in Independence Systems,Victor Verdugo,Programme,,online2024.txt
+1,2024,talk,Pricing for Online Resource Allocation: Intervals and Paths,Yifeng Teng,Programme,,online2024.txt
+1,2024,talk,Combinatorial Single-Sample Prophet Inequalities,Rebecca Reiffenhäuser,Programme,,online2024.txt
+1,2024,talk,Robust Budget Pacing with a Single Sample,Balasubramanian Sivan,Programme,,online2024.txt
+1,2024,talk,Max-Weight Online Stochastic Matching: Improved Approximations Against the Online Benchmark,Mahsa Derakhshan,Programme,,online2024.txt

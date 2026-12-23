@@ -1,0 +1,11 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,session,Organizers,,,,aitheory2026.txt
+1,2026,talk,Organizing committee,Pritish Kamath (organizer); Pravesh K. Kothari (organizer); Mariana Raykova (organizer); Abhradeep Thakurta (organizer); Nikhil Vyas (organizer),Organizers,,aitheory2026.txt
+1,2026,session,Programme,,,,aitheory2026.txt
+1,2026,talk,Are We Cooked?,Scott Aaronson,Programme,,aitheory2026.txt
+1,2026,talk,Some early successes and learnings in LLM-assisted Math and Theory,Prabhakar Raghavan,Programme,,aitheory2026.txt
+1,2026,talk,"Probability, combinatorics & optimization from GPT-5 to GPT-5.5",Sébastien Bubeck,Programme,,aitheory2026.txt
+1,2026,talk,The AI Review Process and Beyond,David P. Woodruff,Programme,,aitheory2026.txt
+1,2026,talk,Disproof of the Unit Distance Conjecture,Mark Sellke,Programme,,aitheory2026.txt
+1,2026,talk,Frontiers of AI for Math and Lean Formalization,Carina Hong,Programme,,aitheory2026.txt
+1,2026,panel,Panel discussion,Mohammed Abouzaid; Yael Tauman Kalai; Jon M. Kleinberg; Raghu Meka,Programme,,aitheory2026.txt

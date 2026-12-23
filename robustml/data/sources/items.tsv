@@ -1,0 +1,12 @@
+# One row per programme item of Robustness and Nonconvexity. Read by tools/import_items.py.
+year	kind	title	people	source
+2017	session	Organizers		https://users.cs.duke.edu/~rongge/stoc2017ml/stoc2017ml.html
+2017	talk	Organizing committee	Ilias Diakonikolas [organizer]#d/IliasDiakonikolas;Rong Ge [organizer]#89/6869-1;Ankur Moitra [organizer]#04/952	https://users.cs.duke.edu/~rongge/stoc2017ml/stoc2017ml.html
+2017	session	Programme		https://users.cs.duke.edu/~rongge/stoc2017ml/stoc2017ml.html
+2017	talk	Efficiency versus Robustness in High-Dimensional Statistics	Ilias Diakonikolas#d/IliasDiakonikolas	https://users.cs.duke.edu/~rongge/stoc2017ml/stoc2017ml.html
+2017	talk	Robust high-dimensional linear regression: A statistical perspective	Po-Ling Loh#02/10264	https://users.cs.duke.edu/~rongge/stoc2017ml/stoc2017ml.html
+2017	talk	Analyzing Stochastic Gradient Descent for Some Non-Convex Problems	Christopher De Sa#154/6336	https://users.cs.duke.edu/~rongge/stoc2017ml/stoc2017ml.html
+2017	talk	How to get into ML: A case study	Sanjeev Arora#a/SArora	https://users.cs.duke.edu/~rongge/stoc2017ml/stoc2017ml.html
+2017	talk	Identifying Barriers for Learning Neural Networks	Adam R. Klivans#k/AdamRKlivans	https://users.cs.duke.edu/~rongge/stoc2017ml/stoc2017ml.html
+2017	talk	Nonconvex Recovery of Low-Complexity Models	John Wright (Columbia)#10/3047-1	https://users.cs.duke.edu/~rongge/stoc2017ml/stoc2017ml.html
+2017	talk	Accelerated Methods for Non-Convex Optimization	Aaron Sidford#125/2326	https://users.cs.duke.edu/~rongge/stoc2017ml/stoc2017ml.html

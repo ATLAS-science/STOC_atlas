@@ -25,6 +25,20 @@
    ]
   },
   {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Hardness of Learning (tutorial)",
+     "authors": [
+      "Amit Daniely {Amit Daniely Dblpbjxhiaf}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
    "title": "Session 1A",
    "chairs": [
     "Timothy Chan {Timothy M. Chan Dblpgaxdffg}"
@@ -686,6 +700,7 @@
  "dblp": {
   "Dblpvxsantoshvempala": "v/SantoshVempala",
   "Dblpgaxdffg": "60/3556",
+  "Dblpbjxhiaf": "19/7805",
   "Dblpwxaviwigderson": "w/AviWigderson",
   "Dblpaxsarora": "a/SArora",
   "Dblpibxgfeh": "81/6547",

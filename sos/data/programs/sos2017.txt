@@ -1,0 +1,11 @@
+# Sum of Squares 2017 (1st Sum of Squares), held with STOC 2017
+# source: https://acm-stoc.org/stoc2017/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Boaz Barak {Boaz Barak Dblpbxbbarak} [organizer]; Pablo A. Parrilo {Pablo A. Parrilo Dblpajxefg} [organizer]; Tselil Schramm {Tselil Schramm Dblpbdgxgaij} [organizer]
+@session Programme | 
+@talk Introduction to Sum of Squares | Pablo A. Parrilo {Pablo A. Parrilo Dblpajxefg}
+@talk SOS and spectral algorithms | Tselil Schramm {Tselil Schramm Dblpbdgxgaij}
+@talk Duality, Bayesian pseudo-expectations and rounding, and the planted clique problem | Samuel B. Hopkins {Samuel B. Hopkins Dblpbdaxjafdyb}
+@talk SOS and the Unique Games Conjecture | Boaz Barak {Boaz Barak Dblpbxbbarak}

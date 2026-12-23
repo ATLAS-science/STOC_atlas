@@ -1,0 +1,14 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,session,Organizers,,,,dynamic2022.txt
+1,2022,talk,Organizing committee,Sayan Bhattacharya (organizer); Thatchaphol Saranurak (organizer),Organizers,,dynamic2022.txt
+1,2022,session,Programme,,,,dynamic2022.txt
+1,2022,talk,Invitation to dynamic algorithms,Sayan Bhattacharya; Thatchaphol Saranurak,Programme,,dynamic2022.txt
+1,2022,talk,Dynamic algorithms and optimization,Richard Peng,Programme,,dynamic2022.txt
+1,2022,panel,Future directions for dynamic algorithms,Amir Abboud; Sayan Bhattacharya; Anupam Gupta; Valerie King; Aaron Sidford,Programme,,dynamic2022.txt
+1,2022,talk,Dynamic matching algorithms and dynamic matching sparsifiers,David Wajc,Programme,,dynamic2022.txt
+1,2022,talk,Dynamic algebraic algorithms for linear programs,Jan van den Brand,Programme,,dynamic2022.txt
+1,2022,talk,Vertex sparsification in dynamic algorithms and beyond,Gramoz Goranci,Programme,,dynamic2022.txt
+1,2022,talk,Using expanders for dynamic graph algorithms: a survey of tools,Thatchaphol Saranurak,Programme,,dynamic2022.txt
+1,2022,talk,Dynamic Data Structures in Machine Learning,Omri Weinstein,Programme,,dynamic2022.txt
+1,2022,talk,The Lazy-Greedy Path to Efficient Amortised Dynamic Algorithms,Eva Rotenberg,Programme,,dynamic2022.txt
+1,2022,talk,Recent advances in dynamic string algorithms,Tomasz Kociumaka,Programme,,dynamic2022.txt

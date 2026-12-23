@@ -1,0 +1,13 @@
+# Quantum Algorithms 2025 (1st Quantum Algorithms), held with STOC 2025
+# source: https://homepages.cwi.nl/~rdewolf/QAworkshopSTOC25.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Stacey Jeffery {Stacey Jeffery Dblpbcxhiab} [organizer]; Ronald de Wolf {Ronald de Wolf Dblpwxronalddewolf} [organizer]
+@session Programme | 
+@talk Tutorial about quantum algorithms | Ronald de Wolf {Ronald de Wolf Dblpwxronalddewolf}
+@talk Quartic quantum speedups for planted inference | Alexander Schmidhuber {Alexander Schmidhuber Dblpdibxefbd}
+@talk Recent developments in quantum distributed algorithms | François Le Gall {François Le Gall Dblpbaxfhea}
+@talk Optimization by Decoded Quantum Interferometry | Mary Wootters {Mary Wootters Dblphjxhabj}
+@talk Quantum Las Vegas Complexity | Aleksandrs Belovs {Aleksandrs Belovs Dblpcexedaj}
+@talk A survey on quantum fine-grained complexity | Subhasree Patro {Subhasree Patro Dblpcfexcidj}

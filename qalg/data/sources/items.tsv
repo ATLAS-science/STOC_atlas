@@ -1,0 +1,11 @@
+# One row per programme item of Quantum Algorithms. Read by tools/import_items.py.
+year	kind	title	people	source
+2025	session	Organizers		https://homepages.cwi.nl/~rdewolf/QAworkshopSTOC25.html
+2025	talk	Organizing committee	Stacey Jeffery [organizer]#12/7801;Ronald de Wolf [organizer]#w/RonalddeWolf	https://homepages.cwi.nl/~rdewolf/QAworkshopSTOC25.html
+2025	session	Programme		https://homepages.cwi.nl/~rdewolf/QAworkshopSTOC25.html
+2025	talk	Tutorial about quantum algorithms	Ronald de Wolf#w/RonalddeWolf	https://homepages.cwi.nl/~rdewolf/QAworkshopSTOC25.html
+2025	talk	Quartic quantum speedups for planted inference	Alexander Schmidhuber#381/4513	https://homepages.cwi.nl/~rdewolf/QAworkshopSTOC25.html
+2025	talk	Recent developments in quantum distributed algorithms	François Le Gall#10/5740	https://homepages.cwi.nl/~rdewolf/QAworkshopSTOC25.html
+2025	talk	Optimization by Decoded Quantum Interferometry	Mary Wootters#79/7019	https://homepages.cwi.nl/~rdewolf/QAworkshopSTOC25.html
+2025	talk	Quantum Las Vegas Complexity	Aleksandrs Belovs#24/4309	https://homepages.cwi.nl/~rdewolf/QAworkshopSTOC25.html
+2025	talk	A survey on quantum fine-grained complexity	Subhasree Patro#254/2839	https://homepages.cwi.nl/~rdewolf/QAworkshopSTOC25.html

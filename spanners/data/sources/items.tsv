@@ -1,0 +1,13 @@
+# One row per programme item of Spanners. Read by tools/import_items.py.
+year	kind	title	people	source
+2016	session	Organizers		https://www.cs.jhu.edu/~mdinitz/SpannerWorkshop
+2016	talk	Organizing committee	Shiri Chechik [organizer]#38/2434;Michael Dinitz [organizer]#27/2346;Virginia Vassilevska Williams [organizer]#63/8319	https://www.cs.jhu.edu/~mdinitz/SpannerWorkshop
+2016	session	Programme		https://www.cs.jhu.edu/~mdinitz/SpannerWorkshop
+2016	talk	A non-geometric approach to geometric spanners	Shay Solomon#s/ShaySolomon	https://www.cs.jhu.edu/~mdinitz/SpannerWorkshop
+2016	talk	New Fault-Tolerant Preservers and Spanners	Fabrizio Grandoni#g/FGrandoni	https://www.cs.jhu.edu/~mdinitz/SpannerWorkshop
+2016	talk	On spanning properties of various Delaunay graphs	Prosenjit Bose#b/PBose	https://www.cs.jhu.edu/~mdinitz/SpannerWorkshop
+2016	talk	Near-Optimal Light Spanners	Shiri Chechik#38/2434	https://www.cs.jhu.edu/~mdinitz/SpannerWorkshop
+2016	talk	Spanners via p-gon distance Delaunay triangulations	Ljubomir Perkovic#31/1371	https://www.cs.jhu.edu/~mdinitz/SpannerWorkshop
+2016	talk	Understanding Additive Spanners via Distance Preservers	Greg Bodwin#157/3752	https://www.cs.jhu.edu/~mdinitz/SpannerWorkshop
+2016	talk	Efficient Spanner Construction for Directed Transmission Graphs	Wolfgang Mulzer#m/WolfgangMulzer	https://www.cs.jhu.edu/~mdinitz/SpannerWorkshop
+2016	talk	Approximating Spanners	Michael Dinitz#27/2346	https://www.cs.jhu.edu/~mdinitz/SpannerWorkshop

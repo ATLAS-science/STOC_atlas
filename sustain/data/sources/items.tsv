@@ -1,0 +1,4 @@
+# One row per programme item of Computational Sustainability. Read by tools/import_items.py.
+year	kind	title	people	source
+2012	session	Organizers		https://acm-stoc.org/stoc2012/program.htm
+2012	talk	Organizing committee	Steven Phillips [organizer]#28/1474;Kirk Pruhs [organizer]#p/KirkPruhs;David B. Shmoys [organizer]#s/DavidBShmoys	https://acm-stoc.org/stoc2012/program.htm

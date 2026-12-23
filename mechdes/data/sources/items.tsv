@@ -1,0 +1,4 @@
+# One row per programme item of Theory of Computing and Mechanism Design. Read by tools/import_items.py.
+year	kind	title	people	source
+2017	session	Organizers		https://acm-stoc.org/stoc2017/
+2017	talk	Organizing committee	Yang Cai [organizer]#14/5359-1;Shuchi Chawla [organizer]#c/ShuchiChawla;S. Matthew Weinberg [organizer]#52/2474	https://acm-stoc.org/stoc2017/

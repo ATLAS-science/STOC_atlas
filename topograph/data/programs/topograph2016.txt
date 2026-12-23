@@ -1,0 +1,13 @@
+# Topologically Restricted Graphs 2016 (1st Topologically Restricted Graphs), held with STOC 2016
+# source: https://sidiropo.github.io/topo_graphs_2016 (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Ken-ichi Kawarabayashi {Ken-ichi Kawarabayashi Dblpefxgieg} [organizer]; Anastasios Sidiropoulos {Anastasios Sidiropoulos Dblpjjxgifa} [organizer]
+@session Programme | 
+@talk Toroidal Grid Minors, Embedding Stretch, and Crossing Number | Petr Hliněný {Petr Hliněný Dblpfdxbdbh}
+@talk Subexponential parameterized algorithms for planar and apex-minor-free graphs via low treewidth pattern covering | Daniel Lokshtanov {Daniel Lokshtanov Dblphixgh}
+@talk Minimum cuts on surface embedded graphs | Amir Nayyeri {Amir Nayyeri Dblpjixgjhb}
+@talk Multicuts in planar and bounded-genus graphs with bounded number of terminals | Éric Colin de Verdière {Éric Colin de Verdière Dblpvxericcolindeverdiere}
+@talk Cutting corners cheaply, or how to remove Steiner points | Robert Krauthgamer {Robert Krauthgamer Dblpkxrobertkrauthgamer}
+@talk Approximation Schemes for Planar Graphs: A Survey of Methods | Philip N. Klein {Philip N. Klein Dblpkxphilipnklein}

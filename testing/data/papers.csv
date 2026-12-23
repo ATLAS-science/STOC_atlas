@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,session,Organizers,,,,testing2026.txt
+1,2026,talk,Organizing committee,Anindya De (organizer); Shivam Nadimpalli (organizer),Organizers,,testing2026.txt
+1,2026,session,Programme,,,,testing2026.txt
+1,2026,talk,On Passive Models of Property Testing,Shivam Nadimpalli,Programme,,testing2026.txt
+1,2026,talk,Testing high-dimensional distributions with subcube conditioning,Erik Waingarten,Programme,,testing2026.txt
+1,2026,talk,"Your data is blue, but can you prove it?",Tal Herman,Programme,,testing2026.txt
+1,2026,talk,Boolean function property testing: the next generation,Rocco A. Servedio,Programme,,testing2026.txt
+1,2026,talk,Quality control in sublinear time,Cassandra Marcussen,Programme,,testing2026.txt
+1,2026,talk,Testable Sanitization via Boundary Geometry,Manolis Zampetakis,Programme,,testing2026.txt

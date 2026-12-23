@@ -1,0 +1,3 @@
+# One row per edition of Trustworthy and Interpretable AI. Read by tools/import_items.py. own_number 0 = not known.
+n	year	own_number	host	dates	place	web
+1	2026	1	stoc	June 22-24, 2026	Salt Lake City, UT, USA	https://noahgol.github.io/stoc-trustworthy-ai/

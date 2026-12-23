@@ -1,0 +1,6 @@
+# Discrepancy 2020 (1st Discrepancy), held with STOC 2020
+# source: https://acm-stoc.org/stoc2020/schedule_UTC.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Nikhil Bansal {Nikhil Bansal Dblpgjxfgab} [organizer]; Aleksandar Nikolov {Aleksandar Nikolov Dblpcexhigh} [organizer]

@@ -1,0 +1,10 @@
+# High Dimensional Robust Statistics 2019 (1st High Dimensional Robust Statistics), held with STOC 2019
+# source: https://acm-stoc.org/stoc2019/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Ilias Diakonikolas {Ilias Diakonikolas Dblpdxiliasdiakonikolas} [organizer]; Daniel M. Kane {Daniel M. Kane Dblpfcxgibh} [organizer]
+@session Programme | 
+@talk Introduction; Robust Mean Estimation and Applications | Ilias Diakonikolas {Ilias Diakonikolas Dblpdxiliasdiakonikolas}
+@talk Four Vignettes | Daniel M. Kane {Daniel M. Kane Dblpfcxgibh}
+@talk Computational-Statistical Tradeoffs and Open Problems | Ilias Diakonikolas {Ilias Diakonikolas Dblpdxiliasdiakonikolas}

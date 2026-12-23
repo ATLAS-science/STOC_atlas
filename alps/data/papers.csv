@@ -1,0 +1,24 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,session,Organizers,,,,alps2020.txt
+1,2020,talk,Organizing committee,Piotr Indyk (organizer); Yaron Singer (organizer); Ali Vakilian (organizer); Sergei Vassilvitskii (organizer),Organizers,,alps2020.txt
+1,2020,session,Programme,,,,alps2020.txt
+1,2020,talk,Opening Remarks,Sergei Vassilvitskii,Programme,,alps2020.txt
+1,2020,talk,Data-Driven Algorithm Design,Tim Roughgarden,Programme,,alps2020.txt
+1,2020,talk,Sketching Functions of Frequencies: Beyond the Worst Case,Edith Cohen,Programme,,alps2020.txt
+1,2020,talk,Learning-Augmented Online Learning,Ravi Kumar,Programme,,alps2020.txt
+1,2020,talk,Works in Progress: Queues with Predictions and the Partitioned Learned Bloom Filter,Michael Mitzenmacher,Programme,,alps2020.txt
+2,2022,session,Organizers,,,,alps2022.txt
+2,2022,talk,Organizing committee,Piotr Indyk (organizer); Michael Mitzenmacher (organizer); Sergei Vassilvitskii (organizer),Organizers,,alps2022.txt
+2,2022,session,Programme,,,,alps2022.txt
+2,2022,talk,Opening Remarks and Area Overview,Michael Mitzenmacher,Programme,,alps2022.txt
+2,2022,talk,Flow Time Scheduling with Uncertain Processing Time,Yossi Azar,Programme,,alps2022.txt
+2,2022,talk,Machine Learning for Faster Optimization,Benjamin Moseley,Programme,,alps2022.txt
+2,2022,talk,Parsimonious Learning-Augmented Algorithms,Ravi Kumar,Programme,,alps2022.txt
+2,2022,talk,Online Algorithms with Multiple Advice,Debmalya Panigrahi,Programme,,alps2022.txt
+2,2022,talk,Learning-Augmented Online Algorithms and the Primal-Dual Method,Ola Svensson,Programme,,alps2022.txt
+2,2022,talk,Oracles in distribution testing,Ronitt Rubinfeld,Programme,,alps2022.txt
+2,2022,panel,Panel,Michael Mitzenmacher (moderator),Programme,,alps2022.txt
+2,2022,talk,Prophet inequalities and mechanism design with a single sample,Stefano Leonardi,Programme,,alps2022.txt
+2,2022,talk,SNARF: A Learning-Enhanced Range Filter,Kapil Vaidya,Programme,,alps2022.txt
+2,2022,talk,Tree Search Configuration: Cutting Planes and Beyond,Ellen Vitercik,Programme,,alps2022.txt
+2,2022,talk,Stochastic Scheduling with Predictions,Isaac Grosof,Programme,,alps2022.txt

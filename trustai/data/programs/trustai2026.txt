@@ -1,0 +1,13 @@
+# Trustworthy and Interpretable AI 2026 (1st Trustworthy and Interpretable AI), held with STOC 2026
+# source: https://noahgol.github.io/stoc-trustworthy-ai/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Noah Golowich {Noah Golowich Dblpbfaxbigb} [organizer]; Allen Liu {Allen Liu Dblpccfxffdb} [organizer]; Abhishek Shetty {Abhishek Shetty Dblpccdxehha} [organizer]
+@session Programme | 
+@talk Tutorial on Language Models and Generative AI | Noah Golowich {Noah Golowich Dblpbfaxbigb}; Allen Liu {Allen Liu Dblpccfxffdb}; Abhishek Shetty {Abhishek Shetty Dblpccdxehha}
+@talk Predictive models for AI systems | Andrew Ilyas {Andrew Ilyas Dblpbfgxfegf}
+@talk Theoretical approaches to AI alignment | Paul Christiano {Paul Christiano Dblpciixiiha}
+@talk Pseudorandom Codes and Cryptographic Watermarks for AI-Generated Content | Miranda Christ {Miranda Christ Dblpdbixejeg}
+@talk Equitable Evaluation via Elicitation | Cynthia Dwork {Cynthia Dwork Dblpidxggbg}
+@talk How to sketch a learning algorithm | Sam Gunn {Sam Gunn Dblpcedxdbie}

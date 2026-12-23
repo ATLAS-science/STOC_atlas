@@ -1,0 +1,7 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,session,Organizers,,,,nash2019.txt
+1,2019,talk,Organizing committee,Nima Anari (organizer); Jugal Garg (organizer); Vasilis Gkatzelis (organizer),Organizers,,nash2019.txt
+1,2019,session,Programme,,,,nash2019.txt
+1,2019,talk,Approximating the Nash Social Welfare with Indivisible Items,Vasilis Gkatzelis,Programme,,nash2019.txt
+1,2019,talk,Nash Social Welfare Beyond Symmetric Agents with Additive Valuations,Jugal Garg,Programme,,nash2019.txt
+1,2019,talk,Nash Social Welfare and Stable Polynomials,Nima Anari,Programme,,nash2019.txt

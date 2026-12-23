@@ -1,0 +1,11 @@
+# One row per edition of TCS for All (TCS Women). Read by tools/import_items.py. own_number 0 = not known.
+n	year	own_number	host	dates	place	web
+1	2018	1	stoc	June 26, 2018	Los Angeles, CA, USA	https://sigact.org/tcsforall/
+2	2019	2	stoc	June 23-24, 2019	Phoenix, AZ, USA	https://sigact.org/tcsforall/
+3	2020	3	stoc	June 25, 2020	online (planned in Chicago)	https://sigact.org/tcsforall/
+4	2021	4	stoc	June 22, 2021	online (planned in Rome)	https://sigact.org/tcsforall/
+5	2022	5	stoc	June 20-21, 2022	Rome, Italy	https://sigact.org/tcsforall/
+6	2023	6	stoc	June 22, 2023	Orlando, FL, USA	https://sigact.org/tcsforall/6th-tcs-for-all-meeting/
+7	2024	7	stoc	June 24, 2024	Vancouver, Canada	https://sigact.org/tcsforall/7th-tcs-for-all-meeting/
+8	2025	8	stoc	June 27, 2025	Prague, Czech Republic	https://sigact.org/tcsforall/8th-tcs-for-all-meeting/
+9	2026	9	stoc	June 26, 2026	Salt Lake City, UT, USA	https://sigact.org/tcsforall/9th-tcs-for-all-meeting/

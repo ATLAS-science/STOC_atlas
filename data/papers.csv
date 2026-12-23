@@ -3527,6 +3527,8 @@ edition,year,kind,title,people,session,track,programme
 48,2016,session,Keynotes,,,,stoc2016.txt
 48,2016,keynote,The Interplay of Sampling and Optimization in High Dimension,Santosh S. Vempala,Keynotes,,stoc2016.txt
 48,2016,keynote,"Computational Geometry, from Low to High Dimensions",Timothy M. Chan,Keynotes,,stoc2016.txt
+48,2016,session,Tutorials,,,,stoc2016.txt
+48,2016,talk,Hardness of Learning (tutorial),Amit Daniely,Tutorials,,stoc2016.txt
 48,2016,session,Session 1A,Timothy M. Chan,,,stoc2016.txt
 48,2016,paper,Almost tight bounds for eliminating depth cycles in three dimensions,Boris Aronov; Micha Sharir,Session 1A,,stoc2016.txt
 48,2016,paper,Geometric median in nearly linear time,Michael B. Cohen; Yin Tat Lee; Gary L. Miller; Jakub Pachocki; Aaron Sidford,Session 1A,,stoc2016.txt

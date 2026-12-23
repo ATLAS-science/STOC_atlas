@@ -1,0 +1,11 @@
+# One row per programme item of Trustworthy and Interpretable AI. Read by tools/import_items.py.
+year	kind	title	people	source
+2026	session	Organizers		https://noahgol.github.io/stoc-trustworthy-ai/
+2026	talk	Organizing committee	Noah Golowich [organizer]#150/1861;Allen Liu [organizer]#225/5531;Abhishek Shetty [organizer]#223/4770	https://noahgol.github.io/stoc-trustworthy-ai/
+2026	session	Programme		https://noahgol.github.io/stoc-trustworthy-ai/
+2026	talk	Tutorial on Language Models and Generative AI	Noah Golowich#150/1861;Allen Liu#225/5531;Abhishek Shetty#223/4770	https://noahgol.github.io/stoc-trustworthy-ai/
+2026	talk	Predictive models for AI systems	Andrew Ilyas#156/5465	https://noahgol.github.io/stoc-trustworthy-ai/
+2026	talk	Theoretical approaches to AI alignment	Paul Christiano#288/8870	https://noahgol.github.io/stoc-trustworthy-ai/
+2026	talk	Pseudorandom Codes and Cryptographic Watermarks for AI-Generated Content	Miranda Christ#318/4946	https://noahgol.github.io/stoc-trustworthy-ai/
+2026	talk	Equitable Evaluation via Elicitation	Cynthia Dwork#83/6616	https://noahgol.github.io/stoc-trustworthy-ai/
+2026	talk	How to sketch a learning algorithm	Sam Gunn#243/3184	https://noahgol.github.io/stoc-trustworthy-ai/

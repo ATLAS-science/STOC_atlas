@@ -1,0 +1,8 @@
+# One row per programme item of High Dimensional Robust Statistics. Read by tools/import_items.py.
+year	kind	title	people	source
+2019	session	Organizers		https://acm-stoc.org/stoc2019/
+2019	talk	Organizing committee	Ilias Diakonikolas [organizer]#d/IliasDiakonikolas;Daniel M. Kane [organizer]#52/6817	https://acm-stoc.org/stoc2019/
+2019	session	Programme		https://acm-stoc.org/stoc2019/
+2019	talk	Introduction; Robust Mean Estimation and Applications	Ilias Diakonikolas#d/IliasDiakonikolas	https://acm-stoc.org/stoc2019/
+2019	talk	Four Vignettes	Daniel M. Kane#52/6817	https://acm-stoc.org/stoc2019/
+2019	talk	Computational-Statistical Tradeoffs and Open Problems	Ilias Diakonikolas#d/IliasDiakonikolas	https://acm-stoc.org/stoc2019/

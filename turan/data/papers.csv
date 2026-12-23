@@ -1,0 +1,8 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,session,Organizers,,,,turan2024.txt
+1,2024,talk,Organizing committee,Greg Bodwin (organizer),Organizers,,turan2024.txt
+1,2024,session,Programme,,,,turan2024.txt
+1,2024,talk,Turán-type problems in TCS (tutorial),Greg Bodwin,Programme,,turan2024.txt
+1,2024,talk,Ruzsa-Szemerédi Graphs and a (biased) Sample of Their Applications,Sanjeev Khanna; Janani Sundaresan,Programme,,turan2024.txt
+1,2024,talk,How to Search and Sort using Forbidden 0-1 Matrix Theory,Sorrachai Yingchareonthawornchai,Programme,,turan2024.txt
+1,2024,talk,Structure-vs-Pseudorandomness Approach and Its Applications,Jiapeng Zhang,Programme,,turan2024.txt

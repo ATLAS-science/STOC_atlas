@@ -1,0 +1,13 @@
+# TCS for All 2023 (6th TCS for All), held with STOC 2023
+# source: https://sigact.org/tcsforall/6th-tcs-for-all-meeting/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Debarati Das {Debarati Das Dblpbefxacejyb} [organizer]; Sumegha Garg {Sumegha Garg Dblpbidxgfee} [organizer]; Elena Grigorescu {Elena Grigorescu Dblpahxbfgc} [organizer]; Barna Saha {Barna Saha Dblpggxdach} [organizer]; Virginia Vassilevska Williams {Virginia Vassilevska Williams Dblpgdxidbj} [organizer]
+@session Programme | 
+@invited Random Walks and Emergent Phenomena | Dana Randall {Dana Randall Dblpgcxdgba}
+@talk Zero-Knowledge Proofs of Training | Aarushi Goel {Aarushi Goel Dblpbhcxaeai}
+@talk A Tale of Heavy Tails in Multi-Armed Bandits | Shubhada Agrawal {Shubhada Agrawal Dblpcehxjgfd}
+@talk A toolbox for sampling | Thuy-Duong Vuong {Thuy-Duong Vuong Dblpcgdxjjae}
+@talk Stronger Trickle-Down Theorems and Applications | Dorna Abdolazimi {Dorna Abdolazimi Dblpcjexeigi}
+@talk Traditional and beyond problems for fair indivisible resource allocation | Rucha Kulkarni {Rucha Kulkarni Dblpbgexfeac}

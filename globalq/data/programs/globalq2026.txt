@@ -1,0 +1,16 @@
+# Global Queries 2026 (1st Global Queries), held with STOC 2026
+# source: https://sagnikm.github.io/workshop-stoc.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+# GAP: talks only, the programme names no papers.
+@session Organizers | 
+@talk Organizing committee | Deeparnab Chakrabarty {Deeparnab Chakrabarty Dblpiaxfdfi} [organizer]; Sagnik Mukhopadhyay {Sagnik Mukhopadhyay Dblpbfjxgggi} [organizer]
+@session Programme | 
+@talk Introduction to global queries via an incomplete survey | Deeparnab Chakrabarty {Deeparnab Chakrabarty Dblpiaxfdfi}
+@talk (More) Recent Advances in Cut Query Algorithms | Aaron Putterman {Aaron Putterman Dblpddjxibef}
+@talk (Even More) Recent Advances in Cut Query Algorithms | Sagnik Mukhopadhyay {Sagnik Mukhopadhyay Dblpbfjxgggi}
+@talk Faster All-Pairs Minimum Cut: Bypassing Exact Max-Flow | Robert Krauthgamer {Robert Krauthgamer Dblpkxrobertkrauthgamer}
+@talk Parallel Basis Finding in Graphic and General Matroids | Sanjeev Khanna {Sanjeev Khanna Dblpkxsanjeevkhanna}
+@talk Graph Inference with Distance Queries | Amir Nayyeri {Amir Nayyeri Dblpjixgjhb}
+@talk On the Power of Quantum Cut Queries | Troy Lee {Troy Lee Dblpgfxdaea}
+@talk Combinatorial Optimization Using Comparison Oracles | David P. Woodruff {David P. Woodruff Dblpwxdpwoodruff}
+@talk Lower Bound Techniques for Global Graph Queries | Sepehr Assadi {Sepehr Assadi Dblpbcfxcjad}

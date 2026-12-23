@@ -1,0 +1,10 @@
+# One row per programme item of Lovász Local Lemma. Read by tools/import_items.py.
+year	kind	title	people	source
+2014	session	Organizers		https://acm-stoc.org/stoc2014/tutorials.shtml
+2014	talk	Organizing committee	David G. Harris [organizer]#22/9452;Aravind Srinivasan [organizer]#s/AravindSrinivasan;Mario Szegedy [organizer]#21/3238;Gábor Tardos [organizer]#t/GaborTardos	https://acm-stoc.org/stoc2014/tutorials.shtml
+2014	session	Programme		https://acm-stoc.org/stoc2014/tutorials.shtml
+2014	talk	A crown jewel of the Probabilistic Method	Aravind Srinivasan#s/AravindSrinivasan	https://acm-stoc.org/stoc2014/tutorials.shtml
+2014	talk	What are the limits?	Mario Szegedy#21/3238	https://acm-stoc.org/stoc2014/tutorials.shtml
+2014	talk	Constructive aspects	Bernhard Haeupler#39/1043	https://acm-stoc.org/stoc2014/tutorials.shtml
+2014	talk	Beyond the ordinary LLL	David G. Harris#22/9452	https://acm-stoc.org/stoc2014/tutorials.shtml
+2014	talk	Algorithmic progress as compression	Dimitris Achlioptas#34/4066	https://acm-stoc.org/stoc2014/tutorials.shtml

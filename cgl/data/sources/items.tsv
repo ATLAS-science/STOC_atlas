@@ -1,0 +1,4 @@
+# One row per programme item of Constrained Graph Layouts. Read by tools/import_items.py.
+year	kind	title	people	source
+2022	session	Organizers		https://www.dia.uniroma3.it/~dalozzo/STOC22_CGL
+2022	talk	Organizing committee	Patrizio Angelini [organizer]#19/676;Giordano Da Lozzo [organizer]#32/9126	https://www.dia.uniroma3.it/~dalozzo/STOC22_CGL

@@ -1,0 +1,11 @@
+# One row per programme item of Data Science Through a Geometric Lens. Read by tools/import_items.py.
+year	kind	title	people	source
+2019	session	Organizers		https://acm-stoc.org/stoc2019/
+2019	talk	Organizing committee	Sanjoy Dasgupta [organizer]#34/5967;Cyrus Rashtchian [organizer]#69/8610;Ilya P. Razenshteyn [organizer]#10/7611	https://acm-stoc.org/stoc2019/
+2019	session	Programme		https://acm-stoc.org/stoc2019/
+2019	talk	Strong Coresets for k-Median and Subspace Approximation, Goodbye Dimension	David P. Woodruff#w/DPWoodruff	https://acm-stoc.org/stoc2019/
+2019	talk	Characterizing Implicit Bias in Terms of Optimization Geometry	Suriya Gunasekar#118/7221	https://acm-stoc.org/stoc2019/
+2019	talk	Low Algebraic Dimension Matrix Completion	Rebecca Willett#w/RebeccaWillett	https://acm-stoc.org/stoc2019/
+2019	talk	From Non-parametric to Parametric: Manifold Coordinates with Physical Meaning	Hanyu Zhang#66/1070	https://acm-stoc.org/stoc2019/
+2019	talk	Kernel Sketching yields Kernel JL	Samory Kpotufe#04/9321	https://acm-stoc.org/stoc2019/
+2019	talk	Data Driven Clustering	Maria-Florina Balcan#b/MariaFlorinaBalcan	https://acm-stoc.org/stoc2019/

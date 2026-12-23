@@ -1,0 +1,11 @@
+edition,year,kind,title,people,session,track,programme
+1,2017,session,Organizers,,,,robustml2017.txt
+1,2017,talk,Organizing committee,Ilias Diakonikolas (organizer); Rong Ge (organizer); Ankur Moitra (organizer),Organizers,,robustml2017.txt
+1,2017,session,Programme,,,,robustml2017.txt
+1,2017,talk,Efficiency versus Robustness in High-Dimensional Statistics,Ilias Diakonikolas,Programme,,robustml2017.txt
+1,2017,talk,Robust high-dimensional linear regression: A statistical perspective,Po-Ling Loh,Programme,,robustml2017.txt
+1,2017,talk,Analyzing Stochastic Gradient Descent for Some Non-Convex Problems,Christopher De Sa,Programme,,robustml2017.txt
+1,2017,talk,How to get into ML: A case study,Sanjeev Arora,Programme,,robustml2017.txt
+1,2017,talk,Identifying Barriers for Learning Neural Networks,Adam R. Klivans,Programme,,robustml2017.txt
+1,2017,talk,Nonconvex Recovery of Low-Complexity Models,John Wright (Columbia),Programme,,robustml2017.txt
+1,2017,talk,Accelerated Methods for Non-Convex Optimization,Aaron Sidford,Programme,,robustml2017.txt

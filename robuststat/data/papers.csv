@@ -1,0 +1,7 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,session,Organizers,,,,robuststat2019.txt
+1,2019,talk,Organizing committee,Ilias Diakonikolas (organizer); Daniel M. Kane (organizer),Organizers,,robuststat2019.txt
+1,2019,session,Programme,,,,robuststat2019.txt
+1,2019,talk,Introduction; Robust Mean Estimation and Applications,Ilias Diakonikolas,Programme,,robuststat2019.txt
+1,2019,talk,Four Vignettes,Daniel M. Kane,Programme,,robuststat2019.txt
+1,2019,talk,Computational-Statistical Tradeoffs and Open Problems,Ilias Diakonikolas,Programme,,robuststat2019.txt

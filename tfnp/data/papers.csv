@@ -1,0 +1,12 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,session,Organizers,,,,tfnp2025.txt
+1,2025,talk,Organizing committee,Mika Göös (organizer); Alexandros Hollender (organizer); Siddhartha Jain (organizer); Jiawei Li (organizer),Organizers,,tfnp2025.txt
+1,2025,session,Programme,,,,tfnp2025.txt
+1,2025,talk,Introduction to total search problems and their classification,Paul W. Goldberg,Programme,,tfnp2025.txt
+1,2025,talk,"Total Search Problems, Logic, and Proof Complexity",Robert Robere,Programme,,tfnp2025.txt
+1,2025,talk,"An unholy trinity: TFNP, polynomial systems, and the quantum satisfiability problem",Sevag Gharibian,Programme,,tfnp2025.txt
+1,2025,talk,TFNP and Cryptography: An Interplanetary Tour of Impagliazzo's Worlds,Daniel Mitropolsky,Programme,,tfnp2025.txt
+1,2025,talk,The more the merrier! On total coding and lattice problems and the complexity of finding multicollisions,Noah Stephens-Davidowitz,Programme,,tfnp2025.txt
+1,2025,talk,How to fit large complexity classes into TFNP,Neil Thapen,Programme,,tfnp2025.txt
+1,2025,talk,"Connections Between Total Search, Circuit Lower Bounds and Derandomization",Oliver Korten,Programme,,tfnp2025.txt
+1,2025,talk,Metamathematics of Resolution Lower Bounds: A TFNP Perspective,Yuhao Li,Programme,,tfnp2025.txt
